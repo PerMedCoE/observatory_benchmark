@@ -293,7 +293,10 @@ def export(fig, scenario: str, stem: str, root: Path, also: Path | None = None,
         fig.savefig(also / f'{also_stem}.svg', format='svg', **save_kw)
         _fix_svg_fonts(also / f'{also_stem}.svg')
     for kind, p in paths.items():
-        print(f'Saved {kind}: {p}')
+        # Relative to the repository, so saved notebook outputs do not record the user's home.
+        base = Path(root).resolve()
+        shown = p.relative_to(base) if p.is_relative_to(base) else p
+        print(f'Saved {kind}: {shown}')
     return paths
 
 
