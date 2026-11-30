@@ -208,6 +208,22 @@ def ordered_legend(ax_or_fig, handles, labels, **kwargs):
     return ax_or_fig.legend([pairs[l] for l in order], order, **kwargs)
 
 
+def legend_below(fig, axes, handles, labels, *, gap_mm: float = 1.5, **kwargs):
+    """Figure legend centred under ``axes``, ``gap_mm`` below their lowest tick label or
+    axis label. Call it after the layout is final (after ``tight_layout``); the export's
+    tight bounding box grows to include it."""
+    axes = list(np.ravel(axes))
+    renderer = fig.canvas.get_renderer()
+    to_fig = fig.transFigure.inverted()
+    bottom = min(a.get_tightbbox(renderer).transformed(to_fig).y0 for a in axes)
+    positions = [a.get_position() for a in axes]
+    centre = (min(p.x0 for p in positions) + max(p.x1 for p in positions)) / 2
+    kwargs.setdefault('borderaxespad', 0)
+    return ordered_legend(fig, handles, labels, loc='upper center',
+                          bbox_to_anchor=(centre, bottom - gap_mm / (fig.get_figheight() * 25.4)),
+                          **kwargs)
+
+
 def _source_data(fig) -> pd.DataFrame:
     """Long-form table of every labelled line/marker series in the figure."""
     rows = []
@@ -363,7 +379,7 @@ def _compact_series(kind: str | None = None) -> dict:
     return {**COMPACT_SERIES, 'linewidth': 1.2 if (kind or SERIES_STYLE) == 'line' else 1.0}
 
 
-LEGEND_GAP_MM = 1.5  # between the top of the plots and a legend placed above them
+LEGEND_GAP_MM = 1.5  # between the plots and their legend
 
 
 def compact_square_figure(draw, *, side_mm: float = SQUARE_PANEL_MM, kind: str | None = None,
@@ -389,7 +405,7 @@ def compact_square_figure(draw, *, side_mm: float = SQUARE_PANEL_MM, kind: str |
 
 def compact_pair_figure(draw_left, draw_right, *, size_mm: tuple[float, float] = PAIR_SIZE_MM,
                         kind: str | None = None, box_aspect: float = 1.0):
-    """Two compact plots side by side sharing one legend row just above them, all text 7 pt.
+    """Two compact plots side by side sharing one legend row just below them, all text 7 pt.
 
     ``draw_left`` and ``draw_right`` follow ``compact_square_figure``'s ``draw``; the
     legend is taken from the left plot. Space the plots do not fill is left at the
@@ -401,13 +417,11 @@ def compact_pair_figure(draw_left, draw_right, *, size_mm: tuple[float, float] =
             draw(axis, _compact_series(kind))
             style_axes(axis)
             axis.set_box_aspect(box_aspect)
-            axis.set_anchor('S')
-        fig.tight_layout(pad=0.3, w_pad=0.6, rect=(0, 0, 1, 0.9))
-        top = max(axis.get_position().y1 for axis in axes)
+            axis.set_anchor('N')
+        fig.tight_layout(pad=0.3, w_pad=0.6, rect=(0, 0.1, 1, 1))
         handles, labels = axes[0].get_legend_handles_labels()
-        ordered_legend(fig, handles, labels, loc='lower center', ncol=6,
-                       bbox_to_anchor=(0.5, top + LEGEND_GAP_MM / size_mm[1]),
-                       borderaxespad=0, handlelength=2.0, columnspacing=1.2)
+        legend_below(fig, axes, handles, labels, gap_mm=LEGEND_GAP_MM, ncol=6,
+                     handlelength=2.0, columnspacing=1.2)
     return fig
 
 
