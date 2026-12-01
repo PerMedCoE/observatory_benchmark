@@ -1,0 +1,1693 @@
+panel,x_label,y_label,series,x,y
+1,Time (d),Colony diameter (µm),BioDynaMo,14.0,1120.0
+1,Time (d),Colony diameter (µm),BioDynaMo,14.8333333333333,1204.30711137182
+1,Time (d),Colony diameter (µm),BioDynaMo,15.6666666666667,1323.32034886941
+1,Time (d),Colony diameter (µm),BioDynaMo,16.5,1448.94460144765
+1,Time (d),Colony diameter (µm),BioDynaMo,17.3333333333333,1567.12370251423
+1,Time (d),Colony diameter (µm),BioDynaMo,18.1666666666666,1687.59144187859
+1,Time (d),Colony diameter (µm),BioDynaMo,18.9999999999999,1813.1145896648
+1,Time (d),Colony diameter (µm),BioDynaMo,19.8333333333332,1933.50874842747
+1,Time (d),Colony diameter (µm),BioDynaMo,20.6666666666665,2051.68222713934
+1,Time (d),Colony diameter (µm),BioDynaMo,21.4999999999998,2175.43944492226
+1,Time (d),Colony diameter (µm),BioDynaMo,22.333333333333,2294.54849533273
+1,Time (d),Colony diameter (µm),BioDynaMo,23.1666666666663,2418.42302825894
+1,Time (d),Colony diameter (µm),BioDynaMo,23.9999999999996,2541.49480966247
+1,Time (d),Colony diameter (µm),BioDynaMo,24.8333333333329,2656.25007988186
+1,Time (d),Colony diameter (µm),BioDynaMo,25.6666666666665,2779.21730217407
+1,Time (d),Colony diameter (µm),BioDynaMo,26.5,2901.6229615397
+1,Time (d),Colony diameter (µm),Chaste,14.0,1115.4
+1,Time (d),Colony diameter (µm),Chaste,14.166666666666666,1132.8
+1,Time (d),Colony diameter (µm),Chaste,14.333333333333334,1159.11
+1,Time (d),Colony diameter (µm),Chaste,14.5,1190.47
+1,Time (d),Colony diameter (µm),Chaste,14.666666666666666,1219.39
+1,Time (d),Colony diameter (µm),Chaste,14.833333333333334,1236.23
+1,Time (d),Colony diameter (µm),Chaste,15.0,1262.73
+1,Time (d),Colony diameter (µm),Chaste,15.166666666666666,1290.53
+1,Time (d),Colony diameter (µm),Chaste,15.333333333333334,1315.13
+1,Time (d),Colony diameter (µm),Chaste,15.5,1344.22
+1,Time (d),Colony diameter (µm),Chaste,15.666666666666666,1359.48
+1,Time (d),Colony diameter (µm),Chaste,15.833333333333334,1386.11
+1,Time (d),Colony diameter (µm),Chaste,16.0,1418.63
+1,Time (d),Colony diameter (µm),Chaste,16.166666666666668,1438.01
+1,Time (d),Colony diameter (µm),Chaste,16.333333333333332,1467.35
+1,Time (d),Colony diameter (µm),Chaste,16.5,1491.03
+1,Time (d),Colony diameter (µm),Chaste,16.666666666666668,1521.85
+1,Time (d),Colony diameter (µm),Chaste,16.833333333333332,1548.06
+1,Time (d),Colony diameter (µm),Chaste,17.0,1570.39
+1,Time (d),Colony diameter (µm),Chaste,17.166666666666668,1597.6
+1,Time (d),Colony diameter (µm),Chaste,17.333333333333332,1621.02
+1,Time (d),Colony diameter (µm),Chaste,17.5,1645.45
+1,Time (d),Colony diameter (µm),Chaste,17.666666666666668,1665.18
+1,Time (d),Colony diameter (µm),Chaste,17.833333333333332,1696.42
+1,Time (d),Colony diameter (µm),Chaste,18.0,1722.74
+1,Time (d),Colony diameter (µm),Chaste,18.166666666666668,1742.4
+1,Time (d),Colony diameter (µm),Chaste,18.333333333333332,1770.0
+1,Time (d),Colony diameter (µm),Chaste,18.5,1799.68
+1,Time (d),Colony diameter (µm),Chaste,18.666666666666668,1819.17
+1,Time (d),Colony diameter (µm),Chaste,18.833333333333332,1853.95
+1,Time (d),Colony diameter (µm),Chaste,19.0,1873.38
+1,Time (d),Colony diameter (µm),Chaste,19.166666666666668,1899.87
+1,Time (d),Colony diameter (µm),Chaste,19.333333333333332,1928.43
+1,Time (d),Colony diameter (µm),Chaste,19.5,1949.19
+1,Time (d),Colony diameter (µm),Chaste,19.666666666666668,1979.44
+1,Time (d),Colony diameter (µm),Chaste,19.833333333333332,2003.8
+1,Time (d),Colony diameter (µm),Chaste,20.0,2030.39
+1,Time (d),Colony diameter (µm),Chaste,20.166666666666668,2064.88
+1,Time (d),Colony diameter (µm),Chaste,20.333333333333332,2084.88
+1,Time (d),Colony diameter (µm),Chaste,20.5,2112.84
+1,Time (d),Colony diameter (µm),Chaste,20.666666666666668,2137.68
+1,Time (d),Colony diameter (µm),Chaste,20.833333333333332,2158.99
+1,Time (d),Colony diameter (µm),Chaste,21.0,2184.9
+1,Time (d),Colony diameter (µm),Chaste,21.166666666666668,2213.34
+1,Time (d),Colony diameter (µm),Chaste,21.333333333333332,2236.2
+1,Time (d),Colony diameter (µm),Chaste,21.5,2267.08
+1,Time (d),Colony diameter (µm),Chaste,21.666666666666668,2294.64
+1,Time (d),Colony diameter (µm),Chaste,21.833333333333332,2313.02
+1,Time (d),Colony diameter (µm),Chaste,22.0,2343.37
+1,Time (d),Colony diameter (µm),Chaste,22.166666666666668,2367.57
+1,Time (d),Colony diameter (µm),Chaste,22.333333333333332,2391.07
+1,Time (d),Colony diameter (µm),Chaste,22.5,2417.8
+1,Time (d),Colony diameter (µm),Chaste,22.666666666666668,2445.03
+1,Time (d),Colony diameter (µm),Chaste,22.833333333333332,2467.89
+1,Time (d),Colony diameter (µm),Chaste,23.0,2492.9
+1,Time (d),Colony diameter (µm),Chaste,23.166666666666668,2520.07
+1,Time (d),Colony diameter (µm),Chaste,23.333333333333332,2542.05
+1,Time (d),Colony diameter (µm),Chaste,23.5,2572.38
+1,Time (d),Colony diameter (µm),Chaste,23.666666666666668,2594.6
+1,Time (d),Colony diameter (µm),Chaste,23.833333333333332,2616.05
+1,Time (d),Colony diameter (µm),Chaste,24.0,2648.59
+1,Time (d),Colony diameter (µm),Chaste,24.166666666666668,2668.05
+1,Time (d),Colony diameter (µm),Chaste,24.333333333333332,2696.17
+1,Time (d),Colony diameter (µm),Chaste,24.5,2723.81
+1,Time (d),Colony diameter (µm),Chaste,24.666666666666668,2750.01
+1,Time (d),Colony diameter (µm),Chaste,24.833333333333332,2781.79
+1,Time (d),Colony diameter (µm),Chaste,25.0,2801.7
+1,Time (d),Colony diameter (µm),Chaste,25.166666666666668,2830.12
+1,Time (d),Colony diameter (µm),Chaste,25.333333333333332,2857.35
+1,Time (d),Colony diameter (µm),Chaste,25.5,2877.68
+1,Time (d),Colony diameter (µm),Chaste,25.666666666666668,2915.04
+1,Time (d),Colony diameter (µm),Chaste,25.833333333333332,2930.24
+1,Time (d),Colony diameter (µm),Chaste,26.0,2962.4
+1,Time (d),Colony diameter (µm),Chaste,26.166666666666668,2990.95
+1,Time (d),Colony diameter (µm),Chaste,26.333333333333332,3005.99
+1,Time (d),Colony diameter (µm),Chaste,26.5,3042.06
+1,Time (d),Colony diameter (µm),Chaste,26.666666666666668,3059.76
+1,Time (d),Colony diameter (µm),Chaste,26.833333333333332,3084.83
+1,Time (d),Colony diameter (µm),Chaste,27.0,3114.13
+1,Time (d),Colony diameter (µm),CompuTiX,14.0,1170.099785109976
+1,Time (d),Colony diameter (µm),CompuTiX,14.041666666666666,1176.3962797478648
+1,Time (d),Colony diameter (µm),CompuTiX,14.083333333333334,1183.1734578064925
+1,Time (d),Colony diameter (µm),CompuTiX,14.125,1189.5551016806926
+1,Time (d),Colony diameter (µm),CompuTiX,14.166666666666666,1194.9111068732575
+1,Time (d),Colony diameter (µm),CompuTiX,14.208333333333334,1197.3807599063111
+1,Time (d),Colony diameter (µm),CompuTiX,14.25,1205.0649119744194
+1,Time (d),Colony diameter (µm),CompuTiX,14.291666666666666,1213.6001913537864
+1,Time (d),Colony diameter (µm),CompuTiX,14.333333333333334,1217.9741730264382
+1,Time (d),Colony diameter (µm),CompuTiX,14.375,1222.5828484884225
+1,Time (d),Colony diameter (µm),CompuTiX,14.416666666666666,1227.2642513883973
+1,Time (d),Colony diameter (µm),CompuTiX,14.458333333333334,1231.0384422753075
+1,Time (d),Colony diameter (µm),CompuTiX,14.5,1235.3255251738744
+1,Time (d),Colony diameter (µm),CompuTiX,14.541666666666666,1239.0548288052698
+1,Time (d),Colony diameter (µm),CompuTiX,14.583333333333334,1245.8895238273365
+1,Time (d),Colony diameter (µm),CompuTiX,14.625,1254.8706145532478
+1,Time (d),Colony diameter (µm),CompuTiX,14.666666666666666,1262.7814163370756
+1,Time (d),Colony diameter (µm),CompuTiX,14.708333333333334,1270.1067905138086
+1,Time (d),Colony diameter (µm),CompuTiX,14.75,1276.6654148146722
+1,Time (d),Colony diameter (µm),CompuTiX,14.791666666666666,1282.4442765145507
+1,Time (d),Colony diameter (µm),CompuTiX,14.833333333333334,1287.805822308539
+1,Time (d),Colony diameter (µm),CompuTiX,14.875,1294.3883752858578
+1,Time (d),Colony diameter (µm),CompuTiX,14.916666666666666,1299.6264776323465
+1,Time (d),Colony diameter (µm),CompuTiX,14.958333333333334,1302.1006712755152
+1,Time (d),Colony diameter (µm),CompuTiX,15.0,1311.298529129757
+1,Time (d),Colony diameter (µm),CompuTiX,15.041666666666666,1320.6134065271272
+1,Time (d),Colony diameter (µm),CompuTiX,15.083333333333334,1326.5129567034085
+1,Time (d),Colony diameter (µm),CompuTiX,15.125,1330.9061114963838
+1,Time (d),Colony diameter (µm),CompuTiX,15.166666666666666,1334.9200283700372
+1,Time (d),Colony diameter (µm),CompuTiX,15.208333333333334,1339.2370782477064
+1,Time (d),Colony diameter (µm),CompuTiX,15.25,1343.4220847009774
+1,Time (d),Colony diameter (µm),CompuTiX,15.291666666666666,1347.5138579675106
+1,Time (d),Colony diameter (µm),CompuTiX,15.333333333333334,1353.6177543423607
+1,Time (d),Colony diameter (µm),CompuTiX,15.375,1360.908564189205
+1,Time (d),Colony diameter (µm),CompuTiX,15.416666666666666,1368.0687659267035
+1,Time (d),Colony diameter (µm),CompuTiX,15.458333333333334,1374.780594521866
+1,Time (d),Colony diameter (µm),CompuTiX,15.5,1380.2184308209946
+1,Time (d),Colony diameter (µm),CompuTiX,15.541666666666666,1385.8880033559885
+1,Time (d),Colony diameter (µm),CompuTiX,15.583333333333334,1390.8645155519557
+1,Time (d),Colony diameter (µm),CompuTiX,15.625,1395.977285402526
+1,Time (d),Colony diameter (µm),CompuTiX,15.666666666666666,1400.7000270074245
+1,Time (d),Colony diameter (µm),CompuTiX,15.708333333333334,1403.2902168188675
+1,Time (d),Colony diameter (µm),CompuTiX,15.75,1415.910078373126
+1,Time (d),Colony diameter (µm),CompuTiX,15.791666666666666,1425.3077785384835
+1,Time (d),Colony diameter (µm),CompuTiX,15.833333333333334,1427.495804868689
+1,Time (d),Colony diameter (µm),CompuTiX,15.875,1431.1553767265207
+1,Time (d),Colony diameter (µm),CompuTiX,15.916666666666666,1435.273992088587
+1,Time (d),Colony diameter (µm),CompuTiX,15.958333333333334,1440.0916144668477
+1,Time (d),Colony diameter (µm),CompuTiX,16.0,1445.1477961873873
+1,Time (d),Colony diameter (µm),CompuTiX,16.041666666666668,1450.33500035434
+1,Time (d),Colony diameter (µm),CompuTiX,16.083333333333332,1457.381891778064
+1,Time (d),Colony diameter (µm),CompuTiX,16.125,1465.9834897547862
+1,Time (d),Colony diameter (µm),CompuTiX,16.166666666666668,1474.2001519312983
+1,Time (d),Colony diameter (µm),CompuTiX,16.208333333333332,1481.7877533679614
+1,Time (d),Colony diameter (µm),CompuTiX,16.25,1488.2671965064062
+1,Time (d),Colony diameter (µm),CompuTiX,16.291666666666668,1495.0338680126094
+1,Time (d),Colony diameter (µm),CompuTiX,16.333333333333332,1500.4624736889525
+1,Time (d),Colony diameter (µm),CompuTiX,16.375,1505.9642590978865
+1,Time (d),Colony diameter (µm),CompuTiX,16.416666666666668,1511.436999650305
+1,Time (d),Colony diameter (µm),CompuTiX,16.458333333333332,1514.4943208531681
+1,Time (d),Colony diameter (µm),CompuTiX,16.5,1525.0609906912005
+1,Time (d),Colony diameter (µm),CompuTiX,16.541666666666668,1539.0283693662434
+1,Time (d),Colony diameter (µm),CompuTiX,16.583333333333332,1544.464401480877
+1,Time (d),Colony diameter (µm),CompuTiX,16.625,1549.013856097174
+1,Time (d),Colony diameter (µm),CompuTiX,16.666666666666668,1553.5828357484274
+1,Time (d),Colony diameter (µm),CompuTiX,16.708333333333332,1556.8645357880096
+1,Time (d),Colony diameter (µm),CompuTiX,16.75,1561.9395064908083
+1,Time (d),Colony diameter (µm),CompuTiX,16.791666666666668,1566.4450882025455
+1,Time (d),Colony diameter (µm),CompuTiX,16.833333333333332,1573.5149975205293
+1,Time (d),Colony diameter (µm),CompuTiX,16.875,1582.9209177247674
+1,Time (d),Colony diameter (µm),CompuTiX,16.916666666666668,1590.969313212588
+1,Time (d),Colony diameter (µm),CompuTiX,16.958333333333332,1598.4024793239803
+1,Time (d),Colony diameter (µm),CompuTiX,17.0,1605.6419339017602
+1,Time (d),Colony diameter (µm),CompuTiX,17.041666666666668,1612.8386740023996
+1,Time (d),Colony diameter (µm),CompuTiX,17.083333333333332,1619.8030640486336
+1,Time (d),Colony diameter (µm),CompuTiX,17.125,1625.8164163468225
+1,Time (d),Colony diameter (µm),CompuTiX,17.166666666666668,1631.3225977331838
+1,Time (d),Colony diameter (µm),CompuTiX,17.208333333333332,1632.9628615168297
+1,Time (d),Colony diameter (µm),CompuTiX,17.25,1639.6278981647715
+1,Time (d),Colony diameter (µm),CompuTiX,17.291666666666668,1646.378264739389
+1,Time (d),Colony diameter (µm),CompuTiX,17.333333333333332,1650.639269306976
+1,Time (d),Colony diameter (µm),CompuTiX,17.375,1654.2852218977328
+1,Time (d),Colony diameter (µm),CompuTiX,17.416666666666668,1656.344510740785
+1,Time (d),Colony diameter (µm),CompuTiX,17.458333333333332,1658.9240435316012
+1,Time (d),Colony diameter (µm),CompuTiX,17.5,1662.3291112541626
+1,Time (d),Colony diameter (µm),CompuTiX,17.541666666666668,1666.7241312729254
+1,Time (d),Colony diameter (µm),CompuTiX,17.583333333333332,1672.2421233235245
+1,Time (d),Colony diameter (µm),CompuTiX,17.625,1679.5528562978702
+1,Time (d),Colony diameter (µm),CompuTiX,17.666666666666668,1687.5040365106934
+1,Time (d),Colony diameter (µm),CompuTiX,17.708333333333332,1695.5030157922029
+1,Time (d),Colony diameter (µm),CompuTiX,17.75,1702.684087293305
+1,Time (d),Colony diameter (µm),CompuTiX,17.791666666666668,1708.3547666890888
+1,Time (d),Colony diameter (µm),CompuTiX,17.833333333333332,1714.331659834054
+1,Time (d),Colony diameter (µm),CompuTiX,17.875,1719.9122124778805
+1,Time (d),Colony diameter (µm),CompuTiX,17.916666666666668,1725.7209641641314
+1,Time (d),Colony diameter (µm),CompuTiX,17.958333333333332,1729.1530734122225
+1,Time (d),Colony diameter (µm),CompuTiX,18.0,1740.8834970467638
+1,Time (d),Colony diameter (µm),CompuTiX,18.041666666666668,1753.8662553349757
+1,Time (d),Colony diameter (µm),CompuTiX,18.083333333333332,1757.6255574798538
+1,Time (d),Colony diameter (µm),CompuTiX,18.125,1763.58364256934
+1,Time (d),Colony diameter (µm),CompuTiX,18.166666666666668,1767.7293284967695
+1,Time (d),Colony diameter (µm),CompuTiX,18.208333333333332,1770.9544847622587
+1,Time (d),Colony diameter (µm),CompuTiX,18.25,1775.04276904631
+1,Time (d),Colony diameter (µm),CompuTiX,18.291666666666668,1779.1772336769052
+1,Time (d),Colony diameter (µm),CompuTiX,18.333333333333332,1784.8184166609278
+1,Time (d),Colony diameter (µm),CompuTiX,18.375,1793.0883020204458
+1,Time (d),Colony diameter (µm),CompuTiX,18.416666666666668,1801.117474396992
+1,Time (d),Colony diameter (µm),CompuTiX,18.458333333333332,1808.509785704417
+1,Time (d),Colony diameter (µm),CompuTiX,18.5,1814.8887241681182
+1,Time (d),Colony diameter (µm),CompuTiX,18.541666666666668,1820.6368920075374
+1,Time (d),Colony diameter (µm),CompuTiX,18.583333333333332,1825.8222250854928
+1,Time (d),Colony diameter (µm),CompuTiX,18.625,1830.471330124771
+1,Time (d),Colony diameter (µm),CompuTiX,18.666666666666668,1835.077705136987
+1,Time (d),Colony diameter (µm),CompuTiX,18.708333333333332,1837.337059810663
+1,Time (d),Colony diameter (µm),CompuTiX,18.75,1842.2568412296814
+1,Time (d),Colony diameter (µm),CompuTiX,18.791666666666668,1852.352729281794
+1,Time (d),Colony diameter (µm),CompuTiX,18.833333333333332,1856.0434516504731
+1,Time (d),Colony diameter (µm),CompuTiX,18.875,1859.7442037484004
+1,Time (d),Colony diameter (µm),CompuTiX,18.916666666666668,1864.5464721526205
+1,Time (d),Colony diameter (µm),CompuTiX,18.958333333333332,1868.2240972928457
+1,Time (d),Colony diameter (µm),CompuTiX,19.0,1870.729676130378
+1,Time (d),Colony diameter (µm),CompuTiX,19.041666666666668,1874.0380891935818
+1,Time (d),Colony diameter (µm),CompuTiX,19.083333333333332,1880.596808653791
+1,Time (d),Colony diameter (µm),CompuTiX,19.125,1888.3575954674698
+1,Time (d),Colony diameter (µm),CompuTiX,19.166666666666668,1895.6389016226037
+1,Time (d),Colony diameter (µm),CompuTiX,19.208333333333332,1901.8395429192694
+1,Time (d),Colony diameter (µm),CompuTiX,19.25,1907.4333224471845
+1,Time (d),Colony diameter (µm),CompuTiX,19.291666666666668,1913.4975060578186
+1,Time (d),Colony diameter (µm),CompuTiX,19.333333333333332,1919.5807221171208
+1,Time (d),Colony diameter (µm),CompuTiX,19.375,1925.2487774553156
+1,Time (d),Colony diameter (µm),CompuTiX,19.416666666666668,1929.9088708869426
+1,Time (d),Colony diameter (µm),CompuTiX,19.458333333333332,1933.4436644614473
+1,Time (d),Colony diameter (µm),CompuTiX,19.5,1946.0140312777019
+1,Time (d),Colony diameter (µm),CompuTiX,19.541666666666668,1959.9587313801605
+1,Time (d),Colony diameter (µm),CompuTiX,19.583333333333332,1963.2144319100669
+1,Time (d),Colony diameter (µm),CompuTiX,19.625,1966.5928221428076
+1,Time (d),Colony diameter (µm),CompuTiX,19.666666666666668,1970.3866793298052
+1,Time (d),Colony diameter (µm),CompuTiX,19.708333333333332,1973.8464733948447
+1,Time (d),Colony diameter (µm),CompuTiX,19.75,1979.0152913331922
+1,Time (d),Colony diameter (µm),CompuTiX,19.791666666666668,1983.726242711664
+1,Time (d),Colony diameter (µm),CompuTiX,19.833333333333332,1988.5863062328722
+1,Time (d),Colony diameter (µm),CompuTiX,19.875,1994.993236197559
+1,Time (d),Colony diameter (µm),CompuTiX,19.916666666666668,2001.39100217802
+1,Time (d),Colony diameter (µm),CompuTiX,19.958333333333332,2009.0062862930733
+1,Time (d),Colony diameter (µm),CompuTiX,20.0,2014.354349112667
+1,Time (d),Colony diameter (µm),CompuTiX,20.041666666666668,2019.5394181064635
+1,Time (d),Colony diameter (µm),CompuTiX,20.083333333333332,2024.6503592438382
+1,Time (d),Colony diameter (µm),CompuTiX,20.125,2030.2030132247398
+1,Time (d),Colony diameter (µm),CompuTiX,20.166666666666668,2036.7308593281991
+1,Time (d),Colony diameter (µm),CompuTiX,20.208333333333332,2040.0265756921142
+1,Time (d),Colony diameter (µm),CompuTiX,20.25,2046.1398006567729
+1,Time (d),Colony diameter (µm),CompuTiX,20.291666666666668,2058.047832137338
+1,Time (d),Colony diameter (µm),CompuTiX,20.333333333333332,2063.3650223411073
+1,Time (d),Colony diameter (µm),CompuTiX,20.375,2068.203612202215
+1,Time (d),Colony diameter (µm),CompuTiX,20.416666666666668,2072.6741779516096
+1,Time (d),Colony diameter (µm),CompuTiX,20.458333333333332,2076.5702646436353
+1,Time (d),Colony diameter (µm),CompuTiX,20.5,2080.326662919556
+1,Time (d),Colony diameter (µm),CompuTiX,20.541666666666668,2084.1595811779403
+1,Time (d),Colony diameter (µm),CompuTiX,20.583333333333332,2090.2650199449654
+1,Time (d),Colony diameter (µm),CompuTiX,20.625,2098.1026615856226
+1,Time (d),Colony diameter (µm),CompuTiX,20.666666666666668,2105.449011257436
+1,Time (d),Colony diameter (µm),CompuTiX,20.708333333333332,2113.849047830622
+1,Time (d),Colony diameter (µm),CompuTiX,20.75,2120.3817205049418
+1,Time (d),Colony diameter (µm),CompuTiX,20.791666666666668,2125.456252974331
+1,Time (d),Colony diameter (µm),CompuTiX,20.833333333333332,2130.1769137520846
+1,Time (d),Colony diameter (µm),CompuTiX,20.875,2134.8124453919563
+1,Time (d),Colony diameter (µm),CompuTiX,20.916666666666668,2138.8698941880516
+1,Time (d),Colony diameter (µm),CompuTiX,20.958333333333332,2142.858329800336
+1,Time (d),Colony diameter (µm),CompuTiX,21.0,2153.3137595281078
+1,Time (d),Colony diameter (µm),CompuTiX,21.041666666666668,2169.3977742216493
+1,Time (d),Colony diameter (µm),CompuTiX,21.083333333333332,2175.2475218337618
+1,Time (d),Colony diameter (µm),CompuTiX,21.125,2179.5968764104773
+1,Time (d),Colony diameter (µm),CompuTiX,21.166666666666668,2181.848483677825
+1,Time (d),Colony diameter (µm),CompuTiX,21.208333333333332,2185.3560061968956
+1,Time (d),Colony diameter (µm),CompuTiX,21.25,2189.575882899995
+1,Time (d),Colony diameter (µm),CompuTiX,21.291666666666668,2194.337668854194
+1,Time (d),Colony diameter (µm),CompuTiX,21.333333333333332,2200.7759794537815
+1,Time (d),Colony diameter (µm),CompuTiX,21.375,2209.3253178272444
+1,Time (d),Colony diameter (µm),CompuTiX,21.416666666666668,2217.7317849127694
+1,Time (d),Colony diameter (µm),CompuTiX,21.458333333333332,2226.015133221717
+1,Time (d),Colony diameter (µm),CompuTiX,21.5,2233.9601860432945
+1,Time (d),Colony diameter (µm),CompuTiX,21.541666666666668,2240.770674357131
+1,Time (d),Colony diameter (µm),CompuTiX,21.583333333333332,2246.371951924319
+1,Time (d),Colony diameter (µm),CompuTiX,21.625,2251.7893732481425
+1,Time (d),Colony diameter (µm),CompuTiX,21.666666666666668,2257.6451588372693
+1,Time (d),Colony diameter (µm),CompuTiX,21.708333333333332,2261.7940740175145
+1,Time (d),Colony diameter (µm),CompuTiX,21.75,2270.941326467654
+1,Time (d),Colony diameter (µm),CompuTiX,21.791666666666668,2282.9406948699593
+1,Time (d),Colony diameter (µm),CompuTiX,21.833333333333332,2287.447168290658
+1,Time (d),Colony diameter (µm),CompuTiX,21.875,2290.8516401990432
+1,Time (d),Colony diameter (µm),CompuTiX,21.916666666666668,2296.49548030187
+1,Time (d),Colony diameter (µm),CompuTiX,21.958333333333332,2301.9504182937812
+1,Time (d),Colony diameter (µm),CompuTiX,22.0,2306.9678958751024
+1,Time (d),Colony diameter (µm),CompuTiX,22.041666666666668,2311.629914189836
+1,Time (d),Colony diameter (µm),CompuTiX,22.083333333333332,2317.6500192152826
+1,Time (d),Colony diameter (µm),CompuTiX,22.125,2325.954432857078
+1,Time (d),Colony diameter (µm),CompuTiX,22.166666666666668,2333.7463139753
+1,Time (d),Colony diameter (µm),CompuTiX,22.208333333333332,2341.619458466965
+1,Time (d),Colony diameter (µm),CompuTiX,22.25,2348.851197528164
+1,Time (d),Colony diameter (µm),CompuTiX,22.291666666666668,2355.8611720048175
+1,Time (d),Colony diameter (µm),CompuTiX,22.333333333333332,2362.2605281638716
+1,Time (d),Colony diameter (µm),CompuTiX,22.375,2366.8609441893427
+1,Time (d),Colony diameter (µm),CompuTiX,22.416666666666668,2372.6724982493342
+1,Time (d),Colony diameter (µm),CompuTiX,22.458333333333332,2375.369086398708
+1,Time (d),Colony diameter (µm),CompuTiX,22.5,2383.3945326559688
+1,Time (d),Colony diameter (µm),CompuTiX,22.541666666666668,2394.7704409101902
+1,Time (d),Colony diameter (µm),CompuTiX,22.583333333333332,2399.952506204923
+1,Time (d),Colony diameter (µm),CompuTiX,22.625,2404.816546030488
+1,Time (d),Colony diameter (µm),CompuTiX,22.666666666666668,2408.2177642886763
+1,Time (d),Colony diameter (µm),CompuTiX,22.708333333333332,2411.989989385493
+1,Time (d),Colony diameter (µm),CompuTiX,22.75,2415.830681937285
+1,Time (d),Colony diameter (µm),CompuTiX,22.791666666666668,2419.5253131600903
+1,Time (d),Colony diameter (µm),CompuTiX,22.833333333333332,2424.0793795158165
+1,Time (d),Colony diameter (µm),CompuTiX,22.875,2432.8104996710535
+1,Time (d),Colony diameter (µm),CompuTiX,22.916666666666668,2441.693715710648
+1,Time (d),Colony diameter (µm),CompuTiX,22.958333333333332,2448.5332329519038
+1,Time (d),Colony diameter (µm),CompuTiX,23.0,2455.6218564894307
+1,Time (d),Colony diameter (µm),CompuTiX,23.041666666666668,2463.5748127014067
+1,Time (d),Colony diameter (µm),CompuTiX,23.083333333333332,2470.666433600889
+1,Time (d),Colony diameter (µm),CompuTiX,23.125,2477.0805706560323
+1,Time (d),Colony diameter (µm),CompuTiX,23.166666666666668,2482.7617152170533
+1,Time (d),Colony diameter (µm),CompuTiX,23.208333333333332,2485.907125201553
+1,Time (d),Colony diameter (µm),CompuTiX,23.25,2489.6734850708876
+1,Time (d),Colony diameter (µm),CompuTiX,23.291666666666668,2501.412249536456
+1,Time (d),Colony diameter (µm),CompuTiX,23.333333333333332,2502.2575425033265
+1,Time (d),Colony diameter (µm),CompuTiX,23.375,2503.146254736865
+1,Time (d),Colony diameter (µm),CompuTiX,23.416666666666668,2508.0043419332633
+1,Time (d),Colony diameter (µm),CompuTiX,23.458333333333332,2512.1307246507467
+1,Time (d),Colony diameter (µm),CompuTiX,23.5,2516.3263060696195
+1,Time (d),Colony diameter (µm),CompuTiX,23.541666666666668,2521.504457156282
+1,Time (d),Colony diameter (µm),CompuTiX,23.583333333333332,2528.338130279788
+1,Time (d),Colony diameter (µm),CompuTiX,23.625,2536.1183022646755
+1,Time (d),Colony diameter (µm),CompuTiX,23.666666666666668,2543.817086318978
+1,Time (d),Colony diameter (µm),CompuTiX,23.708333333333332,2551.078335627813
+1,Time (d),Colony diameter (µm),CompuTiX,23.75,2557.826522429282
+1,Time (d),Colony diameter (µm),CompuTiX,23.791666666666668,2564.2659041881366
+1,Time (d),Colony diameter (µm),CompuTiX,23.833333333333332,2571.3664717581796
+1,Time (d),Colony diameter (µm),CompuTiX,23.875,2577.0245006364166
+1,Time (d),Colony diameter (µm),CompuTiX,23.916666666666668,2582.0165813087388
+1,Time (d),Colony diameter (µm),CompuTiX,23.958333333333332,2584.9790400321313
+1,Time (d),Colony diameter (µm),CompuTiX,24.0,2589.268715688735
+1,Time (d),Colony diameter (µm),CompuTiX,24.041666666666668,2605.01675966249
+1,Time (d),Colony diameter (µm),CompuTiX,24.083333333333332,2609.446431036013
+1,Time (d),Colony diameter (µm),CompuTiX,24.125,2613.8369882377992
+1,Time (d),Colony diameter (µm),CompuTiX,24.166666666666668,2619.225306041462
+1,Time (d),Colony diameter (µm),CompuTiX,24.208333333333332,2623.484930083127
+1,Time (d),Colony diameter (µm),CompuTiX,24.25,2627.4096738374965
+1,Time (d),Colony diameter (µm),CompuTiX,24.291666666666668,2631.7312263404237
+1,Time (d),Colony diameter (µm),CompuTiX,24.333333333333332,2638.5133368784545
+1,Time (d),Colony diameter (µm),CompuTiX,24.375,2645.8675042458167
+1,Time (d),Colony diameter (µm),CompuTiX,24.416666666666668,2653.270038566384
+1,Time (d),Colony diameter (µm),CompuTiX,24.458333333333332,2660.681741551264
+1,Time (d),Colony diameter (µm),CompuTiX,24.5,2667.246885370652
+1,Time (d),Colony diameter (µm),CompuTiX,24.541666666666668,2673.3913334171307
+1,Time (d),Colony diameter (µm),CompuTiX,24.583333333333332,2678.544985367924
+1,Time (d),Colony diameter (µm),CompuTiX,24.625,2682.9808667425746
+1,Time (d),Colony diameter (µm),CompuTiX,24.666666666666668,2687.884932324084
+1,Time (d),Colony diameter (µm),CompuTiX,24.708333333333332,2691.162059474752
+1,Time (d),Colony diameter (µm),CompuTiX,24.75,2697.7972126340123
+1,Time (d),Colony diameter (µm),CompuTiX,24.791666666666668,2707.925886299683
+1,Time (d),Colony diameter (µm),CompuTiX,24.833333333333332,2710.3279848603916
+1,Time (d),Colony diameter (µm),CompuTiX,24.875,2713.424010751602
+1,Time (d),Colony diameter (µm),CompuTiX,24.916666666666668,2717.4379832315453
+1,Time (d),Colony diameter (µm),CompuTiX,24.958333333333332,2721.597122238282
+1,Time (d),Colony diameter (µm),CompuTiX,25.0,2725.5075381094643
+1,Time (d),Colony diameter (µm),CompuTiX,25.041666666666668,2729.1743491610887
+1,Time (d),Colony diameter (µm),CompuTiX,25.083333333333332,2734.5024102324714
+1,Time (d),Colony diameter (µm),CompuTiX,25.125,2741.4277086448155
+1,Time (d),Colony diameter (µm),CompuTiX,25.166666666666668,2749.3012212592803
+1,Time (d),Colony diameter (µm),CompuTiX,25.208333333333332,2757.975441053443
+1,Time (d),Colony diameter (µm),CompuTiX,25.25,2764.8769714100135
+1,Time (d),Colony diameter (µm),CompuTiX,25.291666666666668,2770.9276619071
+1,Time (d),Colony diameter (µm),CompuTiX,25.333333333333332,2777.327854468561
+1,Time (d),Colony diameter (µm),CompuTiX,25.375,2783.0554675687263
+1,Time (d),Colony diameter (µm),CompuTiX,25.416666666666668,2788.2567449443536
+1,Time (d),Colony diameter (µm),CompuTiX,25.458333333333332,2791.784084408654
+1,Time (d),Colony diameter (µm),CompuTiX,25.5,2796.754868968851
+1,Time (d),Colony diameter (µm),CompuTiX,25.541666666666668,2809.8895693326963
+1,Time (d),Colony diameter (µm),CompuTiX,25.583333333333332,2814.8891907637603
+1,Time (d),Colony diameter (µm),CompuTiX,25.625,2818.4341433982822
+1,Time (d),Colony diameter (µm),CompuTiX,25.666666666666668,2821.7580442668927
+1,Time (d),Colony diameter (µm),CompuTiX,25.708333333333332,2826.226511451752
+1,Time (d),Colony diameter (µm),CompuTiX,25.75,2830.14317477151
+1,Time (d),Colony diameter (µm),CompuTiX,25.791666666666668,2833.958453408966
+1,Time (d),Colony diameter (µm),CompuTiX,25.833333333333332,2839.3667433399523
+1,Time (d),Colony diameter (µm),CompuTiX,25.875,2847.683894181661
+1,Time (d),Colony diameter (µm),CompuTiX,25.916666666666668,2855.592555209531
+1,Time (d),Colony diameter (µm),CompuTiX,25.958333333333332,2862.372560543442
+1,Time (d),Colony diameter (µm),CompuTiX,26.0,2869.460154833228
+1,Time (d),Colony diameter (µm),CompuTiX,26.041666666666668,2876.6889802635937
+1,Time (d),Colony diameter (µm),CompuTiX,26.083333333333332,2882.1430269209573
+1,Time (d),Colony diameter (µm),CompuTiX,26.125,2886.9501203109794
+1,Time (d),Colony diameter (µm),CompuTiX,26.166666666666668,2891.557485017547
+1,Time (d),Colony diameter (µm),CompuTiX,26.208333333333332,2894.1764894604344
+1,Time (d),Colony diameter (µm),CompuTiX,26.25,2902.5026533617743
+1,Time (d),Colony diameter (µm),CompuTiX,26.291666666666668,2914.804366315242
+1,Time (d),Colony diameter (µm),CompuTiX,26.333333333333332,2919.4777358819465
+1,Time (d),Colony diameter (µm),CompuTiX,26.375,2923.584152135775
+1,Time (d),Colony diameter (µm),CompuTiX,26.416666666666668,2928.073532355882
+1,Time (d),Colony diameter (µm),CompuTiX,26.458333333333332,2932.6584467587345
+1,Time (d),Colony diameter (µm),CompuTiX,26.5,2936.813845705924
+1,Time (d),Colony diameter (µm),CompuTiX,26.541666666666668,2940.5800593932286
+1,Time (d),Colony diameter (µm),CompuTiX,26.583333333333332,2946.0764650381416
+1,Time (d),Colony diameter (µm),CompuTiX,26.625,2953.3035615269355
+1,Time (d),Colony diameter (µm),CompuTiX,26.666666666666668,2962.085324533501
+1,Time (d),Colony diameter (µm),CompuTiX,26.708333333333332,2969.8550964911847
+1,Time (d),Colony diameter (µm),CompuTiX,26.75,2977.17314098269
+1,Time (d),Colony diameter (µm),CompuTiX,26.791666666666668,2983.5907524154077
+1,Time (d),Colony diameter (µm),CompuTiX,26.833333333333332,2989.4578300686667
+1,Time (d),Colony diameter (µm),CompuTiX,26.875,2995.5240046125978
+1,Time (d),Colony diameter (µm),CompuTiX,26.916666666666668,3000.6676022215465
+1,Time (d),Colony diameter (µm),CompuTiX,26.958333333333332,3004.219581660651
+1,Time (d),Colony diameter (µm),PhysiCell,14.0,1200.6116855873909
+1,Time (d),Colony diameter (µm),PhysiCell,14.041666666666666,1206.2571181952428
+1,Time (d),Colony diameter (µm),PhysiCell,14.083333333333334,1211.8439673833136
+1,Time (d),Colony diameter (µm),PhysiCell,14.125,1217.467933382336
+1,Time (d),Colony diameter (µm),PhysiCell,14.166666666666666,1222.4358936905612
+1,Time (d),Colony diameter (µm),PhysiCell,14.208333333333334,1227.1186898789138
+1,Time (d),Colony diameter (µm),PhysiCell,14.25,1234.967404549957
+1,Time (d),Colony diameter (µm),PhysiCell,14.291666666666666,1247.2737270114926
+1,Time (d),Colony diameter (µm),PhysiCell,14.333333333333334,1252.4848491143516
+1,Time (d),Colony diameter (µm),PhysiCell,14.375,1256.3514516039763
+1,Time (d),Colony diameter (µm),PhysiCell,14.416666666666666,1259.1301050158147
+1,Time (d),Colony diameter (µm),PhysiCell,14.458333333333334,1263.606483475774
+1,Time (d),Colony diameter (µm),PhysiCell,14.5,1267.8457669646164
+1,Time (d),Colony diameter (µm),PhysiCell,14.541666666666666,1271.3533878503072
+1,Time (d),Colony diameter (µm),PhysiCell,14.583333333333334,1276.5877575346412
+1,Time (d),Colony diameter (µm),PhysiCell,14.625,1283.980791168584
+1,Time (d),Colony diameter (µm),PhysiCell,14.666666666666666,1294.2146746728413
+1,Time (d),Colony diameter (µm),PhysiCell,14.708333333333334,1302.78661961355
+1,Time (d),Colony diameter (µm),PhysiCell,14.75,1309.2700970699689
+1,Time (d),Colony diameter (µm),PhysiCell,14.791666666666666,1314.6097081855685
+1,Time (d),Colony diameter (µm),PhysiCell,14.833333333333334,1319.2612641551586
+1,Time (d),Colony diameter (µm),PhysiCell,14.875,1323.6701281042017
+1,Time (d),Colony diameter (µm),PhysiCell,14.916666665972222,1327.834509687685
+1,Time (d),Colony diameter (µm),PhysiCell,14.958333332638889,1331.733858399404
+1,Time (d),Colony diameter (µm),PhysiCell,14.999999999305555,1343.366562621593
+1,Time (d),Colony diameter (µm),PhysiCell,15.041666665972222,1350.9975347648003
+1,Time (d),Colony diameter (µm),PhysiCell,15.083333332638889,1356.5262779332784
+1,Time (d),Colony diameter (µm),PhysiCell,15.124999999305555,1361.7507483976997
+1,Time (d),Colony diameter (µm),PhysiCell,15.166666665972222,1366.188645485433
+1,Time (d),Colony diameter (µm),PhysiCell,15.208333332638889,1370.0842510659286
+1,Time (d),Colony diameter (µm),PhysiCell,15.249999999305555,1373.3534467376098
+1,Time (d),Colony diameter (µm),PhysiCell,15.291666665972222,1376.175335755754
+1,Time (d),Colony diameter (µm),PhysiCell,15.333333332638889,1381.1950187236566
+1,Time (d),Colony diameter (µm),PhysiCell,15.374999999305555,1388.140069454569
+1,Time (d),Colony diameter (µm),PhysiCell,15.416666665972222,1396.0638255203737
+1,Time (d),Colony diameter (µm),PhysiCell,15.458333332638889,1402.915964969934
+1,Time (d),Colony diameter (µm),PhysiCell,15.499999999305555,1408.759395722156
+1,Time (d),Colony diameter (µm),PhysiCell,15.541666665972222,1413.8117300561244
+1,Time (d),Colony diameter (µm),PhysiCell,15.583333332638889,1418.847027108192
+1,Time (d),Colony diameter (µm),PhysiCell,15.624999999305555,1424.6776679918962
+1,Time (d),Colony diameter (µm),PhysiCell,15.666666665972222,1429.5159975557756
+1,Time (d),Colony diameter (µm),PhysiCell,15.708333332638889,1433.9662914806554
+1,Time (d),Colony diameter (µm),PhysiCell,15.749999999305555,1447.7253300744242
+1,Time (d),Colony diameter (µm),PhysiCell,15.791666665972222,1459.4114269288236
+1,Time (d),Colony diameter (µm),PhysiCell,15.833333332638889,1462.518203952757
+1,Time (d),Colony diameter (µm),PhysiCell,15.874999999305555,1467.41406650921
+1,Time (d),Colony diameter (µm),PhysiCell,15.916666665972222,1470.631428268936
+1,Time (d),Colony diameter (µm),PhysiCell,15.958333332638889,1473.7152271883203
+1,Time (d),Colony diameter (µm),PhysiCell,15.999999999305555,1477.0935911842437
+1,Time (d),Colony diameter (µm),PhysiCell,16.041666665972222,1480.044155172896
+1,Time (d),Colony diameter (µm),PhysiCell,16.08333333263889,1485.200737400292
+1,Time (d),Colony diameter (µm),PhysiCell,16.124999999305555,1493.0845213628943
+1,Time (d),Colony diameter (µm),PhysiCell,16.166666665972222,1501.3592667047292
+1,Time (d),Colony diameter (µm),PhysiCell,16.20833333263889,1511.1166604311038
+1,Time (d),Colony diameter (µm),PhysiCell,16.249999999305555,1520.4124480155035
+1,Time (d),Colony diameter (µm),PhysiCell,16.291666665972222,1527.526654760756
+1,Time (d),Colony diameter (µm),PhysiCell,16.33333333263889,1533.8605306814688
+1,Time (d),Colony diameter (µm),PhysiCell,16.374999999305555,1539.6782771448643
+1,Time (d),Colony diameter (µm),PhysiCell,16.416666665972222,1544.625855779194
+1,Time (d),Colony diameter (µm),PhysiCell,16.45833333263889,1548.7113100385654
+1,Time (d),Colony diameter (µm),PhysiCell,16.499999999305555,1556.8485946129797
+1,Time (d),Colony diameter (µm),PhysiCell,16.541666665972222,1565.6304618159338
+1,Time (d),Colony diameter (µm),PhysiCell,16.58333333263889,1571.6727633523014
+1,Time (d),Colony diameter (µm),PhysiCell,16.624999999305555,1576.5108245511426
+1,Time (d),Colony diameter (µm),PhysiCell,16.666666665972222,1580.772214339056
+1,Time (d),Colony diameter (µm),PhysiCell,16.70833333263889,1584.595253115026
+1,Time (d),Colony diameter (µm),PhysiCell,16.749999999305555,1588.9254162655484
+1,Time (d),Colony diameter (µm),PhysiCell,16.791666665972222,1593.417926010511
+1,Time (d),Colony diameter (µm),PhysiCell,16.83333333263889,1599.755754442518
+1,Time (d),Colony diameter (µm),PhysiCell,16.874999999305555,1607.476453101471
+1,Time (d),Colony diameter (µm),PhysiCell,16.916666665972222,1615.9658710519125
+1,Time (d),Colony diameter (µm),PhysiCell,16.95833333263889,1623.7855544184856
+1,Time (d),Colony diameter (µm),PhysiCell,16.999999999305555,1630.5719742251435
+1,Time (d),Colony diameter (µm),PhysiCell,17.041666665972222,1636.6916835801533
+1,Time (d),Colony diameter (µm),PhysiCell,17.08333333263889,1642.364224066701
+1,Time (d),Colony diameter (µm),PhysiCell,17.124999999305555,1647.5048864432315
+1,Time (d),Colony diameter (µm),PhysiCell,17.166666665972222,1652.1499877539245
+1,Time (d),Colony diameter (µm),PhysiCell,17.20833333263889,1656.717729305065
+1,Time (d),Colony diameter (µm),PhysiCell,17.249999999305555,1672.3151478279442
+1,Time (d),Colony diameter (µm),PhysiCell,17.291666665972222,1682.4427971619116
+1,Time (d),Colony diameter (µm),PhysiCell,17.33333333263889,1688.9747633543147
+1,Time (d),Colony diameter (µm),PhysiCell,17.374999999305555,1693.9001408082472
+1,Time (d),Colony diameter (µm),PhysiCell,17.416666665972222,1697.2697100882478
+1,Time (d),Colony diameter (µm),PhysiCell,17.45833333263889,1699.4391995716762
+1,Time (d),Colony diameter (µm),PhysiCell,17.499999999305555,1701.013696710319
+1,Time (d),Colony diameter (µm),PhysiCell,17.541666665972222,1702.4830809289324
+1,Time (d),Colony diameter (µm),PhysiCell,17.58333333263889,1706.2252912059907
+1,Time (d),Colony diameter (µm),PhysiCell,17.624999999305555,1713.3020776381543
+1,Time (d),Colony diameter (µm),PhysiCell,17.666666665972222,1721.4113023261857
+1,Time (d),Colony diameter (µm),PhysiCell,17.70833333263889,1728.6946343601198
+1,Time (d),Colony diameter (µm),PhysiCell,17.749999999305555,1735.0210488977668
+1,Time (d),Colony diameter (µm),PhysiCell,17.791666665972222,1740.8458288214283
+1,Time (d),Colony diameter (µm),PhysiCell,17.83333333263889,1746.8619175258714
+1,Time (d),Colony diameter (µm),PhysiCell,17.874999999305555,1752.8863099850914
+1,Time (d),Colony diameter (µm),PhysiCell,17.916666665972222,1758.5962592386888
+1,Time (d),Colony diameter (µm),PhysiCell,17.95833333263889,1764.0794921474585
+1,Time (d),Colony diameter (µm),PhysiCell,17.999999999305555,1776.2071646302593
+1,Time (d),Colony diameter (µm),PhysiCell,18.041666665972222,1787.250434490306
+1,Time (d),Colony diameter (µm),PhysiCell,18.08333333263889,1792.8056284040165
+1,Time (d),Colony diameter (µm),PhysiCell,18.124999999305555,1796.434197391261
+1,Time (d),Colony diameter (µm),PhysiCell,18.166666665972222,1799.517962874109
+1,Time (d),Colony diameter (µm),PhysiCell,18.20833333263889,1802.999861041514
+1,Time (d),Colony diameter (µm),PhysiCell,18.249999999305555,1806.3886721988324
+1,Time (d),Colony diameter (µm),PhysiCell,18.291666665972222,1809.7980544282896
+1,Time (d),Colony diameter (µm),PhysiCell,18.33333333263889,1815.5969444882496
+1,Time (d),Colony diameter (µm),PhysiCell,18.374999999305555,1825.094936660976
+1,Time (d),Colony diameter (µm),PhysiCell,18.416666665972222,1834.2110908417385
+1,Time (d),Colony diameter (µm),PhysiCell,18.45833333263889,1841.891798292457
+1,Time (d),Colony diameter (µm),PhysiCell,18.499999999305555,1848.7818648899529
+1,Time (d),Colony diameter (µm),PhysiCell,18.541666665972222,1854.821077284082
+1,Time (d),Colony diameter (µm),PhysiCell,18.58333333263889,1860.1700028796024
+1,Time (d),Colony diameter (µm),PhysiCell,18.624999999305555,1865.237912129891
+1,Time (d),Colony diameter (µm),PhysiCell,18.666666665972222,1870.8786828182124
+1,Time (d),Colony diameter (µm),PhysiCell,18.70833333263889,1876.9444672565023
+1,Time (d),Colony diameter (µm),PhysiCell,18.749999999305555,1887.6452989942084
+1,Time (d),Colony diameter (µm),PhysiCell,18.791666665972222,1893.787251313625
+1,Time (d),Colony diameter (µm),PhysiCell,18.83333333263889,1898.6285047243591
+1,Time (d),Colony diameter (µm),PhysiCell,18.874999999305555,1902.9955057218997
+1,Time (d),Colony diameter (µm),PhysiCell,18.916666665972222,1907.341141692159
+1,Time (d),Colony diameter (µm),PhysiCell,18.95833333263889,1911.3291081028185
+1,Time (d),Colony diameter (µm),PhysiCell,18.999999999305555,1914.887610132283
+1,Time (d),Colony diameter (µm),PhysiCell,19.041666665972222,1918.168354029104
+1,Time (d),Colony diameter (µm),PhysiCell,19.08333333263889,1923.992778619712
+1,Time (d),Colony diameter (µm),PhysiCell,19.124999999305555,1932.304173948819
+1,Time (d),Colony diameter (µm),PhysiCell,19.166666665972222,1940.8854867693533
+1,Time (d),Colony diameter (µm),PhysiCell,19.20833333263889,1949.737334975297
+1,Time (d),Colony diameter (µm),PhysiCell,19.24999999861111,1958.7185411119488
+1,Time (d),Colony diameter (µm),PhysiCell,19.291666665277777,1965.677933921237
+1,Time (d),Colony diameter (µm),PhysiCell,19.333333331944445,1971.5147477670707
+1,Time (d),Colony diameter (µm),PhysiCell,19.37499999861111,1976.6264383576583
+1,Time (d),Colony diameter (µm),PhysiCell,19.416666665277777,1981.1016534026835
+1,Time (d),Colony diameter (µm),PhysiCell,19.458333331944445,1985.0897577625271
+1,Time (d),Colony diameter (µm),PhysiCell,19.49999999861111,1991.4342049292595
+1,Time (d),Colony diameter (µm),PhysiCell,19.541666665277777,1999.441899072468
+1,Time (d),Colony diameter (µm),PhysiCell,19.583333331944445,2005.0370647570808
+1,Time (d),Colony diameter (µm),PhysiCell,19.62499999861111,2009.8217074222864
+1,Time (d),Colony diameter (µm),PhysiCell,19.666666665277777,2014.0716530399288
+1,Time (d),Colony diameter (µm),PhysiCell,19.708333331944445,2018.176911896908
+1,Time (d),Colony diameter (µm),PhysiCell,19.74999999861111,2021.5873009833624
+1,Time (d),Colony diameter (µm),PhysiCell,19.791666665277777,2024.779121199188
+1,Time (d),Colony diameter (µm),PhysiCell,19.833333331944445,2030.3568772107092
+1,Time (d),Colony diameter (µm),PhysiCell,19.87499999861111,2038.1967665748853
+1,Time (d),Colony diameter (µm),PhysiCell,19.916666665277777,2046.9060751532647
+1,Time (d),Colony diameter (µm),PhysiCell,19.958333331944445,2056.4049341827804
+1,Time (d),Colony diameter (µm),PhysiCell,19.99999999861111,2066.352855388343
+1,Time (d),Colony diameter (µm),PhysiCell,20.041666665277777,2074.033931752876
+1,Time (d),Colony diameter (µm),PhysiCell,20.083333331944445,2080.0742987088515
+1,Time (d),Colony diameter (µm),PhysiCell,20.12499999861111,2085.252695749599
+1,Time (d),Colony diameter (µm),PhysiCell,20.166666665277777,2089.531433587653
+1,Time (d),Colony diameter (µm),PhysiCell,20.208333331944445,2093.791398881922
+1,Time (d),Colony diameter (µm),PhysiCell,20.24999999861111,2104.7123982101784
+1,Time (d),Colony diameter (µm),PhysiCell,20.291666665277777,2114.0929563990594
+1,Time (d),Colony diameter (µm),PhysiCell,20.333333331944445,2120.3244712958813
+1,Time (d),Colony diameter (µm),PhysiCell,20.37499999861111,2124.5451883778564
+1,Time (d),Colony diameter (µm),PhysiCell,20.416666665277777,2127.6194865829984
+1,Time (d),Colony diameter (µm),PhysiCell,20.458333331944445,2130.594293083266
+1,Time (d),Colony diameter (µm),PhysiCell,20.49999999861111,2133.428457055191
+1,Time (d),Colony diameter (µm),PhysiCell,20.541666665277777,2136.150479208049
+1,Time (d),Colony diameter (µm),PhysiCell,20.583333331944445,2141.211723333677
+1,Time (d),Colony diameter (µm),PhysiCell,20.62499999861111,2148.824261057985
+1,Time (d),Colony diameter (µm),PhysiCell,20.666666665277777,2157.748241747277
+1,Time (d),Colony diameter (µm),PhysiCell,20.708333331944445,2165.1139501297944
+1,Time (d),Colony diameter (µm),PhysiCell,20.74999999861111,2173.084829419639
+1,Time (d),Colony diameter (µm),PhysiCell,20.791666665277777,2179.098925616595
+1,Time (d),Colony diameter (µm),PhysiCell,20.833333331944445,2183.956029443492
+1,Time (d),Colony diameter (µm),PhysiCell,20.87499999861111,2189.3898649534
+1,Time (d),Colony diameter (µm),PhysiCell,20.916666665277777,2194.8638579913986
+1,Time (d),Colony diameter (µm),PhysiCell,20.958333331944445,2199.30737528954
+1,Time (d),Colony diameter (µm),PhysiCell,20.99999999861111,2210.542419463936
+1,Time (d),Colony diameter (µm),PhysiCell,21.041666665277777,2222.262200171027
+1,Time (d),Colony diameter (µm),PhysiCell,21.083333331944445,2227.7910089549723
+1,Time (d),Colony diameter (µm),PhysiCell,21.12499999861111,2232.3154998328846
+1,Time (d),Colony diameter (µm),PhysiCell,21.166666665277777,2235.5704583990573
+1,Time (d),Colony diameter (µm),PhysiCell,21.208333331944445,2238.7358332306712
+1,Time (d),Colony diameter (µm),PhysiCell,21.24999999861111,2241.944288760784
+1,Time (d),Colony diameter (µm),PhysiCell,21.291666665277777,2244.802440988229
+1,Time (d),Colony diameter (µm),PhysiCell,21.333333331944445,2249.9427979219445
+1,Time (d),Colony diameter (µm),PhysiCell,21.37499999861111,2256.845621801658
+1,Time (d),Colony diameter (µm),PhysiCell,21.416666665277777,2263.914458104798
+1,Time (d),Colony diameter (µm),PhysiCell,21.458333331944445,2270.887892564984
+1,Time (d),Colony diameter (µm),PhysiCell,21.49999999861111,2278.481206164186
+1,Time (d),Colony diameter (µm),PhysiCell,21.541666665277777,2285.0626729948704
+1,Time (d),Colony diameter (µm),PhysiCell,21.583333331944445,2291.267600011342
+1,Time (d),Colony diameter (µm),PhysiCell,21.62499999861111,2296.611581654577
+1,Time (d),Colony diameter (µm),PhysiCell,21.666666665277777,2301.874208187547
+1,Time (d),Colony diameter (µm),PhysiCell,21.708333331944445,2306.7007967145355
+1,Time (d),Colony diameter (µm),PhysiCell,21.74999999861111,2318.0042280899315
+1,Time (d),Colony diameter (µm),PhysiCell,21.791666665277777,2328.553004427914
+1,Time (d),Colony diameter (µm),PhysiCell,21.833333331944445,2334.227375330528
+1,Time (d),Colony diameter (µm),PhysiCell,21.87499999861111,2339.2420467397287
+1,Time (d),Colony diameter (µm),PhysiCell,21.916666665277777,2343.753651838222
+1,Time (d),Colony diameter (µm),PhysiCell,21.958333331944445,2347.607433749069
+1,Time (d),Colony diameter (µm),PhysiCell,21.99999999861111,2351.064821140438
+1,Time (d),Colony diameter (µm),PhysiCell,22.041666665277777,2354.274059772735
+1,Time (d),Colony diameter (µm),PhysiCell,22.083333331944445,2359.6146765648937
+1,Time (d),Colony diameter (µm),PhysiCell,22.12499999861111,2367.0348235113984
+1,Time (d),Colony diameter (µm),PhysiCell,22.166666665277777,2373.756907052538
+1,Time (d),Colony diameter (µm),PhysiCell,22.208333331944445,2382.013831301281
+1,Time (d),Colony diameter (µm),PhysiCell,22.24999999861111,2390.440836746813
+1,Time (d),Colony diameter (µm),PhysiCell,22.291666665277777,2398.0367995961547
+1,Time (d),Colony diameter (µm),PhysiCell,22.333333331944445,2403.815424992144
+1,Time (d),Colony diameter (µm),PhysiCell,22.37499999861111,2408.6859333570355
+1,Time (d),Colony diameter (µm),PhysiCell,22.416666665277777,2412.8164403726355
+1,Time (d),Colony diameter (µm),PhysiCell,22.458333331944445,2416.8581713264803
+1,Time (d),Colony diameter (µm),PhysiCell,22.49999999861111,2429.1656925617804
+1,Time (d),Colony diameter (µm),PhysiCell,22.541666665277777,2436.9322457194976
+1,Time (d),Colony diameter (µm),PhysiCell,22.583333331944445,2442.461003161198
+1,Time (d),Colony diameter (µm),PhysiCell,22.62499999861111,2447.3913284858927
+1,Time (d),Colony diameter (µm),PhysiCell,22.666666665277777,2451.786255898768
+1,Time (d),Colony diameter (µm),PhysiCell,22.708333331944445,2455.7080796436167
+1,Time (d),Colony diameter (µm),PhysiCell,22.74999999861111,2459.525192197015
+1,Time (d),Colony diameter (µm),PhysiCell,22.791666665277777,2463.07723599422
+1,Time (d),Colony diameter (µm),PhysiCell,22.833333331944445,2468.8131388853617
+1,Time (d),Colony diameter (µm),PhysiCell,22.87499999861111,2476.9836530620023
+1,Time (d),Colony diameter (µm),PhysiCell,22.916666665277777,2485.7816441611917
+1,Time (d),Colony diameter (µm),PhysiCell,22.958333331944445,2493.232727734134
+1,Time (d),Colony diameter (µm),PhysiCell,22.99999999861111,2499.5705682840166
+1,Time (d),Colony diameter (µm),PhysiCell,23.041666665277777,2505.9837994792224
+1,Time (d),Colony diameter (µm),PhysiCell,23.083333331944445,2511.6149688790865
+1,Time (d),Colony diameter (µm),PhysiCell,23.12499999861111,2517.408499168814
+1,Time (d),Colony diameter (µm),PhysiCell,23.166666665277777,2523.6532567395734
+1,Time (d),Colony diameter (µm),PhysiCell,23.208333331944445,2529.553863107438
+1,Time (d),Colony diameter (µm),PhysiCell,23.24999999861111,2541.0378981110703
+1,Time (d),Colony diameter (µm),PhysiCell,23.291666665277777,2551.05775147606
+1,Time (d),Colony diameter (µm),PhysiCell,23.333333331944445,2558.2103324969635
+1,Time (d),Colony diameter (µm),PhysiCell,23.37499999861111,2563.827944115988
+1,Time (d),Colony diameter (µm),PhysiCell,23.416666665277777,2567.877166208018
+1,Time (d),Colony diameter (µm),PhysiCell,23.458333331944445,2571.07691862354
+1,Time (d),Colony diameter (µm),PhysiCell,23.49999999861111,2574.244087617426
+1,Time (d),Colony diameter (µm),PhysiCell,23.541666665277777,2577.242803234937
+1,Time (d),Colony diameter (µm),PhysiCell,23.583333331944445,2582.4303686001376
+1,Time (d),Colony diameter (µm),PhysiCell,23.62499999861111,2589.75630820713
+1,Time (d),Colony diameter (µm),PhysiCell,23.666666665277777,2597.2039243085683
+1,Time (d),Colony diameter (µm),PhysiCell,23.708333331944445,2605.6950315502177
+1,Time (d),Colony diameter (µm),PhysiCell,23.74999999861111,2614.831974177874
+1,Time (d),Colony diameter (µm),PhysiCell,23.791666665277777,2623.276236716312
+1,Time (d),Colony diameter (µm),PhysiCell,23.833333331944445,2629.9447430016044
+1,Time (d),Colony diameter (µm),PhysiCell,23.87499999861111,2635.3661859970643
+1,Time (d),Colony diameter (µm),PhysiCell,23.916666665277777,2639.906508465252
+1,Time (d),Colony diameter (µm),PhysiCell,23.958333331944445,2644.1977943295774
+1,Time (d),Colony diameter (µm),PhysiCell,23.99999999861111,2654.07618811409
+1,Time (d),Colony diameter (µm),PhysiCell,24.041666665277777,2664.6801747009517
+1,Time (d),Colony diameter (µm),PhysiCell,24.083333331944445,2671.3377379596927
+1,Time (d),Colony diameter (µm),PhysiCell,24.12499999861111,2676.3993796600616
+1,Time (d),Colony diameter (µm),PhysiCell,24.166666665277777,2679.7866373487805
+1,Time (d),Colony diameter (µm),PhysiCell,24.208333331944445,2682.87353477534
+1,Time (d),Colony diameter (µm),PhysiCell,24.24999999861111,2686.5022512412497
+1,Time (d),Colony diameter (µm),PhysiCell,24.291666665277777,2689.9529532167417
+1,Time (d),Colony diameter (µm),PhysiCell,24.333333331944445,2695.693926553666
+1,Time (d),Colony diameter (µm),PhysiCell,24.37499999861111,2703.326898621631
+1,Time (d),Colony diameter (µm),PhysiCell,24.416666665277777,2710.9599039633904
+1,Time (d),Colony diameter (µm),PhysiCell,24.458333331944445,2717.95157754658
+1,Time (d),Colony diameter (µm),PhysiCell,24.49999999861111,2725.001881379143
+1,Time (d),Colony diameter (µm),PhysiCell,24.541666665277777,2731.5990716872884
+1,Time (d),Colony diameter (µm),PhysiCell,24.583333331944445,2738.928595895085
+1,Time (d),Colony diameter (µm),PhysiCell,24.62499999861111,2744.565015416837
+1,Time (d),Colony diameter (µm),PhysiCell,24.666666665277777,2749.3919856818525
+1,Time (d),Colony diameter (µm),PhysiCell,24.708333331944445,2753.9578830455425
+1,Time (d),Colony diameter (µm),PhysiCell,24.74999999861111,2765.411437430917
+1,Time (d),Colony diameter (µm),PhysiCell,24.791666665277777,2775.865242265385
+1,Time (d),Colony diameter (µm),PhysiCell,24.833333331944445,2781.574676503195
+1,Time (d),Colony diameter (µm),PhysiCell,24.87499999861111,2786.03059128454
+1,Time (d),Colony diameter (µm),PhysiCell,24.916666665277777,2789.906456152617
+1,Time (d),Colony diameter (µm),PhysiCell,24.958333331944445,2793.1487434261644
+1,Time (d),Colony diameter (µm),PhysiCell,24.99999999861111,2795.9807446546365
+1,Time (d),Colony diameter (µm),PhysiCell,25.041666665277777,2798.162633812597
+1,Time (d),Colony diameter (µm),PhysiCell,25.083333331944445,2802.4045852861864
+1,Time (d),Colony diameter (µm),PhysiCell,25.12499999861111,2809.789854959993
+1,Time (d),Colony diameter (µm),PhysiCell,25.166666665277777,2817.8870258290617
+1,Time (d),Colony diameter (µm),PhysiCell,25.208333331944445,2825.41065314813
+1,Time (d),Colony diameter (µm),PhysiCell,25.24999999861111,2832.409761379117
+1,Time (d),Colony diameter (µm),PhysiCell,25.291666665277777,2838.621005910257
+1,Time (d),Colony diameter (µm),PhysiCell,25.333333331944445,2846.522918761949
+1,Time (d),Colony diameter (µm),PhysiCell,25.37499999861111,2852.46862548634
+1,Time (d),Colony diameter (µm),PhysiCell,25.416666665277777,2857.1446457814354
+1,Time (d),Colony diameter (µm),PhysiCell,25.458333331944445,2861.27377800516
+1,Time (d),Colony diameter (µm),PhysiCell,25.49999999861111,2872.1821145459458
+1,Time (d),Colony diameter (µm),PhysiCell,25.541666665972222,2879.6087193070825
+1,Time (d),Colony diameter (µm),PhysiCell,25.58333333263889,2883.3889629486325
+1,Time (d),Colony diameter (µm),PhysiCell,25.624999999305555,2886.3306368579915
+1,Time (d),Colony diameter (µm),PhysiCell,25.666666665972222,2889.9519649873832
+1,Time (d),Colony diameter (µm),PhysiCell,25.70833333263889,2893.3686958339995
+1,Time (d),Colony diameter (µm),PhysiCell,25.749999999305555,2896.5354048205654
+1,Time (d),Colony diameter (µm),PhysiCell,25.791666665972222,2899.5949432110647
+1,Time (d),Colony diameter (µm),PhysiCell,25.83333333263889,2904.9471532735174
+1,Time (d),Colony diameter (µm),PhysiCell,25.874999999305555,2912.838135081594
+1,Time (d),Colony diameter (µm),PhysiCell,25.916666665972222,2921.524907841153
+1,Time (d),Colony diameter (µm),PhysiCell,25.95833333263889,2929.218549720955
+1,Time (d),Colony diameter (µm),PhysiCell,25.999999999305555,2935.902532175367
+1,Time (d),Colony diameter (µm),PhysiCell,26.041666665972222,2942.475803862945
+1,Time (d),Colony diameter (µm),PhysiCell,26.08333333263889,2949.4542816355524
+1,Time (d),Colony diameter (µm),PhysiCell,26.124999999305555,2955.3393538682794
+1,Time (d),Colony diameter (µm),PhysiCell,26.166666665972222,2961.2841890908
+1,Time (d),Colony diameter (µm),PhysiCell,26.20833333263889,2966.1961495306487
+1,Time (d),Colony diameter (µm),PhysiCell,26.249999999305555,2973.5914385948363
+1,Time (d),Colony diameter (µm),PhysiCell,26.291666665972222,2983.6224947664605
+1,Time (d),Colony diameter (µm),PhysiCell,26.33333333263889,2990.2595740133365
+1,Time (d),Colony diameter (µm),PhysiCell,26.374999999305555,2995.295866766363
+1,Time (d),Colony diameter (µm),PhysiCell,26.416666665972222,2999.7448086410523
+1,Time (d),Colony diameter (µm),PhysiCell,26.45833333263889,3003.429378677655
+1,Time (d),Colony diameter (µm),PhysiCell,26.499999999305555,3006.538867778484
+1,Time (d),Colony diameter (µm),PhysiCell,26.541666665972222,3009.9022064419296
+1,Time (d),Colony diameter (µm),PhysiCell,26.58333333263889,3015.5532519358057
+1,Time (d),Colony diameter (µm),PhysiCell,26.624999999305555,3023.363916230815
+1,Time (d),Colony diameter (µm),PhysiCell,26.666666665972222,3032.7662904761123
+1,Time (d),Colony diameter (µm),PhysiCell,26.70833333263889,3044.457582519037
+1,Time (d),Colony diameter (µm),PhysiCell,26.749999999305555,3055.6508243396447
+1,Time (d),Colony diameter (µm),PhysiCell,26.791666665972222,3063.9651730106816
+1,Time (d),Colony diameter (µm),PhysiCell,26.83333333263889,3070.540812659314
+1,Time (d),Colony diameter (µm),PhysiCell,26.874999999305555,3076.080593639031
+1,Time (d),Colony diameter (µm),PhysiCell,26.916666665972222,3080.9913417349017
+1,Time (d),Colony diameter (µm),PhysiCell,26.95833333263889,3085.2878589063007
+1,Time (d),Colony diameter (µm),PhysiCell,26.999999999305555,3091.5970391964165
+1,Time (d),Colony diameter (µm),TiSim,14.0,1089.386
+1,Time (d),Colony diameter (µm),TiSim,14.1,1103.568
+1,Time (d),Colony diameter (µm),TiSim,14.2,1119.31
+1,Time (d),Colony diameter (µm),TiSim,14.3,1135.278
+1,Time (d),Colony diameter (µm),TiSim,14.4,1151.256
+1,Time (d),Colony diameter (µm),TiSim,14.5,1165.912
+1,Time (d),Colony diameter (µm),TiSim,14.6,1180.744
+1,Time (d),Colony diameter (µm),TiSim,14.7,1195.348
+1,Time (d),Colony diameter (µm),TiSim,14.8,1209.342
+1,Time (d),Colony diameter (µm),TiSim,14.9,1225.006
+1,Time (d),Colony diameter (µm),TiSim,15.0,1241.24
+1,Time (d),Colony diameter (µm),TiSim,15.1,1256.848
+1,Time (d),Colony diameter (µm),TiSim,15.2,1272.048
+1,Time (d),Colony diameter (µm),TiSim,15.3,1286.954
+1,Time (d),Colony diameter (µm),TiSim,15.4,1302.04
+1,Time (d),Colony diameter (µm),TiSim,15.5,1315.958
+1,Time (d),Colony diameter (µm),TiSim,15.6,1330.542
+1,Time (d),Colony diameter (µm),TiSim,15.7,1346.256
+1,Time (d),Colony diameter (µm),TiSim,15.8,1362.286
+1,Time (d),Colony diameter (µm),TiSim,15.9,1378.342
+1,Time (d),Colony diameter (µm),TiSim,16.0,1394.078
+1,Time (d),Colony diameter (µm),TiSim,16.1,1408.376
+1,Time (d),Colony diameter (µm),TiSim,16.2,1422.68
+1,Time (d),Colony diameter (µm),TiSim,16.3,1437.93
+1,Time (d),Colony diameter (µm),TiSim,16.4,1453.0
+1,Time (d),Colony diameter (µm),TiSim,16.5,1469.114
+1,Time (d),Colony diameter (µm),TiSim,16.6,1485.464
+1,Time (d),Colony diameter (µm),TiSim,16.7,1500.638
+1,Time (d),Colony diameter (µm),TiSim,16.8,1515.616
+1,Time (d),Colony diameter (µm),TiSim,16.9,1530.528
+1,Time (d),Colony diameter (µm),TiSim,17.0,1545.57
+1,Time (d),Colony diameter (µm),TiSim,17.1,1560.702
+1,Time (d),Colony diameter (µm),TiSim,17.2,1576.296
+1,Time (d),Colony diameter (µm),TiSim,17.3,1592.328
+1,Time (d),Colony diameter (µm),TiSim,17.4,1608.668
+1,Time (d),Colony diameter (µm),TiSim,17.5,1624.544
+1,Time (d),Colony diameter (µm),TiSim,17.6,1639.492
+1,Time (d),Colony diameter (µm),TiSim,17.7,1654.58
+1,Time (d),Colony diameter (µm),TiSim,17.8,1669.654
+1,Time (d),Colony diameter (µm),TiSim,17.9,1685.52
+1,Time (d),Colony diameter (µm),TiSim,18.0,1701.146
+1,Time (d),Colony diameter (µm),TiSim,18.1,1717.098
+1,Time (d),Colony diameter (µm),TiSim,18.2,1732.826
+1,Time (d),Colony diameter (µm),TiSim,18.3,1748.336
+1,Time (d),Colony diameter (µm),TiSim,18.4,1764.138
+1,Time (d),Colony diameter (µm),TiSim,18.5,1779.028
+1,Time (d),Colony diameter (µm),TiSim,18.6,1793.998
+1,Time (d),Colony diameter (µm),TiSim,18.7,1809.672
+1,Time (d),Colony diameter (µm),TiSim,18.8,1825.508
+1,Time (d),Colony diameter (µm),TiSim,18.9,1841.588
+1,Time (d),Colony diameter (µm),TiSim,19.0,1857.916
+1,Time (d),Colony diameter (µm),TiSim,19.1,1873.014
+1,Time (d),Colony diameter (µm),TiSim,19.2,1888.642
+1,Time (d),Colony diameter (µm),TiSim,19.3,1903.698
+1,Time (d),Colony diameter (µm),TiSim,19.4,1919.298
+1,Time (d),Colony diameter (µm),TiSim,19.5,1934.604
+1,Time (d),Colony diameter (µm),TiSim,19.6,1950.46
+1,Time (d),Colony diameter (µm),TiSim,19.7,1966.482
+1,Time (d),Colony diameter (µm),TiSim,19.8,1982.37
+1,Time (d),Colony diameter (µm),TiSim,19.9,1997.524
+1,Time (d),Colony diameter (µm),TiSim,20.0,2012.56
+1,Time (d),Colony diameter (µm),TiSim,20.1,2028.24
+1,Time (d),Colony diameter (µm),TiSim,20.2,2044.48
+1,Time (d),Colony diameter (µm),TiSim,20.3,2060.3
+1,Time (d),Colony diameter (µm),TiSim,20.4,2075.66
+1,Time (d),Colony diameter (µm),TiSim,20.5,2091.54
+1,Time (d),Colony diameter (µm),TiSim,20.6,2107.3
+1,Time (d),Colony diameter (µm),TiSim,20.7,2122.66
+1,Time (d),Colony diameter (µm),TiSim,20.8,2138.08
+1,Time (d),Colony diameter (µm),TiSim,20.9,2153.78
+1,Time (d),Colony diameter (µm),TiSim,21.0,2169.66
+1,Time (d),Colony diameter (µm),TiSim,21.1,2185.38
+1,Time (d),Colony diameter (µm),TiSim,21.2,2200.86
+1,Time (d),Colony diameter (µm),TiSim,21.3,2216.84
+1,Time (d),Colony diameter (µm),TiSim,21.4,2233.22
+1,Time (d),Colony diameter (µm),TiSim,21.5,2248.68
+1,Time (d),Colony diameter (µm),TiSim,21.6,2264.5
+1,Time (d),Colony diameter (µm),TiSim,21.7,2279.78
+1,Time (d),Colony diameter (µm),TiSim,21.8,2295.54
+1,Time (d),Colony diameter (µm),TiSim,21.9,2310.92
+1,Time (d),Colony diameter (µm),TiSim,22.0,2326.56
+1,Time (d),Colony diameter (µm),TiSim,22.1,2342.46
+1,Time (d),Colony diameter (µm),TiSim,22.2,2358.46
+1,Time (d),Colony diameter (µm),TiSim,22.3,2374.24
+1,Time (d),Colony diameter (µm),TiSim,22.4,2390.28
+1,Time (d),Colony diameter (µm),TiSim,22.5,2405.64
+1,Time (d),Colony diameter (µm),TiSim,22.6,2421.14
+1,Time (d),Colony diameter (µm),TiSim,22.7,2436.6
+1,Time (d),Colony diameter (µm),TiSim,22.8,2452.94
+1,Time (d),Colony diameter (µm),TiSim,22.9,2468.54
+1,Time (d),Colony diameter (µm),TiSim,23.0,2484.64
+1,Time (d),Colony diameter (µm),TiSim,23.1,2500.18
+1,Time (d),Colony diameter (µm),TiSim,23.2,2515.88
+1,Time (d),Colony diameter (µm),TiSim,23.3,2531.42
+1,Time (d),Colony diameter (µm),TiSim,23.4,2547.44
+1,Time (d),Colony diameter (µm),TiSim,23.5,2563.16
+1,Time (d),Colony diameter (µm),TiSim,23.6,2578.84
+1,Time (d),Colony diameter (µm),TiSim,23.7,2594.52
+1,Time (d),Colony diameter (µm),TiSim,23.8,2610.44
+1,Time (d),Colony diameter (µm),TiSim,23.9,2626.58
+1,Time (d),Colony diameter (µm),TiSim,24.0,2642.22
+1,Time (d),Colony diameter (µm),TiSim,24.1,2658.02
+1,Time (d),Colony diameter (µm),TiSim,24.2,2672.96
+1,Time (d),Colony diameter (µm),TiSim,24.3,2688.48
+1,Time (d),Colony diameter (µm),TiSim,24.4,2704.24
+1,Time (d),Colony diameter (µm),TiSim,24.5,2720.0
+1,Time (d),Colony diameter (µm),TiSim,24.6,2736.52
+1,Time (d),Colony diameter (µm),TiSim,24.7,2752.56
+1,Time (d),Colony diameter (µm),TiSim,24.8,2768.16
+1,Time (d),Colony diameter (µm),TiSim,24.9,2783.56
+1,Time (d),Colony diameter (µm),TiSim,25.0,2799.0
+1,Time (d),Colony diameter (µm),TiSim,25.1,2815.02
+1,Time (d),Colony diameter (µm),TiSim,25.2,2830.72
+1,Time (d),Colony diameter (µm),TiSim,25.3,2846.62
+1,Time (d),Colony diameter (µm),TiSim,25.4,2862.54
+1,Time (d),Colony diameter (µm),TiSim,25.5,2878.44
+1,Time (d),Colony diameter (µm),TiSim,25.6,2893.82
+1,Time (d),Colony diameter (µm),TiSim,25.7,2909.2
+1,Time (d),Colony diameter (µm),TiSim,25.8,2925.08
+1,Time (d),Colony diameter (µm),TiSim,25.9,2941.24
+1,Time (d),Colony diameter (µm),Experimental,14.0,1140.0
+1,Time (d),Colony diameter (µm),Experimental,16.083333333333332,1400.0
+1,Time (d),Colony diameter (µm),Experimental,17.0,1590.0
+1,Time (d),Colony diameter (µm),Experimental,20.041666666666668,2040.0
+1,Time (d),Colony diameter (µm),Experimental,21.083333333333332,2250.0
+1,Time (d),Colony diameter (µm),Experimental,26.916666666666668,3040.0
+2,Time (d),Deviation from experiment (µm),BioDynaMo,14.0,-20.0
+2,Time (d),Deviation from experiment (µm),BioDynaMo,14.8333333333333,-39.69288862817598
+2,Time (d),Deviation from experiment (µm),BioDynaMo,15.6666666666667,-24.679651130594266
+2,Time (d),Deviation from experiment (µm),BioDynaMo,16.5,-37.41903491598646
+2,Time (d),Deviation from experiment (µm),BioDynaMo,17.3333333333333,-72.19136597891566
+2,Time (d),Deviation from experiment (µm),BioDynaMo,18.1666666666666,-75.01129784742739
+2,Time (d),Deviation from experiment (µm),BioDynaMo,18.9999999999999,-72.77582129408938
+2,Time (d),Deviation from experiment (µm),BioDynaMo,19.8333333333332,-75.66933376429097
+2,Time (d),Deviation from experiment (µm),BioDynaMo,20.6666666666665,-114.31777286062697
+2,Time (d),Deviation from experiment (µm),BioDynaMo,21.4999999999998,-130.98912650628472
+2,Time (d),Deviation from experiment (µm),BioDynaMo,22.333333333333,-124.73721895293966
+2,Time (d),Deviation from experiment (µm),BioDynaMo,23.1666666666663,-113.7198288838672
+2,Time (d),Deviation from experiment (µm),BioDynaMo,23.9999999999996,-103.5051903374756
+2,Time (d),Deviation from experiment (µm),BioDynaMo,24.8333333333329,-101.60706297522393
+2,Time (d),Deviation from experiment (µm),BioDynaMo,25.6666666666665,-91.49698354019301
+2,Time (d),Deviation from experiment (µm),BioDynaMo,26.5,-81.94846703172834
+2,Time (d),Deviation from experiment (µm),Chaste,14.0,-24.59999999999991
+2,Time (d),Deviation from experiment (µm),Chaste,14.166666666666666,-28.0
+2,Time (d),Deviation from experiment (µm),Chaste,14.333333333333334,-22.490000000000236
+2,Time (d),Deviation from experiment (µm),Chaste,14.5,-11.930000000000064
+2,Time (d),Deviation from experiment (µm),Chaste,14.666666666666666,-3.8099999999999454
+2,Time (d),Deviation from experiment (µm),Chaste,14.833333333333334,-7.770000000000209
+2,Time (d),Deviation from experiment (µm),Chaste,15.0,-2.0700000000001637
+2,Time (d),Deviation from experiment (µm),Chaste,15.166666666666666,4.930000000000064
+2,Time (d),Deviation from experiment (µm),Chaste,15.333333333333334,8.730000000000018
+2,Time (d),Deviation from experiment (µm),Chaste,15.5,17.019999999999982
+2,Time (d),Deviation from experiment (µm),Chaste,15.666666666666666,11.480000000000018
+2,Time (d),Deviation from experiment (µm),Chaste,15.833333333333334,17.309999999999718
+2,Time (d),Deviation from experiment (µm),Chaste,16.0,29.029999999999973
+2,Time (d),Deviation from experiment (µm),Chaste,16.166666666666668,20.737272727272284
+2,Time (d),Deviation from experiment (µm),Chaste,16.333333333333332,15.531818181818153
+2,Time (d),Deviation from experiment (µm),Chaste,16.5,4.666363636363485
+2,Time (d),Deviation from experiment (µm),Chaste,16.666666666666668,0.9409090909086899
+2,Time (d),Deviation from experiment (µm),Chaste,16.833333333333332,-7.394545454545323
+2,Time (d),Deviation from experiment (µm),Chaste,17.0,-19.6099999999999
+2,Time (d),Deviation from experiment (µm),Chaste,17.166666666666668,-17.057534246575642
+2,Time (d),Deviation from experiment (µm),Chaste,17.333333333333332,-18.29506849315044
+2,Time (d),Deviation from experiment (µm),Chaste,17.5,-18.522602739725926
+2,Time (d),Deviation from experiment (µm),Chaste,17.666666666666668,-23.45013698630146
+2,Time (d),Deviation from experiment (µm),Chaste,17.833333333333332,-16.86767123287632
+2,Time (d),Deviation from experiment (µm),Chaste,18.0,-15.205205479451934
+2,Time (d),Deviation from experiment (µm),Chaste,18.166666666666668,-20.202739726027403
+2,Time (d),Deviation from experiment (µm),Chaste,18.333333333333332,-17.26027397260259
+2,Time (d),Deviation from experiment (µm),Chaste,18.5,-12.23780821917785
+2,Time (d),Deviation from experiment (µm),Chaste,18.666666666666668,-17.405342465753392
+2,Time (d),Deviation from experiment (µm),Chaste,18.833333333333332,-7.282876712328516
+2,Time (d),Deviation from experiment (µm),Chaste,19.0,-12.510410958903776
+2,Time (d),Deviation from experiment (µm),Chaste,19.166666666666668,-10.677945205479546
+2,Time (d),Deviation from experiment (µm),Chaste,19.333333333333332,-6.775479452054469
+2,Time (d),Deviation from experiment (µm),Chaste,19.5,-10.673013698629802
+2,Time (d),Deviation from experiment (µm),Chaste,19.666666666666668,-5.080547945205581
+2,Time (d),Deviation from experiment (µm),Chaste,19.833333333333332,-5.37808219178055
+2,Time (d),Deviation from experiment (µm),Chaste,20.0,-3.4456164383559553
+2,Time (d),Deviation from experiment (µm),Chaste,20.166666666666668,-0.3200000000001637
+2,Time (d),Deviation from experiment (µm),Chaste,20.333333333333332,-13.919999999999618
+2,Time (d),Deviation from experiment (µm),Chaste,20.5,-19.559999999999945
+2,Time (d),Deviation from experiment (µm),Chaste,20.666666666666668,-28.32000000000062
+2,Time (d),Deviation from experiment (µm),Chaste,20.833333333333332,-40.61000000000013
+2,Time (d),Deviation from experiment (µm),Chaste,21.0,-48.30000000000018
+2,Time (d),Deviation from experiment (µm),Chaste,21.166666666666668,-47.94571428571453
+2,Time (d),Deviation from experiment (µm),Chaste,21.333333333333332,-47.657142857142844
+2,Time (d),Deviation from experiment (µm),Chaste,21.5,-39.34857142857163
+2,Time (d),Deviation from experiment (µm),Chaste,21.666666666666668,-34.36000000000058
+2,Time (d),Deviation from experiment (µm),Chaste,21.833333333333332,-38.55142857142846
+2,Time (d),Deviation from experiment (µm),Chaste,22.0,-30.772857142857447
+2,Time (d),Deviation from experiment (µm),Chaste,22.166666666666668,-29.144285714285616
+2,Time (d),Deviation from experiment (µm),Chaste,22.333333333333332,-28.215714285714057
+2,Time (d),Deviation from experiment (µm),Chaste,22.5,-24.057142857142935
+2,Time (d),Deviation from experiment (µm),Chaste,22.666666666666668,-19.39857142857136
+2,Time (d),Deviation from experiment (µm),Chaste,22.833333333333332,-19.110000000000127
+2,Time (d),Deviation from experiment (µm),Chaste,23.0,-16.67142857142835
+2,Time (d),Deviation from experiment (µm),Chaste,23.166666666666668,-12.072857142857174
+2,Time (d),Deviation from experiment (µm),Chaste,23.333333333333332,-12.664285714285143
+2,Time (d),Deviation from experiment (µm),Chaste,23.5,-4.905714285714112
+2,Time (d),Deviation from experiment (µm),Chaste,23.666666666666668,-5.257142857143208
+2,Time (d),Deviation from experiment (µm),Chaste,23.833333333333332,-6.378571428570922
+2,Time (d),Deviation from experiment (µm),Chaste,24.0,3.5900000000001455
+2,Time (d),Deviation from experiment (µm),Chaste,24.166666666666668,0.4785714285717404
+2,Time (d),Deviation from experiment (µm),Chaste,24.333333333333332,6.02714285714319
+2,Time (d),Deviation from experiment (µm),Chaste,24.5,11.095714285714166
+2,Time (d),Deviation from experiment (µm),Chaste,24.666666666666668,14.724285714285998
+2,Time (d),Deviation from experiment (µm),Chaste,24.833333333333332,23.9328571428573
+2,Time (d),Deviation from experiment (µm),Chaste,25.0,21.27142857142826
+2,Time (d),Deviation from experiment (µm),Chaste,25.166666666666668,27.11999999999989
+2,Time (d),Deviation from experiment (µm),Chaste,25.333333333333332,31.778571428571468
+2,Time (d),Deviation from experiment (µm),Chaste,25.5,29.537142857142953
+2,Time (d),Deviation from experiment (µm),Chaste,25.666666666666668,44.325714285714184
+2,Time (d),Deviation from experiment (µm),Chaste,25.833333333333332,36.954285714286016
+2,Time (d),Deviation from experiment (µm),Chaste,26.0,46.54285714285743
+2,Time (d),Deviation from experiment (µm),Chaste,26.166666666666668,52.52142857142826
+2,Time (d),Deviation from experiment (µm),Chaste,26.333333333333332,44.99000000000024
+2,Time (d),Deviation from experiment (µm),Chaste,26.5,58.488571428571504
+2,Time (d),Deviation from experiment (µm),Chaste,26.666666666666668,53.617142857143335
+2,Time (d),Deviation from experiment (µm),Chaste,26.833333333333332,56.1157142857146
+2,Time (d),Deviation from experiment (µm),Chaste,27.0,74.13000000000011
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.0,30.099785109975983
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.041666666666666,31.196279747864992
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.083333333333334,32.77345780649239
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.125,33.95510168069268
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.166666666666666,34.11110687325754
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.208333333333334,31.38075990631114
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.25,33.86491197441933
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.291666666666666,37.20019135378652
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.333333333333334,36.37417302643803
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.375,35.78284848842259
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.416666666666666,35.26425138839727
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.458333333333334,33.83844227530744
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.5,32.92552517387435
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.541666666666666,31.454828805269926
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.583333333333334,33.08952382733628
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.625,36.87061455324783
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.666666666666666,39.58141633707555
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.708333333333334,41.70679051380853
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.75,43.06541481467207
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.791666666666666,43.64427651455071
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.833333333333334,43.805822308538836
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.875,45.188375285857774
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.916666666666666,45.22647763234636
+2,Time (d),Deviation from experiment (µm),CompuTiX,14.958333333333334,42.50067127551506
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.0,46.49852912975689
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.041666666666666,50.613406527127154
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.083333333333334,51.31295670340819
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.125,50.50611149638371
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.166666666666666,49.320028370037335
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.208333333333334,48.43707824770627
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.25,47.42208470097739
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.291666666666666,46.31385796751056
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.333333333333334,47.21775434236065
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.375,49.308564189204844
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.416666666666666,51.26876592670351
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.458333333333334,52.78059452186585
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.5,53.01843082099458
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.541666666666666,53.48800335598844
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.583333333333334,53.26451555195558
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.625,53.17728540252574
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.666666666666666,52.700027007424524
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.708333333333334,50.09021681886725
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.75,57.51007837312591
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.791666666666666,61.70777853848335
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.833333333333334,58.69580486868881
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.875,57.15537672652067
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.916666666666666,56.07399208858692
+2,Time (d),Deviation from experiment (µm),CompuTiX,15.958333333333334,55.69161446684757
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.0,55.54779618738712
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.041666666666668,55.5350003543399
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.083333333333332,57.38189177806407
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.125,57.34712611842224
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.166666666666668,56.927424658570544
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.208333333333332,55.87866245887062
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.25,53.721741960951476
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.291666666666668,51.85204983079075
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.333333333333332,48.64429187077076
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.375,45.509713643340774
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.416666666666668,42.346090559395634
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.458333333333332,36.7670481258956
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.5,38.69735432756397
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.541666666666668,44.02836936624294
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.583333333333332,40.828037844513574
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.625,36.741128824446605
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.666666666666668,32.67374483933622
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.708333333333332,27.319081242555285
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.75,23.757688308990055
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.791666666666668,19.626906384363338
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.833333333333332,18.06045206598401
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.875,18.83000863385837
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.916666666666668,18.2420404853151
+2,Time (d),Deviation from experiment (µm),CompuTiX,16.958333333333332,17.038842960344255
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.0,15.64193390176024
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.041666666666668,16.674290440755613
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.083333333333332,17.474296925346152
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.125,17.3232656618909
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.166666666666668,16.665063486608233
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.208333333333332,12.14094370861062
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.25,12.641596794908537
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.291666666666668,13.227579807881966
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.333333333333332,11.324200813825655
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.375,8.805769842938162
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.416666666666668,4.70067512434639
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.458333333333332,1.1158243535192014
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.5,-1.6434914855633451
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.541666666666668,-3.4128550284444827
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.583333333333332,-4.059246539488868
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.625,-2.9128971267873567
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.666666666666668,-1.1261004756081547
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.708333333333332,0.7084952442578469
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.75,1.7251831837161262
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.791666666666668,1.2314790178559178
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.833333333333332,1.0439886011777162
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.875,0.46015768335996654
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.916666666666668,0.10452580796686561
+2,Time (d),Deviation from experiment (µm),CompuTiX,17.958333333333332,-2.627748505585487
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.0,2.9382915673118077
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.041666666666668,9.756666293879562
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.083333333333332,7.351584877114419
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.125,7.1452864049565505
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.166666666666668,5.126588770742046
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.208333333333332,2.1873614745877603
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.25,0.1112621969950851
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.291666666666668,-1.9186567340539114
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.333333333333332,-2.4418573116747666
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.375,-0.3363555138007541
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.416666666666668,1.528433301101586
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.458333333333332,2.7563610468830575
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.5,2.9709159489402737
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.541666666666668,2.5547002267153402
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.583333333333332,1.5756497430272702
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.625,0.0603712206614091
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.666666666666668,-1.4976373287663591
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.708333333333332,-5.4026662167339055
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.75,-6.647268359359714
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.791666666666668,-2.7157638688911447
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.833333333333332,-5.189425061855445
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.875,-7.653056525572083
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.916666666666668,-9.01517168299597
+2,Time (d),Deviation from experiment (µm),CompuTiX,18.958333333333332,-11.501930104414214
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.0,-15.160734828525847
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.041666666666668,-18.016705326966303
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.083333333333332,-17.62236942840059
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.125,-16.025966176365728
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.166666666666668,-14.90904358287571
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.208333333333332,-14.872785847853493
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.25,-15.443389881582561
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.291666666666668,-15.543589832592488
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.333333333333332,-15.624757334933747
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.375,-16.1210855583829
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.416666666666668,-17.6253756883998
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.458333333333332,-20.254965675538642
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.5,-13.848982420927996
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.541666666666668,-6.068665880113485
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.583333333333332,-8.97734891185064
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.625,-11.7633422407539
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.666666666666668,-14.133868615400388
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.708333333333332,-16.83845811200422
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.75,-17.83402373530089
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.791666666666668,-19.287455918472915
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.833333333333332,-20.59177595890833
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.875,-20.34922955586535
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.916666666666668,-20.115847137048377
+2,Time (d),Deviation from experiment (µm),CompuTiX,19.958333333333332,-18.664946583638766
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.0,-19.481267325689032
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.041666666666668,-20.460581893536528
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.083333333333332,-23.749640756161398
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.125,-26.596986775259893
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.166666666666668,-28.469140671801142
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.208333333333332,-33.57342430788526
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.25,-35.86019934322712
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.291666666666668,-32.3521678626621
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.333333333333332,-35.43497765889242
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.375,-38.99638779778479
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.416666666666668,-42.92582204839073
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.458333333333332,-47.42973535636429
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.5,-52.07333708044416
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.541666666666668,-56.64041882205993
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.583333333333332,-58.93498005503443
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.625,-59.49733841437728
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.666666666666668,-60.55098874256464
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.708333333333332,-60.550952169377524
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.75,-62.418279495058414
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.791666666666668,-65.74374702566911
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.833333333333332,-69.42308624791531
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.875,-73.18755460804368
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.916666666666668,-77.53010581194894
+2,Time (d),Deviation from experiment (µm),CompuTiX,20.958333333333332,-81.9416701996638
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.0,-79.8862404718925
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.041666666666668,-72.20222577835102
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.083333333333332,-74.75247816623823
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.125,-76.04598073238003
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.166666666666668,-79.43723060788989
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.208333333333332,-81.57256523167598
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.25,-82.99554567143377
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.291666666666668,-83.87661686009233
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.333333333333332,-83.08116340336119
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.375,-80.17468217275564
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.416666666666668,-77.41107223008794
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.458333333333332,-74.77058106399727
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.5,-72.46838538527709
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.541666666666668,-71.30075421429774
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.583333333333332,-71.34233378996669
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.625,-71.5677696090006
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.666666666666668,-71.35484116273119
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.708333333333332,-72.84878312534238
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.75,-69.34438781806011
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.791666666666668,-62.98787655861224
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.833333333333332,-64.12426028077061
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.875,-66.36264551524255
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.916666666666668,-66.36166255527314
+2,Time (d),Deviation from experiment (µm),CompuTiX,21.958333333333332,-66.54958170621876
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.0,-67.17496126775495
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.041666666666668,-68.15580009587848
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.083333333333332,-67.778552213289
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.125,-65.11699571435065
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.166666666666668,-62.96797173898585
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.208333333333332,-60.73768439017749
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.25,-59.14880247183601
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.291666666666668,-57.78168513803985
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.333333333333332,-57.02518612184258
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.375,-58.06762723922884
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.416666666666668,-57.89893032209466
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.458333333333332,-60.8451993155777
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.5,-58.46261020117436
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.541666666666668,-52.729559089809754
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.583333333333332,-53.190350937934
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.625,-53.96916825522612
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.666666666666668,-56.21080713989522
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.708333333333332,-58.081439185935324
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.75,-59.883603777000644
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.791666666666668,-61.831829697052854
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.833333333333332,-62.92062048418347
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.875,-59.83235747180379
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.916666666666668,-56.591998575066555
+2,Time (d),Deviation from experiment (µm),CompuTiX,22.958333333333332,-55.39533847666735
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.0,-53.94957208199776
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.041666666666668,-51.63947301287908
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.083333333333332,-50.19070925625374
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.125,-49.41942934396775
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.166666666666668,-49.38114192580406
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.208333333333332,-51.878589084161376
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.25,-53.75508635768392
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.291666666666668,-47.65917903497302
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.333333333333332,-52.45674321095885
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.375,-57.21088812027756
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.416666666666668,-57.99565806673672
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.458333333333332,-59.51213249211014
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.5,-60.959408216094744
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.541666666666668,-61.424114272289444
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.583333333333332,-60.233298291640494
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.625,-58.09598344961023
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.666666666666668,-56.04005653816512
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.708333333333332,-54.421664372187024
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.75,-53.31633471357509
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.791666666666668,-52.51981009757765
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.833333333333332,-51.06209967039149
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.875,-51.04692793501181
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.916666666666668,-51.69770440554703
+2,Time (d),Deviation from experiment (µm),CompuTiX,23.958333333333332,-54.37810282501141
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.0,-55.73128431126497
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.041666666666668,-45.62609748036721
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.083333333333332,-46.83928324970111
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.125,-48.091583190772326
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.166666666666668,-48.34612252996658
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.208333333333332,-49.72935563115834
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.25,-51.44746901964618
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.291666666666668,-52.768773659576254
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.333333333333332,-51.629520264402345
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.375,-49.91821003989753
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.416666666666668,-48.15853286218771
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.458333333333332,-46.389687020164274
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.5,-45.467400343633926
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.541666666666668,-44.965809440012436
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.583333333333332,-45.4550146320762
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.625,-46.66199040028232
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.666666666666668,-47.4007819616304
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.708333333333332,-49.76651195381919
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.75,-48.7742159374161
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.791666666666668,-44.288399414602736
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.833333333333332,-47.52915799675111
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.875,-50.075989248397946
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.916666666666668,-51.704873911312006
+2,Time (d),Deviation from experiment (µm),CompuTiX,24.958333333333332,-53.18859204743194
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.0,-54.92103331910721
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.041666666666668,-56.89707941033976
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.083333333333332,-57.21187548181388
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.125,-55.92943421232712
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.166666666666668,-53.69877874071972
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.208333333333332,-50.66741608941402
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.25,-49.40874287570068
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.291666666666668,-49.000909521471385
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.333333333333332,-48.24357410286757
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.375,-48.15881814555905
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.416666666666668,-48.600397912789504
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.458333333333332,-50.71591559134549
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.5,-51.38798817400584
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.541666666666668,-43.89614495301794
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.583333333333332,-44.53938066481078
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.625,-46.63728517314621
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.666666666666668,-48.95624144739304
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.708333333333332,-50.130631405390886
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.75,-51.856825228489924
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.791666666666668,-53.68440373389103
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.833333333333332,-53.91897094576143
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.875,-51.244677246910214
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.916666666666668,-48.97887336189751
+2,Time (d),Deviation from experiment (µm),CompuTiX,25.958333333333332,-47.84172517084335
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.0,-46.39698802391467
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.041666666666668,-44.81101973640625
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.083333333333332,-44.99983022189963
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.125,-45.83559397473482
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.166666666666668,-46.87108641102441
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.208333333333332,-49.89493911099407
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.25,-47.21163235251106
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.291666666666668,-40.552776541900585
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.333333333333332,-41.522264118053045
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.375,-43.0587050070817
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.416666666666668,-44.21218192983224
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.458333333333332,-45.270124669836605
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.5,-46.757582865504446
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.541666666666668,-48.63422632105721
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.583333333333332,-48.78067781900063
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.625,-47.19643847306452
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.666666666666668,-44.0575326093558
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.708333333333332,-41.9306177945291
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.75,-40.2554304458813
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.791666666666668,-39.48067615602076
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.833333333333332,-39.256455645618644
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.875,-38.8331382445449
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.916666666666668,-39.33239777845347
+2,Time (d),Deviation from experiment (µm),CompuTiX,26.958333333333332,-35.780418339349126
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.0,60.611685587390866
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.041666666666666,61.05711819524299
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.083333333333334,61.44396738331352
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.125,61.867933382336105
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.166666666666666,61.63589369056126
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.208333333333334,61.118689878913756
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.25,63.767404549957064
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.291666666666666,70.87372701149275
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.333333333333334,70.88484911435148
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.375,69.55145160397637
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.416666666666666,67.1301050158147
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.458333333333334,66.40648347577394
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.5,65.44576696461627
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.541666666666666,63.75338785030726
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.583333333333334,63.78775753464106
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.625,65.98079116858389
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.666666666666666,71.01467467284124
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.708333333333334,74.38661961355001
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.75,75.67009706996873
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.791666666666666,75.80970818556852
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.833333333333334,75.26126415515841
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.875,74.47012810420165
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.916666665972222,73.43450977435168
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.958333332638889,72.13385848607072
+2,Time (d),Deviation from experiment (µm),PhysiCell,14.999999999305555,78.56656270825965
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.041666665972222,80.99753485146698
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.083333332638889,81.326278019945
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.124999999305555,81.35074848436648
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.166666665972222,80.5886455720995
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.208333332638889,79.28425115259529
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.249999999305555,77.35344682427649
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.291666665972222,74.97533584242069
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.333333332638889,74.7950188103232
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.374999999305555,76.54006954123565
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.416666665972222,79.26382560704019
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.458333332638889,80.91596505660073
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.499999999305555,81.5593958088225
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.541666665972222,81.41173014279093
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.583333332638889,81.24702719485845
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.624999999305555,81.87766807856292
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.666666665972222,81.51599764244202
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.708333332638889,80.76629156732201
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.749999999305555,89.32533016109073
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.791666665972222,95.81142701549015
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.833333332638889,93.71820403942343
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.874999999305555,93.41406659587665
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.916666665972222,91.43142835560229
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.958333332638889,89.31522727498691
+2,Time (d),Deviation from experiment (µm),PhysiCell,15.999999999305555,87.49359127091043
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.041666665972222,85.24415525956238
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.08333333263889,85.20073748695836
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.124999999305555,84.44815787046991
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.166666665972222,84.08653957594106
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.20833333263889,85.20756966595172
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.249999999305555,85.86699361398837
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.291666665972222,84.34483672287683
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.33333333263889,82.042349007226
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.374999999305555,79.22373183425816
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.416666665972222,75.53494683222402
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.45833333263889,70.9840374552316
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.499999999305555,70.4849583932828
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.541666665972222,70.63046195987295
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.58333333263889,68.03639985987684
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.624999999305555,64.23809742235494
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.666666665972222,59.86312357390443
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.70833333263889,55.04979871351043
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.749999999305555,50.743598227669736
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.791666665972222,46.599744336268486
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.83333333263889,44.30120913191172
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.874999999305555,43.385544154501304
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.916666665972222,43.238598468579085
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.95833333263889,42.42191819878826
+2,Time (d),Deviation from experiment (µm),PhysiCell,16.999999999305555,40.57197436908314
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.041666665972222,40.52730012124903
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.08333333263889,40.035457046152715
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.124999999305555,39.011735861039824
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.166666665972222,37.49245361008889
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.20833333263889,35.895811599585386
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.249999999305555,45.32884656082115
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.291666665972222,49.29211233314436
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.33333333263889,49.659694963903576
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.374999999305555,48.420688856192555
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.416666665972222,45.62587457454924
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.45833333263889,41.63098049633368
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.499999999305555,37.04109407333294
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.541666665972222,32.346094730302184
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.58333333263889,29.923921445716587
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.624999999305555,30.83632431623664
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.666666665972222,32.781165442624115
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.70833333263889,33.90011391491407
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.749999999305555,34.06214489091781
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.791666665972222,33.722541252935116
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.83333333263889,33.574246395734235
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.874999999305555,33.4342552933108
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.916666665972222,32.97982098526427
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.95833333263889,32.29867033238975
+2,Time (d),Deviation from experiment (µm),PhysiCell,17.999999999305555,38.26195925354705
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.041666665972222,43.140845551949724
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.08333333263889,42.53165590401636
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.124999999305555,39.995841329617406
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.166666665972222,36.91522325082133
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.20833333263889,34.23273785658216
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.249999999305555,31.457165452257186
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.291666665972222,28.702164120070393
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.33333333263889,28.336670618386506
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.374999999305555,31.670279229469315
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.416666665972222,34.62204984858795
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.45833333263889,36.13837373766228
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.499999999305555,36.864056773514676
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.541666665972222,36.73888560599994
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.58333333263889,35.92342763987631
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.624999999305555,34.82695332852131
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.666666665972222,34.30334045519885
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.70833333263889,34.204741331844616
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.749999999305555,38.741189507907166
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.791666665972222,38.71875826567975
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.83333333263889,37.395628114770034
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.874999999305555,35.598245550667116
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.916666665972222,33.77949795928225
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.95833333263889,31.60308080829782
+2,Time (d),Deviation from experiment (µm),PhysiCell,18.999999999305555,28.997199276118863
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.041666665972222,26.11355961129584
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.08333333263889,25.77360064025993
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.124999999305555,27.92061240772341
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.166666665972222,30.337541666613788
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.20833333263889,33.02500631091334
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.24999999861111,35.84182898866152
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.291666665277777,36.63683823630549
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.333333331944445,36.30926852049538
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.37499999861111,35.2565755494395
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.416666665277777,33.56740703282071
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.458333331944445,31.391127831020412
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.49999999861111,31.571191436109302
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.541666665277777,33.41450201767384
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.583333331944445,32.845284140642434
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.62499999861111,31.465543244204582
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.666666665277777,29.551105300203062
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.708333331944445,27.49198059553828
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.74999999861111,24.737986120349206
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.791666665277777,21.765422774530634
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.833333331944445,21.17879522440785
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.87499999861111,22.854301026940448
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.916666665277777,25.39922604367598
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.958333331944445,28.73370151154768
+2,Time (d),Deviation from experiment (µm),PhysiCell,19.99999999861111,32.51723915546677
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.041666665277777,34.03393195835588
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.083333331944445,31.67429898885166
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.12499999861111,28.452696029599338
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.166666665277777,24.33143386765323
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.208333331944445,20.19139916192171
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.24999999861111,22.712398490179112
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.291666665277777,23.692956679059535
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.333333331944445,21.524471575881307
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.37499999861111,17.345188657856852
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.416666665277777,12.019486862998747
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.458333331944445,6.594293363265933
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.49999999861111,1.0284573351914332
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.541666665277777,-4.649520511950868
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.583333331944445,-7.988276386322923
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.62499999861111,-8.775738662014646
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.666666665277777,-8.251757972722771
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.708333331944445,-9.286049590205948
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.74999999861111,-9.715170300360569
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.791666665277777,-12.101074103405153
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.833333331944445,-15.643970276508298
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.87499999861111,-18.610134766599913
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.916666665277777,-21.53614172860125
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.958333331944445,-25.492624430460637
+2,Time (d),Deviation from experiment (µm),PhysiCell,20.99999999861111,-22.657580256064193
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.041666665277777,-19.33779954897318
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.083333331944445,-22.20899076502792
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.12499999861111,-23.327357121877412
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.166666665277777,-25.715255698561577
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.208333331944445,-28.192738009804998
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.24999999861111,-30.627139622549294
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.291666665277777,-33.411844537961315
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.333333331944445,-33.914344747103314
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.37499999861111,-32.654378010246546
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.416666665277777,-31.228398849963924
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.458333331944445,-29.897821532635135
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.49999999861111,-27.947365076290225
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.541666665277777,-27.008755388463214
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.583333331944445,-26.44668551484847
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.62499999861111,-26.74556101447024
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.666666665277777,-27.12579162435759
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.708333331944445,-27.94206024022651
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.74999999861111,-22.281486007687363
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.791666665277777,-17.375566812562283
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.833333331944445,-17.34405305280552
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.87499999861111,-17.97223878646173
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.916666665277777,-19.10349083082565
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.958333331944445,-20.892566062836067
+2,Time (d),Deviation from experiment (µm),PhysiCell,21.99999999861111,-23.078035814323357
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.041666665277777,-25.511654324883693
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.083333331944445,-25.81389467558256
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.12499999861111,-24.036604871934742
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.166666665277777,-22.957378473652625
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.208333331944445,-20.343311367767
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.24999999861111,-17.559163065091525
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.291666665277777,-15.606057358607359
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.333333331944445,-15.47028910547533
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.37499999861111,-16.242637883440693
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.416666665277777,-17.754988010697616
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.458333331944445,-19.35611419971019
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.49999999861111,-12.691450107266974
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.541666665277777,-10.567754092407085
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.583333331944445,-10.681853793564187
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.62499999861111,-11.394385611726193
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.666666665277777,-12.642315341708127
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.708333331944445,-14.363348739716912
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.74999999861111,-16.18909332917565
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.791666665277777,-18.279906674828
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.833333331944445,-18.186860926542977
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.87499999861111,-15.659203892759251
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.916666665277777,-12.504069936427186
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.958333331944445,-10.695843506342044
+2,Time (d),Deviation from experiment (µm),PhysiCell,22.99999999861111,-10.00086009931647
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.041666665277777,-9.230486046968053
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.083333331944445,-9.24217378996127
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.12499999861111,-9.091500643090512
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.166666665277777,-8.489600215188602
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.208333331944445,-8.231850990181556
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.24999999861111,-2.3906731294055135
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.291666665277777,1.9863230927267068
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.333333331944445,3.4960469707730226
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.37499999861111,3.4708014469406407
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.416666665277777,1.8771663961133527
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.458333331944445,-0.5659383312217869
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.49999999861111,-3.0416264801929174
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.541666665277777,-5.685768005539103
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.583333331944445,-6.141059783195942
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.62499999861111,-4.457977319059864
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.666666665277777,-2.653218360479059
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.708333331944445,0.19503173831299137
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.74999999861111,3.6891172231125893
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.791666665277777,6.490522618692921
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.833333331944445,7.516171761128135
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.87499999861111,7.294757613731235
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.916666665277777,6.192222939061594
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.958333331944445,4.840651660529602
+2,Time (d),Deviation from experiment (µm),PhysiCell,23.99999999861111,9.076188302185528
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.041666665277777,14.037317746190183
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.083333331944445,15.052023862073838
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.12499999861111,14.470808419585865
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.166666665277777,12.215208965447346
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.208333331944445,9.659249249149525
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.24999999861111,7.645108572202389
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.291666665277777,5.45295340483699
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.333333331944445,5.551069598904178
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.37499999861111,7.541184524011896
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.416666665277777,9.531332722914158
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.458333331944445,10.880149163247097
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.49999999861111,12.287595852953018
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.541666665277777,13.24192901824108
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.583333331944445,14.92859608318031
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.62499999861111,14.922158462075458
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.666666665277777,14.106271584233582
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.708333331944445,13.0293118050663
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.74999999861111,18.840009047583862
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.791666665277777,23.6509567391945
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.833333331944445,23.71753383414716
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.87499999861111,22.53059147263548
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.916666665277777,20.763599197855456
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.958333331944445,18.363029328545508
+2,Time (d),Deviation from experiment (µm),PhysiCell,24.99999999861111,15.552173414160734
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.041666665277777,12.091205429263937
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.083333331944445,10.690299759995924
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.12499999861111,12.432712290945801
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.166666665277777,14.88702601715704
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.208333331944445,16.767796193368213
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.24999999861111,18.124047281498406
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.291666665277777,18.692434669780596
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.333333331944445,20.951490378615745
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.37499999861111,21.25433996014999
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.416666665277777,20.287503112388094
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.458333331944445,18.77377819325511
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.49999999861111,24.039257591184196
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.541666665972222,25.82300511541598
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.58333333263889,23.96039161410863
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.624999999305555,21.259208380610744
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.666666665972222,19.23767936714512
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.70833333263889,17.011553070904483
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.749999999305555,14.535404914613537
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.791666665972222,11.952086162255
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.83333333263889,11.661439081850858
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.874999999305555,13.909563747070479
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.916666665972222,16.953479363772203
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.95833333263889,19.004264100716682
+2,Time (d),Deviation from experiment (µm),PhysiCell,25.999999999305555,20.045389412272016
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.041666665972222,20.975803956992877
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.08333333263889,22.31142458674276
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.124999999305555,22.553639676612875
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.166666665972222,22.855617756276388
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.20833333263889,22.12472105326742
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.249999999305555,23.87715297459863
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.291666665972222,28.26535200336548
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.33333333263889,29.259574107384196
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.374999999305555,28.653009717553687
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.416666665972222,27.459094449385702
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.45833333263889,25.500807343131328
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.499999999305555,22.96743930110324
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.541666665972222,20.687920821691478
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.58333333263889,20.69610917271075
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.624999999305555,22.863916324863112
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.666666665972222,26.623433427303098
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.70833333263889,32.67186832737025
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.749999999305555,38.222253005121274
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.791666665972222,40.89374453330083
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.83333333263889,41.8265270390757
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.874999999305555,41.72345087593612
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.916666665972222,40.99134182894932
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.95833333263889,45.2878589063007
+2,Time (d),Deviation from experiment (µm),PhysiCell,26.999999999305555,51.59703919641652
+2,Time (d),Deviation from experiment (µm),TiSim,14.0,-50.61400000000003
+2,Time (d),Deviation from experiment (µm),TiSim,14.1,-48.912000000000035
+2,Time (d),Deviation from experiment (µm),TiSim,14.2,-45.65000000000009
+2,Time (d),Deviation from experiment (µm),TiSim,14.3,-42.162000000000035
+2,Time (d),Deviation from experiment (µm),TiSim,14.4,-38.66399999999999
+2,Time (d),Deviation from experiment (µm),TiSim,14.5,-36.488000000000056
+2,Time (d),Deviation from experiment (µm),TiSim,14.6,-34.136000000000195
+2,Time (d),Deviation from experiment (µm),TiSim,14.7,-32.011999999999944
+2,Time (d),Deviation from experiment (µm),TiSim,14.8,-30.498000000000047
+2,Time (d),Deviation from experiment (µm),TiSim,14.9,-27.314000000000078
+2,Time (d),Deviation from experiment (µm),TiSim,15.0,-23.560000000000173
+2,Time (d),Deviation from experiment (µm),TiSim,15.1,-20.432000000000016
+2,Time (d),Deviation from experiment (µm),TiSim,15.2,-17.71199999999999
+2,Time (d),Deviation from experiment (µm),TiSim,15.3,-15.286000000000286
+2,Time (d),Deviation from experiment (µm),TiSim,15.4,-12.680000000000291
+2,Time (d),Deviation from experiment (µm),TiSim,15.5,-11.241999999999962
+2,Time (d),Deviation from experiment (µm),TiSim,15.6,-9.138000000000147
+2,Time (d),Deviation from experiment (µm),TiSim,15.7,-5.903999999999996
+2,Time (d),Deviation from experiment (µm),TiSim,15.8,-2.354000000000269
+2,Time (d),Deviation from experiment (µm),TiSim,15.9,1.22199999999998
+2,Time (d),Deviation from experiment (µm),TiSim,16.0,4.477999999999838
+2,Time (d),Deviation from experiment (µm),TiSim,16.1,4.921454545454026
+2,Time (d),Deviation from experiment (µm),TiSim,16.2,-1.5018181818181802
+2,Time (d),Deviation from experiment (µm),TiSim,16.3,-6.9790909090911555
+2,Time (d),Deviation from experiment (µm),TiSim,16.4,-12.636363636363512
+2,Time (d),Deviation from experiment (µm),TiSim,16.5,-17.249636363636455
+2,Time (d),Deviation from experiment (µm),TiSim,16.6,-21.62690909090952
+2,Time (d),Deviation from experiment (µm),TiSim,16.7,-27.180181818181836
+2,Time (d),Deviation from experiment (µm),TiSim,16.8,-32.929454545454746
+2,Time (d),Deviation from experiment (µm),TiSim,16.9,-38.744727272727005
+2,Time (d),Deviation from experiment (µm),TiSim,17.0,-44.430000000000064
+2,Time (d),Deviation from experiment (µm),TiSim,17.1,-44.09252054794547
+2,Time (d),Deviation from experiment (µm),TiSim,17.2,-43.2930410958902
+2,Time (d),Deviation from experiment (µm),TiSim,17.3,-42.055561643835745
+2,Time (d),Deviation from experiment (µm),TiSim,17.4,-40.51008219178061
+2,Time (d),Deviation from experiment (µm),TiSim,17.5,-39.428602739725875
+2,Time (d),Deviation from experiment (µm),TiSim,17.6,-39.27512328767148
+2,Time (d),Deviation from experiment (µm),TiSim,17.7,-38.981643835616296
+2,Time (d),Deviation from experiment (µm),TiSim,17.8,-38.702164383561694
+2,Time (d),Deviation from experiment (µm),TiSim,17.9,-37.630684931506494
+2,Time (d),Deviation from experiment (µm),TiSim,18.0,-36.799205479451985
+2,Time (d),Deviation from experiment (µm),TiSim,18.1,-35.64172602739745
+2,Time (d),Deviation from experiment (µm),TiSim,18.2,-34.7082465753424
+2,Time (d),Deviation from experiment (µm),TiSim,18.3,-33.99276712328765
+2,Time (d),Deviation from experiment (µm),TiSim,18.4,-32.985287671232754
+2,Time (d),Deviation from experiment (µm),TiSim,18.5,-32.889808219177894
+2,Time (d),Deviation from experiment (µm),TiSim,18.6,-32.714328767123334
+2,Time (d),Deviation from experiment (µm),TiSim,18.7,-31.834849315068368
+2,Time (d),Deviation from experiment (µm),TiSim,18.8,-30.793369863013595
+2,Time (d),Deviation from experiment (µm),TiSim,18.9,-29.50789041095868
+2,Time (d),Deviation from experiment (µm),TiSim,19.0,-27.974410958903945
+2,Time (d),Deviation from experiment (µm),TiSim,19.1,-27.670931506849456
+2,Time (d),Deviation from experiment (µm),TiSim,19.2,-26.837452054794312
+2,Time (d),Deviation from experiment (µm),TiSim,19.3,-26.57597260273974
+2,Time (d),Deviation from experiment (µm),TiSim,19.4,-25.770493150684615
+2,Time (d),Deviation from experiment (µm),TiSim,19.5,-25.259013698629815
+2,Time (d),Deviation from experiment (µm),TiSim,19.6,-24.197534246575287
+2,Time (d),Deviation from experiment (µm),TiSim,19.7,-22.970054794520365
+2,Time (d),Deviation from experiment (µm),TiSim,19.8,-21.876575342465912
+2,Time (d),Deviation from experiment (µm),TiSim,19.9,-21.5170958904107
+2,Time (d),Deviation from experiment (µm),TiSim,20.0,-21.27561643835611
+2,Time (d),Deviation from experiment (µm),TiSim,20.1,-23.52000000000021
+2,Time (d),Deviation from experiment (µm),TiSim,20.2,-27.4399999999996
+2,Time (d),Deviation from experiment (µm),TiSim,20.3,-31.779999999999745
+2,Time (d),Deviation from experiment (µm),TiSim,20.4,-36.57999999999993
+2,Time (d),Deviation from experiment (µm),TiSim,20.5,-40.86000000000013
+2,Time (d),Deviation from experiment (µm),TiSim,20.6,-45.26000000000022
+2,Time (d),Deviation from experiment (µm),TiSim,20.7,-50.059999999999945
+2,Time (d),Deviation from experiment (µm),TiSim,20.8,-54.80000000000018
+2,Time (d),Deviation from experiment (µm),TiSim,20.9,-59.25999999999976
+2,Time (d),Deviation from experiment (µm),TiSim,21.0,-63.54000000000042
+2,Time (d),Deviation from experiment (µm),TiSim,21.1,-66.8771428571431
+2,Time (d),Deviation from experiment (µm),TiSim,21.2,-64.94000000000005
+2,Time (d),Deviation from experiment (µm),TiSim,21.3,-62.502857142857465
+2,Time (d),Deviation from experiment (µm),TiSim,21.4,-59.66571428571433
+2,Time (d),Deviation from experiment (µm),TiSim,21.5,-57.74857142857172
+2,Time (d),Deviation from experiment (µm),TiSim,21.6,-55.47142857142899
+2,Time (d),Deviation from experiment (µm),TiSim,21.7,-53.734285714285306
+2,Time (d),Deviation from experiment (µm),TiSim,21.8,-51.51714285714297
+2,Time (d),Deviation from experiment (µm),TiSim,21.9,-49.679999999999836
+2,Time (d),Deviation from experiment (µm),TiSim,22.0,-47.58285714285739
+2,Time (d),Deviation from experiment (µm),TiSim,22.1,-45.22571428571473
+2,Time (d),Deviation from experiment (µm),TiSim,22.2,-42.76857142857125
+2,Time (d),Deviation from experiment (µm),TiSim,22.3,-40.53142857142893
+2,Time (d),Deviation from experiment (µm),TiSim,22.4,-38.03428571428549
+2,Time (d),Deviation from experiment (µm),TiSim,22.5,-36.217142857143244
+2,Time (d),Deviation from experiment (µm),TiSim,22.6,-34.26000000000022
+2,Time (d),Deviation from experiment (µm),TiSim,22.7,-32.342857142857156
+2,Time (d),Deviation from experiment (µm),TiSim,22.8,-29.54571428571444
+2,Time (d),Deviation from experiment (µm),TiSim,22.9,-27.488571428571504
+2,Time (d),Deviation from experiment (µm),TiSim,23.0,-24.93142857142857
+2,Time (d),Deviation from experiment (µm),TiSim,23.1,-22.934285714286034
+2,Time (d),Deviation from experiment (µm),TiSim,23.2,-20.777142857142735
+2,Time (d),Deviation from experiment (µm),TiSim,23.3,-18.7800000000002
+2,Time (d),Deviation from experiment (µm),TiSim,23.4,-16.302857142856737
+2,Time (d),Deviation from experiment (µm),TiSim,23.5,-14.125714285714366
+2,Time (d),Deviation from experiment (µm),TiSim,23.6,-11.988571428571504
+2,Time (d),Deviation from experiment (µm),TiSim,23.7,-9.851428571428642
+2,Time (d),Deviation from experiment (µm),TiSim,23.8,-7.474285714285543
+2,Time (d),Deviation from experiment (µm),TiSim,23.9,-4.877142857142644
+2,Time (d),Deviation from experiment (µm),TiSim,24.0,-2.7800000000002
+2,Time (d),Deviation from experiment (µm),TiSim,24.1,-0.5228571428574469
+2,Time (d),Deviation from experiment (µm),TiSim,24.2,0.8742857142860885
+2,Time (d),Deviation from experiment (µm),TiSim,24.3,2.8514285714286416
+2,Time (d),Deviation from experiment (µm),TiSim,24.4,5.068571428571431
+2,Time (d),Deviation from experiment (µm),TiSim,24.5,7.285714285714221
+2,Time (d),Deviation from experiment (µm),TiSim,24.6,10.262857142857229
+2,Time (d),Deviation from experiment (µm),TiSim,24.7,12.760000000000218
+2,Time (d),Deviation from experiment (µm),TiSim,24.8,14.817142857142699
+2,Time (d),Deviation from experiment (µm),TiSim,24.9,16.674285714285816
+2,Time (d),Deviation from experiment (µm),TiSim,25.0,18.57142857142844
+2,Time (d),Deviation from experiment (µm),TiSim,25.1,21.04857142857145
+2,Time (d),Deviation from experiment (µm),TiSim,25.2,23.205714285714294
+2,Time (d),Deviation from experiment (µm),TiSim,25.3,25.562857142856956
+2,Time (d),Deviation from experiment (µm),TiSim,25.4,27.94000000000051
+2,Time (d),Deviation from experiment (µm),TiSim,25.5,30.29714285714317
+2,Time (d),Deviation from experiment (µm),TiSim,25.6,32.13428571428585
+2,Time (d),Deviation from experiment (µm),TiSim,25.7,33.97142857142853
+2,Time (d),Deviation from experiment (µm),TiSim,25.8,36.30857142857167
+2,Time (d),Deviation from experiment (µm),TiSim,25.9,38.92571428571455
+2,Time (d),Deviation from experiment (µm),Experimental,14.0,0.0
+2,Time (d),Deviation from experiment (µm),Experimental,16.083333333333332,0.0
+2,Time (d),Deviation from experiment (µm),Experimental,17.0,0.0
+2,Time (d),Deviation from experiment (µm),Experimental,20.041666666666668,0.0
+2,Time (d),Deviation from experiment (µm),Experimental,21.083333333333332,0.0
+2,Time (d),Deviation from experiment (µm),Experimental,26.916666666666668,0.0

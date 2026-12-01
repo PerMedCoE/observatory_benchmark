@@ -26,4 +26,5 @@ PhysiCell/results/*/*.txt
 .vscode/
 
 # add __pycache__ folders to gitignore
-ResultAnalysis/__pycache__/
+__pycache__/
+*.py[cod]
