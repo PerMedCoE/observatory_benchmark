@@ -1,0 +1,104 @@
+# Supplementary File 1: machine-readable definition of one benchmark test.
+# Version 2, 2 December 2026. Draft for review by the co-authors (question 8.19).
+# Replaces the draft of 30 September 2026. Checked against repository commit c7e3535
+# (30 November 2026). See README.md in this folder for conventions and open items.
+#
+# Changes since 30 September 2026:
+#   - The diameter is now defined for all tools as the largest extent of the cell boundaries
+#     (cell centres plus each cell's radius), adopted on 2 December 2026. It was
+#     "tool-specific". present_tools records each tool's native series and the correction
+#     that brings it to this definition (project doc v7-draft/36).
+#   - reference.file: path updated to ResultAnalysis/analytical_solutions/experimental_data/;
+#     the six reference points are now given.
+#   - Start options updated: a single cell at a reported start time (day 0, or day 4 for
+#     Chaste), or a confluent colony whose outer diameter is the day-14 reference (BioDynaMo).
+#   - Cell cycle: mean 18 h as in the unit test; variability allowed and reported (TiSim draws
+#     cycle durations from a normal distribution, mean 18 h, standard deviation 2 h).
+#   - Monolayer confined to a plane and nutrients not modelled, as in all five runs.
+#   - Added team_choices and minimum_runs (Supplementary Table S4); the definition of the
+#     diameter moves from the team choices to the definition.
+
+id: monolayer_growth
+title: Growth of a cell monolayer under nutrient-rich conditions
+family: use case
+kind: use case
+version: 2
+date: "2026-12-02"
+status: draft for co-author review
+
+description: "radial expansion of a monolayer on a substrate, compared with the colony diameters measured by Brú et al. (1998)"
+geometry: "cells confined to a plane (two-dimensional monolayer)"
+nutrients: "not modelled (nutrient-rich conditions)"
+cell_cycle: "mean cycle duration of 18 h, as in cell_cycle_fixed; any variability of the cycle duration is chosen by the team and reported"
+start:
+  options:
+    - "a single cell, with its start time reported (day 0, or a later day if the run is shifted in time)"
+    - "a confluent colony whose outer diameter equals the day-14 reference (1,140 um), started at day 14"
+duration: {until_day: 27, minimum_until_day: 26.92}
+
+# Chosen by each team and reported in the metadata file of the test folder.
+team_choices:
+  - initial condition and start time
+  - cell size
+  - "growth or division criterion in crowded regions, with its equation and parameters"
+  - mechanics (contact law and parameters)
+  - variability of the cycle duration
+  - random seed
+
+minimum_runs:
+  runs: 1
+  covering: "the reference period to day 26.92"
+  output_interval: {max: 1, unit: day}
+
+reference:
+  type: experimental
+  source: "Brú et al. (1998)"
+  file: "ResultAnalysis/analytical_solutions/experimental_data/2D monolayer data from Bru et al 1998.txt"
+  points:
+    time_h: [336, 386, 408, 481, 506, 646]
+    diameter_um: [1140, 1400, 1590, 2040, 2250, 3040]
+  window_days: [14.0, 26.92]
+
+outputs:
+  - {name: time, unit: day}
+  - name: diameter
+    unit: um
+    definition: "largest extent of the cell boundaries (cell centres plus each cell's radius)"
+  - {name: cell_number, unit: "1"}
+
+metrics:
+  - "signed deviation of the diameter from the linear interpolation of the reference points, over the window"
+  - "range, mean absolute deviation and maximum absolute deviation (also as a percentage of the reference)"
+  - "cell number at the first and last samples"
+
+# Documentation of the five present runs; not part of the definition. correction_um is added
+# to each tool's native series by the analysis scripts to obtain the defined diameter
+# (to be applied in ResultAnalysis/monolayer_comparison.ipynb and meta_test/table1_summary.py).
+present_tools:
+  BioDynaMo:
+    native: "larger of the x and y extents of the cell centres (tumor_diameter, evaluate.h)"
+    start: "57 x 57 square lattice of 20 um cells, 1,140 um across at the outer edge, at day 14"
+    cell_diameter_um: 20
+    correction_um: 20
+  Chaste:
+    native: "extent of the cell centres along x, converted to um, plus 5 um (TissueWidthWriter.cpp)"
+    start: "single cell at day 4"
+    cell_diameter_um: 10
+    correction_um: 5
+    verify: "confirm that monolayer.dat was produced by the TissueWidthWriter in the repository, which adds 5 um and not the 10 um stated in v8 (James Osborne)"
+  CompuTiX:
+    native: "largest distance between cell centres (extract_monolayer.py)"
+    start: "single cell at day 0"
+    cell_diameter_um: 10
+    correction_um: 10
+  PhysiCell:
+    native: "larger of the x and y extents of the cell boundaries, each cell's own radius (diameter_bbox_with_radii, monolayer_disk_summary.csv)"
+    start: "single cell at day 0"
+    cell_diameter_um: 10
+    correction_um: 0
+  TiSim:
+    native: "twice the radius of a uniform disc with the same radius of gyration as the cell population (2D disk.csv)"
+    start: "single cell at day 0"
+    cell_diameter_um: 20
+    correction_um: 20
+    verify: "the correction is approximate for a moment-based measure; ask Jieling Zhao for the extent of the cell boundaries computed from the positions and radii of the run, and what the number column of 2D disk.csv counts (it is not the cell count of the source run: 11,873 against 19,514 at day 14)"

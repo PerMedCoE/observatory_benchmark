@@ -1,0 +1,80 @@
+# Supplementary File 1: machine-readable definition of one benchmark test.
+# Version 2, 2 December 2026. Draft for review by the co-authors (question 8.19).
+# Replaces the draft of 30 September 2026. Checked against repository commit c7e3535
+# (30 November 2026). See README.md in this folder for conventions and open items.
+#
+# Changes since 30 September 2026:
+#   - reference.file: path updated to ResultAnalysis/analytical_solutions/.
+#   - cells.description no longer says that each sink acts on "the voxel that contains it":
+#     that wording does not fit finite-element tools (James Osborne's comment on v8). How a
+#     point sink is applied on the grid or mesh is now a team choice to be reported.
+#   - Uptake also given in uM um^3/min; sink positions confirmed against
+#     ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/plot_analytical.py.
+#   - Added team_choices, minimum_runs, the reference columns, sampling, values at t_end and
+#     steady-state times; metric wording made exact, as in diffusion_decay.yaml.
+
+id: diffusion_point_sinks
+title: Reaction-diffusion with twelve point sinks
+family: reaction-diffusion
+kind: unit test
+version: 2
+date: "2026-12-02"
+status: draft for co-author review
+
+equation: "dc/dt = D lap(c) - q sum_i delta(r - r_i)"
+domain:
+  shape: cube
+  side: {value: 240, unit: um}
+  centre_um: [0, 0, 0]
+boundary_condition:
+  type: Dirichlet
+  faces: all
+  value: {value: 10, unit: uM}
+initial_condition: {value: 10, unit: uM}
+parameters:
+  diffusion_coefficient: {value: 2000, unit: um^2/min}
+  decay_rate: {value: 0, unit: 1/min}
+  uptake_per_sink: {value: 1.6e-16, unit: mol/min, equivalent: {value: 1.6e+5, unit: uM um^3/min}}
+cells:
+  description: "twelve inert point sinks of negligible volume in the plane z = 0, fixed in space, each removing uptake_per_sink"
+  positions_um: [[-10, -10, 0], [-10, 10, 0], [10, -10, 0], [10, 10, 0],
+                 [-10, -30, 0], [-10, 30, 0], [10, -30, 0], [10, 30, 0],
+                 [-30, -10, 0], [-30, 10, 0], [30, -10, 0], [30, 10, 0]]
+duration: {value: 10, unit: min}
+
+# Chosen by each team and reported in the metadata file of the test folder.
+team_choices:
+  - numerical scheme and time integration
+  - grid spacings
+  - time step
+  - definition of the centre value (the centre is not a sink position)
+  - "how the uptake of each sink is applied on the grid or mesh (voxel, grid node or finite element), including sinks that lie on a voxel face or an element boundary"
+  - handling of negative concentrations (none, clamping, or a Heaviside factor on uptake)
+
+minimum_runs:
+  grid_spacings: at least three, the finest no coarser than 6 um
+  output_interval: {max: 0.1, unit: min}
+  run_compared: finest grid
+
+reference:
+  type: analytical series solution
+  file: ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/analytical_values.csv
+  columns: [time_min, center_concentration_uM, average_concentration_uM]
+  sampling: {value: 0.0001, unit: min}
+  truncation: "30 symmetric modes per dimension (odd sine modes up to 59); truncation error below 0.01 % at 10 min"
+  values_at_t_end:
+    domain_average: {value: 9.784, unit: uM}
+    centre: {value: 7.128, unit: uM}
+  steady_state_time:
+    domain_average: {value: 4.66, unit: min}
+    centre: {value: 3.47, unit: min}
+
+outputs:
+  - {name: time, unit: min}
+  - {name: domain_average_concentration, unit: uM}
+  - {name: centre_concentration, unit: uM}
+
+metrics:
+  - "signed relative error of the domain average at t_end, 100 (tool - reference) / reference"
+  - "signed relative error of the centre value at t_end"
+  - "time to steady state: the first time after which the quantity stays within 1 % of its final value, the 1 % being taken relative to the total change |c(0) - c(t_end)|"

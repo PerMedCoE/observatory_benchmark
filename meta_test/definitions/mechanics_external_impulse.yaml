@@ -1,0 +1,67 @@
+# Supplementary File 1: machine-readable definition of one benchmark test.
+# Version 2, 2 December 2026. Draft for review by the co-authors (question 8.19).
+# Replaces the draft of 30 September 2026. Checked against repository commit c7e3535
+# (30 November 2026). See README.md in this folder for conventions and open items.
+#
+# Changes since 30 September 2026:
+#   - reference.file: path updated to ResultAnalysis/analytical_solutions/; the reference
+#     notebook, columns and sampling are now given.
+#   - Friction coefficient also given in SI units (0.12 N s/m, Supplementary Table S2 item A6).
+#     TiSim's parameter table confirms that it used 7.2 kg/min. The "verify" on the intended
+#     value stays until the cover-email round closes question 8.5.
+#   - The force window is stated exactly (3 s long, as in the reference notebook) and a note
+#     explains how a window one step longer changes the displacement (question 8.7).
+#   - Random motility is off in the mechanical tests (Jieling Zhao for TiSim; implied by the
+#     deterministic reference).
+#   - Added team_choices and minimum_runs (Supplementary Table S4).
+
+id: mechanics_external_impulse
+title: Single cell under a transient external force
+family: mechanics
+kind: unit test
+version: 2
+date: "2026-12-02"
+status: draft for co-author review
+
+regime: "overdamped: velocity = force / friction coefficient, no inertia"
+random_motility: "off (implied by the deterministic reference)"
+cell: {count: 1, diameter: {value: 10, unit: um}}
+parameters:
+  force: {value: 20, unit: pN, direction: x}
+  force_on: {value: 3, unit: s}
+  force_off: {value: 6, unit: s}
+  friction_coefficient:
+    value: 7.2
+    unit: kg/min
+    equivalent: {value: 0.12, unit: N s/m}
+    verify: "question 8.5: the test stands as run (plateau of 0.01 um/min) unless a team objects; a friction coefficient of 7.2e-3 kg/min would give 10 um/min and every tool would have to rerun"
+duration: {value: 12, unit: s}
+
+# Chosen by each team and reported in the metadata file of the test folder.
+team_choices:
+  - time step
+  - "integration scheme (velocity imposed directly, or force balance integrated explicitly or implicitly)"
+
+minimum_runs:
+  runs: 1
+  output_interval: {max: 0.2, unit: s}
+
+reference:
+  type: analytical
+  equation: "v(t) = F / mu while force_on <= t <= force_off and 0 otherwise; x(t) is the time integral of v"
+  plateau_velocity: {value: 0.01, unit: um/min, equivalent: {value: 1.6667e-4, unit: um/s}}
+  displacement: {value: 0.0005, unit: um}
+  file: ResultAnalysis/analytical_solutions/mechanics/analytical_values.csv
+  columns: [time_s, velocity_m_per_s, velocity_um_per_s, distance_m, distance_um]
+  sampling: {value: 0.2, unit: s}
+  notebook: ResultAnalysis/analytical_solutions/mechanics/external_impulse_reference.ipynb
+  note: "the displacement assumes that the force acts for exactly 3 s; a force window one 0.1 s step longer (3.1 s) gives 0.517 nm"
+
+outputs:
+  - {name: time, unit: s}
+  - {name: velocity_x, unit: um/s}
+  - {name: position_x, unit: um}
+
+metrics:
+  - "plateau velocity: mean velocity while the force acts"
+  - "final displacement"
