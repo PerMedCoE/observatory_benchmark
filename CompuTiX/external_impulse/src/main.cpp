@@ -329,8 +329,10 @@ int main(int argc, char** argv)
         // Set values for universe
         u.set<Types::Scalar>(Access::Modes::read_write, "dt", SIUnits::second, dt);
         u.set<Types::Scalar>(Access::Modes::read_write, "t_end", SIUnits::second, t_end);
-        u.set<Types::Scalar>(Access::Modes::read_write, "impulse_start", SIUnits::second, t0);
-        u.set<Types::Scalar>(Access::Modes::read_write, "impulse_end", SIUnits::second, t0 + impulse_duration);
+        // Impulse switching times are shifted by half a time-step so that the impulse acts for exactly
+        // impulse_duration / dt time-steps, whatever the round-off accumulated in t
+        u.set<Types::Scalar>(Access::Modes::read_write, "impulse_start", SIUnits::second, t0 - dt / 2.);
+        u.set<Types::Scalar>(Access::Modes::read_write, "impulse_end", SIUnits::second, t0 + impulse_duration - dt / 2.);
         u.set<Types::Scalar>(Access::Modes::read_write, "output_interval", SIUnits::second, output_interval);
 
         // View for spheres
