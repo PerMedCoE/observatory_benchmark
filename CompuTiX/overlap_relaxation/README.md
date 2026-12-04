@@ -12,7 +12,7 @@ This example simulates two initially overlapping spheres relaxing towards their 
 ## Build and run
 
 ```
-docker run -it -v "$(pwd):/overlap_relaxation" registry.gitlab.inria.fr/computix/computix/release:r26.03
+docker run -it -v "$(pwd):/overlap_relaxation" registry.gitlab.inria.fr/computix/computix/release:latest
 ```
 
 Inside the container, from /overlap_relaxation:

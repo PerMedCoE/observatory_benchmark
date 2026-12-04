@@ -13,7 +13,7 @@ The commands below apply to either example. First enter the selected example dir
 
 ```
 cd CellsAtCenter  # or: cd Decay
-docker run -it -v "$(pwd):/diffusion" registry.gitlab.inria.fr/computix/computix/release:r26.03
+docker run -it -v "$(pwd):/diffusion" registry.gitlab.inria.fr/computix/computix/release:latest
 ```
 
 Inside the container, build and run the simulation:

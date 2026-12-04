@@ -12,7 +12,7 @@ This example simulates two initially separated spheres pushed towards each other
 ## Build and run
 
 ```
-docker run -it -v "$(pwd):/mechanics_pushing" registry.gitlab.inria.fr/computix/computix/release:r26.03
+docker run -it -v "$(pwd):/mechanics_pushing" registry.gitlab.inria.fr/computix/computix/release:latest
 ```
 
 Inside the container, from /mechanics_pushing:

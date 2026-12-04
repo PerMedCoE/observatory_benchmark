@@ -12,7 +12,7 @@ This example simulates the motion of one sphere representing a cell under a shor
 ## Build and run
 
 ```
-docker run -it -v "$(pwd):/external_impulse" registry.gitlab.inria.fr/computix/computix/release:r26.03
+docker run -it -v "$(pwd):/external_impulse" registry.gitlab.inria.fr/computix/computix/release:latest
 ```
 
 Inside the container, from /external_impulse:
