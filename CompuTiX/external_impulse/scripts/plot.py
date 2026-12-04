@@ -53,25 +53,21 @@ def main() -> None:
 
         #Get relevant data
         t = np.array( data["t"]["values"] ) #[s]
-        x_exp = np.array( data['x_explicit']['values'] ) #[m]
-        v_exp = np.array( data['v_explicit']['values'] ) #[m/s]
-        x_imp = np.array( data['x_implicit']['values'] ) #[m]
-        v_imp = np.array( data['v_implicit']['values'] ) #[m/s]
+        x = np.array( data['x']['values'] ) #[m]
+        v = np.array( data['v']['values'] ) #[m/s]
 
         #Plot position over time
         plt.figure( 10 )
-        #plt.plot( t, x_exp/1e-6, linestyle='None', marker='x', color='red', label='Underdampep' )
-        plt.plot( t, x_imp/1e-6, linestyle='None', marker='x', color='green', label='Overdamped' )
+        plt.plot( t, x/1e-9, linestyle='None', marker='x', color='green', label='Overdamped' )
 
         #Plot velocity over time
         plt.figure( 20 )
-        #plt.plot( t, v_exp*60/1e-6, linestyle='None', marker='x', color='red', label='Underdampep' )
-        plt.plot( t, v_imp/1e-6, linestyle='None', marker='x', color='green', label='Overdamped' )
+        plt.plot( t, v/1e-9, linestyle='None', marker='x', color='green', label='Overdamped' )
         
     #Finalize figures
     plt.figure( 10 )
     plt.xlabel( 't [s]' )
-    plt.ylabel( 'x [µm]' )
+    plt.ylabel( 'x [nm]' )
     ax = plt.gca()
     ax.xaxis.set_major_formatter(ticker.ScalarFormatter(useOffset=False))
     ax.yaxis.set_major_formatter(ticker.ScalarFormatter(useOffset=False))
@@ -84,7 +80,7 @@ def main() -> None:
 
     plt.figure( 20 )
     plt.xlabel( 't [s]' )
-    plt.ylabel( 'v [µm / s]' )
+    plt.ylabel( 'v [nm / s]' )
     ax = plt.gca()
     ax.xaxis.set_major_formatter(ticker.ScalarFormatter(useOffset=False))
     ax.yaxis.set_major_formatter(ticker.ScalarFormatter(useOffset=False))

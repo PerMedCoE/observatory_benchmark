@@ -44,10 +44,8 @@ def parse_data( input_dir: Path ) -> dict :
 
     #Prepare empty lists to fill over time points saved
     t = [] #time in min
-    x_exp = [] #positions in m
-    v_exp = [] #velocities in m/s
-    x_imp = [] #positions in m
-    v_imp = [] #velocities in m/s
+    x = [] #positions in m
+    v = [] #velocities in m/s
     for f in files:
         print( f'File: {f}' )
         #Load tree
@@ -64,10 +62,8 @@ def parse_data( input_dir: Path ) -> dict :
  
         #Get first component of the relevant data
         spheres = universe["Spheres"]
-        x_exp.append(float(spheres["x_explicit"].values[0][0])) #[m]
-        v_exp.append(float(spheres["v_explicit"].values[0][0])) #[m/s]
-        x_imp.append(float(spheres["x_implicit"].values[0][0])) #[m]
-        v_imp.append(float(spheres["v_implicit"].values[0][0])) #[m/s]
+        x.append(float(spheres["x"].values[0][0])) #[m]
+        v.append(float(spheres["v"].values[0][0])) #[m/s]
 
     return {
         "F_loc": {
@@ -85,25 +81,15 @@ def parse_data( input_dir: Path ) -> dict :
             "unit": universe["t"].unit,
             "values": t
         },
-        "x_explicit": {
-            "description": "Positions of a first cell over time x(t), for explicit scheme",
-            "unit": spheres["x_explicit"].unit,
-            "values": x_exp
+        "x": {
+            "description": "Positions of a first cell over time x(t)",
+            "unit": spheres["x"].unit,
+            "values": x
         },
-        "v_explicit": {
-            "description": "Velocities of a first cell over time v(t), for explicit scheme",
-            "unit": spheres["v_explicit"].unit,
-            "values": v_exp
-        },
-        "x_implicit": {
-            "description": "Positions of a first cell over time x(t), for implicit scheme",
-            "unit": spheres["x_implicit"].unit,
-            "values": x_imp
-        },
-        "v_implicit": {
-            "description": "Velocities of a first cell over time v(t), for implicit scheme",
-            "unit": spheres["v_implicit"].unit,
-            "values": v_imp
+        "v": {
+            "description": "Velocities of a first cell over time v(t)",
+            "unit": spheres["v"].unit,
+            "values": v
         },
     }
 

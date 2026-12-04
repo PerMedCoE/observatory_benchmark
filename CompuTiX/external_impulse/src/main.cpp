@@ -41,76 +41,60 @@
 //! \f]
 //! with \f$\Theta(t)\f$ is Heaviside function.
 //!
-//! \subsubsection impulse_problem_statement_stokes Stokes drag force
-//! Stokes drag force is used to model the viscous firction, assuming a homogeneous isotropic friction coefficient that mimics friction of a cell with the extracellular matrix in an idealised way.
-//! \f[
-//! \vec{F}^{\text{Stokes}} = - \gamma \vec{v}^{\text{rel}}
-//! \f]
-//! where \f$\gamma\f$ is the friction coefficient or friction matrix for a given particle and \f$\vec{v}^{rel}\f$ is a relative velocity of the particle with respect to the fluid.
-//! Implementation relies on the action \link CompuTiX::Actions::Forces::StokesDrag StokesDrag\endlink, which apply directly the Stokes drag on the particle with negative force sign.
-//!
 //! \subsubsection impulse_theoretical_prediction Theoretical predictions
-//! Given the system follows overdamped dynamics we expect the sphere to stop right after the second time-step, based on the prescribed ratio of force and friction coefficient. Positions and velocities expected at meaningful time-steps hold the following expected values:
+//! Given the system follows overdamped dynamics, the sphere moves at the terminal velocity \f$v_\infty = F_\text{loc} / \gamma\f$ while the impulse is active and stops as soon as it is switched off:
 //! \f{align*}
-//!   \vec{v}(\Delta t) &= \frac{\vec{F}_\text{loc}(t=0)}{\gamma} = \begin{pmatrix} 0.001 & 0 & 0 \end{pmatrix} \, \unit{\micro\meter\per\minute}
-//!   \\ \vec{x}(t + \Delta t) &= \vec{v}(\Delta t) \Delta t = \begin{pmatrix} 0.5 & 0 & 0 \end{pmatrix} \, \unit{\nano\meter}
+//!   \vec{v}(t) &= \frac{\vec{F}_\text{loc}}{\gamma} = \begin{pmatrix} 1.67 \cdot 10^{-4} & 0 & 0 \end{pmatrix} \, \unit{\micro\meter\per\second} \quad \text{for } t_0 < t < t_0 + \Delta T
+//!   \\ \vec{x}(t \geq t_0 + \Delta T) &= \frac{\vec{F}_\text{loc}}{\gamma} \Delta T = \begin{pmatrix} 0.5 & 0 & 0 \end{pmatrix} \, \unit{\nano\meter}
 //! \f}
 //!
-//! \subsubsection impulse_integration_scheme_explicit Explicit underdamped
-//! Set of equations we are going to integrate for the explicit underdamped case is the following:
+//! \subsubsection impulse_integration_scheme Explicit overdamped scheme
+//! In the overdamped limit \f$m \to 0\f$ (i.e. \f$\tau = m / \gamma \ll \Delta t\f$), inertia is neglected and the external force is instantaneously balanced by the Stokes drag,
 //! \f{align*}
-//! m \frac{ \mathrm{d}\vec{v} }{ \mathrm{d}t } &= \vec{F}_{\text{loc}} - \gamma \vec{v}
-//! \\ \vec{v} &= \frac{ \mathrm{d}\vec{x} }{ \mathrm{d}t }
+//!    \vec{0} &= \vec{F}_\text{loc}(t) - \gamma \vec{v},
+//! \\ \frac{\mathrm{d}\vec{x}}{\mathrm{d}t} &= \vec{v},
 //! \f}
-//! where substituting the second into the first gives underdamped dynamics
-//! \f[
-//! m \frac{ \mathrm{d}^2\vec{x} }{ \mathrm{d}t^2 } = - \mu \frac{ \mathrm{d}\vec{x} }{ \mathrm{d}t } + \vec{F}_{\text{loc}}
-//! /f]
-//! using respectively \link CompuTiX::Actions::Integration::WeightedForwardEuler Weighted Forward Euler\endlink and \link CompuTiX::Actions::Integration::ForwardEuler Forward Euler\endlink.
-//! The discretization by explicit Euler method gives:
+//! i.e. the velocity is an algebraic function of the external forces and only the position follows an ordinary differential equation.
+//! The velocity is computed from the force balance at the beginning of the time-step and the position is then updated by the forward (explicit) Euler scheme,
 //! \f{align*}
-//! \vec{v}_{t+\mathrm{d}t} &= \vec{v}_t + \mathrm{d}t \cdot \frac{1}{m} \left( F_{\text{loc}}(t) - \gamma \vec{v}_t \right)
-//! \\ \vec{x}_{t+\mathrm{d}t} &= \vec{x}_t + \mathrm{d}t \cdot \vec{v}_t
+//!    \vec{v}_t &= \frac{\vec{F}_t}{\gamma}, \qquad \vec{F}_t = \vec{F}_\text{loc}(t),
+//! \\ \vec{x}_{t+\Delta t} &= \vec{x}_t + \Delta t \; \vec{v}_t.
 //! \f}
-
-//! \subsubsection impulse_integration_scheme_implicit Implicit overdamped
-//! Set of equations we are going to integrate are defining the implicit numerical scheme
-//! \f{align*}
-//! M \cdot (\vec{v}(t+\Delta t)-\vec{v}(t)) &= \Delta t \cdot \left[ \vec{F}_{\text{loc}}(t) - \gamma \vec{v}(t) \right]
-//! \\ \vec{x}(t+\Delta t)-\vec{x}(t) &= \Delta t \cdot \vec{v}(t+\Delta t).
-//! \f}
-//! where the mass tensor is defined as \f$M = m\mathbb{I}-\gamma\Delta t\f$. In our case we neglect the intertial constribution, \f$ m\mathbb{I}\f$, resulting in an overdamped regime.
-//! One can also prove the solution for velocity is the same one would have obtained for the explicit overdamped scheme:
-//! \f{align*}
-//! &M = \gamma \Delta t
-//! \\ &\Rightarrow \gamma \Delta t (\vec{v}_{t+\Delta t}-\vec{v}_t) = \Delta t(\vec{F} - \gamma \vec{v}_t)
-//! \\ &\Rightarrow \gamma (\vec{v}_{t+\Delta t}-\vec{v}_t) = \vec{F} - \gamma \vec{v}_t
-//! \\ &\Rightarrow \vec{v}_{t+\Delta t} = \frac{\vec{F}}{\gamma}.
-//! \f}
+//! Note that the total force \f$\vec{F}_t\f$ does **not** include the Stokes drag, since the drag is the force that balances it.
+//! The velocity is provided by \link CompuTiX::Actions::Elementary::Algebraic::Divide Divide\endlink and the position update by
+//! \link CompuTiX::Actions::Integration::ForwardEuler ForwardEuler\endlink.
+//!
+//! \subsubsection impulse_switching Switching the impulse on and off
+//! The simulation time \f$t\f$ is accumulated by repeated additions of \f$\Delta t\f$ and therefore carries round-off errors.
+//! Comparing it directly with \f$t_0\f$ and \f$t_0 + \Delta T\f$ can apply the impulse one time-step too many or too few.
+//! The switching times are therefore shifted by half a time-step, \f$t_0 - \Delta t / 2\f$ and \f$t_0 + \Delta T - \Delta t / 2\f$,
+//! so that the impulse is applied during exactly \f$\Delta T / \Delta t\f$ time-steps.
 //!
 //! \subsection impulse_simulation_pipeline Simulation pipeline
 //! The simulation consists of the following steps executed in a \link CompuTiX::Actions::OnActions::Loop Loop\endlink:
 //! * Condition for termination (`OnActions::Triggers::ExecuteWhileLess`).
-//! * Compute forces (`OnActions::And`):
-//!      * Reset forces sum (`Elementary::Reset`).
-//!      * Reset mass matrix \f$M\f$ (`Elementary::Reset`).
-//!      * Add initial force \f$\vec{F}_\text{loc}\f$ (`Elementary::Algebraic::Add`).
-//!      * Compute Stokes drag (`Forces::StokesDrag`).
-//!      * Reset the initial force (`Elementary::Reset`).
-//! * Write out data:
+//! * Forces pipeline (`OnActions::And`):
+//!      * Reset total force (`Elementary::Reset`).
+//!      * Heaviside impulse (`OnActions::Queue`):
+//!          * Check impulse has started (`OnActions::Triggers::ExecuteWhileLess`).
+//!          * Check impulse has not ended (`OnActions::Triggers::ExecuteWhileLess`).
+//!          * Apply external force \f$\vec{F}_\text{loc}\f$ (`Elementary::Algebraic::Add`).
+//! * Write out data (`OnActions::Queue`):
+//!      * Check output time (`OnActions::Triggers::ExecuteUntilLess`).
 //!      * Write out spheres' DoFs (`IO::SimpleVTKWriter`).
 //!      * Write out whole data to XML (`IO::Save`).
 //!      * Increment frame counter (`Elementary::Algebraic::Increment`).
+//!      * Advance output time (`Elementary::Algebraic::Add`).
 //! * Integration pipeline (`OnActions::And`):
-//!      * Velocity integration (`Integration::WeightedForwardEuler`)
-//!      * Position integration (`Integration::ForwardEuler`)
+//!      * Compute velocity from force balance (`Elementary::Algebraic::Divide`).
+//!      * Integrate position (`Integration::ForwardEuler`).
 //! * Update time \f$t += dt\f$ (`Elementary::Algebraic::Add`).
 //! * Store elapsed time (`OnActions::StoreElapsedTime`).
 //!
 //! \subsection impulse_flowchart Flowchart diagram
 //! Flowchart diagram with all the states of the simulation pipeline.
 //!
-//! \startuml "Simulation flowchart, relative to the implicit scheme"
+//! \startuml "Simulation flowchart"
 //! !pragma useVerticalIf on
 //! skinparam DefaultTextAlignment center
 //! skinparam ConditionEndStyle hline
@@ -123,20 +107,23 @@
 //!             else( true )
 //!                 partition "Forces pipeline\nOnActions::And" {
 //!                     :Reset total force\nElementary::Reset;
-//!                     :Reset mass matrix\nElementary::Reset;
-//!                     :Apply local force\nElementary::Algebraic::Add;
-//!                     :Compute Stokes drag force\nForces::StokesDrag;
-//!                     :Zero local force\nElementary::Reset;
+//!                     partition "Heaviside impulse\nOnActions::Queue" {
+//!                         :Check impulse has started\nOnActions::Triggers::ExecuteWhileLess;
+//!                         :Check impulse has not ended\nOnActions::Triggers::ExecuteWhileLess;
+//!                         :Apply external force\nElementary::Algebraic::Add;
+//!                     }
 //!                     (E)
 //!                 }
 //!                 partition "IO\nOnActions::Queue" {
+//!                     :Check output time\nOnActions::Triggers::ExecuteUntilLess;
 //!                     :Write VTK files for cells\nIO::SimpleVTKWriter;
-//!                     :Write VTK files for faces\nIO::Save;
+//!                     :Write XML files\nIO::Save;
 //!                     :Increment frame counter\nElementary::Algebraic::Increment;
+//!                     :Advance output time\nElementary::Algebraic::Add;
 //!                     (E)
 //!                 }
 //!                 partition "Integration pipeline\nOnActions::And" {
-//!                     :Integrate velocity\nIntegration::WeightedForwardEuler;
+//!                     :Compute velocity from force balance\nElementary::Algebraic::Divide;
 //!                     :Integrate position\nIntegration::ForwardEuler;
 //!                     (E)
 //!                 }
@@ -166,9 +153,21 @@
 //!     - t_elapsed - \link CompuTiX::Components::DegreesOfFreedom::DegreeOfFreedom<CompuTiX::Types::Scalar> DegreeOfFreedom\endlink of
 //!     \link CompuTiX::Types::Scalar Scalar\endlink type representing the current run time.
 //!     Physical dimension: \link CompuTiX::SIUnits::second \f$\unit{\second}\f$\endlink.
-//!     - current_frame - \link CompuTiX::Components::DegreesOfFreedom::DegreeOfFreedom<CompuTiX::Types::Count> DegreeOfFreedom\endlink of
-//!     \link CompuTiX::Types::Scalar Scalar\endlink type representing the current iteration number of the simulation.
+//!     - impulse_start - \link CompuTiX::Components::DegreesOfFreedom::DegreeOfFreedom<CompuTiX::Types::Scalar> DegreeOfFreedom\endlink of
+//!     \link CompuTiX::Types::Scalar Scalar\endlink type representing the switch-on time of the impulse, \f$t_0 - \Delta t / 2\f$.
 //!     Physical dimension: \link CompuTiX::SIUnits::second \f$\unit{\second}\f$\endlink.
+//!     - impulse_end - \link CompuTiX::Components::DegreesOfFreedom::DegreeOfFreedom<CompuTiX::Types::Scalar> DegreeOfFreedom\endlink of
+//!     \link CompuTiX::Types::Scalar Scalar\endlink type representing the switch-off time of the impulse, \f$t_0 + \Delta T - \Delta t / 2\f$.
+//!     Physical dimension: \link CompuTiX::SIUnits::second \f$\unit{\second}\f$\endlink.
+//!     - output_interval - \link CompuTiX::Components::DegreesOfFreedom::DegreeOfFreedom<CompuTiX::Types::Scalar> DegreeOfFreedom\endlink of
+//!     \link CompuTiX::Types::Scalar Scalar\endlink type representing the time interval between two outputs.
+//!     Physical dimension: \link CompuTiX::SIUnits::second \f$\unit{\second}\f$\endlink.
+//!     - next_output - \link CompuTiX::Components::DegreesOfFreedom::DegreeOfFreedom<CompuTiX::Types::Scalar> DegreeOfFreedom\endlink of
+//!     \link CompuTiX::Types::Scalar Scalar\endlink type representing the time of the next output.
+//!     Physical dimension: \link CompuTiX::SIUnits::second \f$\unit{\second}\f$\endlink.
+//!     - current_frame - \link CompuTiX::Components::DegreesOfFreedom::DegreeOfFreedom<CompuTiX::Types::Count> DegreeOfFreedom\endlink of
+//!     \link CompuTiX::Types::Count Count\endlink type representing the current output frame index.
+//!     Physical dimension: \link CompuTiX::SIUnits::dimensionless \f$1\f$\endlink.
 //! - Spheres - \link CompuTiX::Components::Collections::ParticleCollection ParticleCollection\endlink
 //!     representing the spheres.
 //!     - x - \link CompuTiX::Components::DegreesOfFreedom::DegreeOfFreedom<CompuTiX::Types::Position> DegreeOfFreedom\endlink of
@@ -178,19 +177,13 @@
 //!       \link CompuTiX::Types::Vector Vector\endlink type representing the spheres' velocities.
 //!       Physical dimension: \link CompuTiX::SIUnits::meter \f$\unit{\meter}\f$\endlink / \link CompuTiX::SIUnits::second \f$\unit{\second}\f$\endlink.
 //!     - F - \link CompuTiX::Components::DegreesOfFreedom::DegreeOfFreedom<CompuTiX::Types::Vector> DegreeOfFreedom\endlink of
-//!       \link CompuTiX::Types::Vector Vector\endlink type representing the force applied on the spheres.
+//!       \link CompuTiX::Types::Vector Vector\endlink type representing the total force applied on the spheres, excluding the Stokes drag.
 //!       Physical dimension: \link CompuTiX::SIUnits::newton \f$\unit{\newton}\f$\endlink.
 //!     - F_loc - \link CompuTiX::Components::DegreesOfFreedom::DegreeOfFreedom<CompuTiX::Types::Vector> DegreeOfFreedom\endlink of
-//!       \link CompuTiX::Types::Vector Vector\endlink type representing the force applied initially on the sphere.
+//!       \link CompuTiX::Types::Vector Vector\endlink type representing the external impulse force.
 //!       Physical dimension: \link CompuTiX::SIUnits::newton \f$\unit{\newton}\f$\endlink.
-//!     - m - \link CompuTiX::Components::DegreesOfFreedom::DegreeOfFreedom<CompuTiX::Types::Scalar> DegreeOfFreedom\endlink of
-//!     \link CompuTiX::Types::Scalar Scalar\endlink type representing the mass of the sphere.
-//!     Physical dimension: \link CompuTiX::SIUnits::kilogram \f$\unit{\kilogram}\f$\endlink.
-//!     - M - \link CompuTiX::Components::DegreesOfFreedom::DegreeOfFreedom<CompuTiX::Types::Matrix> DegreeOfFreedom\endlink of
-//!     \link CompuTiX::Types::Matrix Matrix\endlink type representing the mass matrix of the sphere, used in the implicit overdamped case.
-//!     Physical dimension: \link CompuTiX::SIUnits::kilogram \f$\unit{\kilogram}\f$\endlink.
 //!     - gamma - \link CompuTiX::Components::DegreesOfFreedom::DegreeOfFreedom<CompuTiX::Types::Scalar> DegreeOfFreedom\endlink of
-//!     \link CompuTiX::Types::Scalar Scalar\endlink type representing the triangles' and spheres' Young's modulus.
+//!     \link CompuTiX::Types::Scalar Scalar\endlink type representing the friction coefficient of the spheres with the medium.
 //!     Physical dimension: \link CompuTiX::SIUnits::newton \f$\unit{\newton}\f$\endlink * \link CompuTiX::SIUnits::second \f$\unit{\second}\f$\endlink / \link CompuTiX::SIUnits::meter \f$\unit{\meter}\f$\endlink.
 //!
 //! \subsection impulse_parameters_values Parameters' values
@@ -199,7 +192,9 @@
 //! | Parameter                | Symbol               | Value      	          | Unit         	 | Derivation          	   |
 //! |--------------------------|----------------------|-----------------------|------------------|-------------------------|
 //! | Target time 	           | \f$t_\text{end}\f$   | \f$12\f$	          | \f$\unit{second}\f$        | \f$\text{prescribed}\f$ |
-//! | Time step 	           | \f$\Delta t\f$       | \f$10^{-4}\f$	          | \f$\unit{second}\f$        | \f$\text{prescribed}\f$ |
+//! | Time step 	           | \f$\Delta t\f$       | \f$0.1\f$	          | \f$\unit{second}\f$        | \f$\text{prescribed}\f$ |
+//! | Impulse start            | \f$t_0\f$            | \f$3\f$	          | \f$\unit{second}\f$        | \f$\text{prescribed}\f$ |
+//! | Impulse duration         | \f$\Delta T\f$       | \f$3\f$	          | \f$\unit{second}\f$        | \f$\text{prescribed}\f$ |
 //! | Cell's radius            | \f$r\f$		      | \f$5\f$               | \f$\unit{\micro\meter}\f$      | \f$\text{prescribed}\f$ |
 //! | Initial force            | \f$F_\text{loc}\f$   | \f$\begin{pmatrix} 20 & 0 & 0 \end{pmatrix}\f$   | \f$\unit{\pico\newton}\f$   | \f$\text{free}\f$  |
 //! | Friction coefficient     | \f$\gamma\f$		  | \f$7.2\f$               | \f$\unit{\kilogram\per\minute}\f$     | \f$\gamma = 0.1 F_{\text{loc}}\f$ |
@@ -215,8 +210,6 @@
 #include <CompuTiX/Components/Parameters/Values/path_from_root.h>
 #include <CompuTiX/Components/Random/MersenneTwister.h>
 #include <CompuTiX/Components/tree_to_yaml.h>
-#include <CompuTiX/Math/constants.h>
-#include <CompuTiX/Math/pow.h>
 #include <CompuTiX/Particles/Particle.h>
 #include <CompuTiX/Particles/ParticlesView.h>
 #include <CompuTiX/Types/Public/Count.h>
@@ -230,33 +223,33 @@
 #include <cxxopts.hpp>
 #include <stdexcept>
 
-int main( int argc, char** argv )
+int main(int argc, char** argv)
 {
     using namespace CompuTiX;
     using namespace Components;
 
-    //Prepare description
-    auto options = cxxopts::Options{ "simulation",
-                                     "Movement of a single cell with homogeneous friction." };
+    // Prepare description
+    auto options = cxxopts::Options { "simulation",
+        "Movement of a single cell with homogeneous friction." };
 
-    //Add options
+    // Add options
     {
         using std::to_string;
 
         auto option_adder = options.add_options();
-        option_adder( "h,help", "Print usage." );
-        option_adder( "v,verbose", "Verbose print." );
-        option_adder( "without-io", "Disable IO. Disables generation of VTP and save files." );
-        option_adder( "t,run-time", "Maximal run time [s].", cxxopts::value< Types::Scalar >()->default_value( to_string( std::numeric_limits< Types::Scalar >::max() ) ) );
-        option_adder( "T,sim-time", "Target simulation time [s].", cxxopts::value< Types::Scalar >()->default_value( "10." ) );
-        option_adder( "dt", "Time step [s].", cxxopts::value< Types::Scalar >()->default_value( "0.6" ) );
-        option_adder( "output-dir", "Output directory.", cxxopts::value< std::string >()->default_value( "./" ) );
+        option_adder("h,help", "Print usage.");
+        option_adder("v,verbose", "Verbose print.");
+        option_adder("without-io", "Disable IO. Disables generation of VTP and save files.");
+        option_adder("t,run-time", "Maximal run time [s].", cxxopts::value<Types::Scalar>()->default_value(to_string(std::numeric_limits<Types::Scalar>::max())));
+        option_adder("T,sim-time", "Target simulation time [s].", cxxopts::value<Types::Scalar>()->default_value("10."));
+        option_adder("dt", "Time step [s].", cxxopts::value<Types::Scalar>()->default_value("0.6"));
+        option_adder("output-dir", "Output directory.", cxxopts::value<std::string>()->default_value("./"));
     }
 
-    //Parse arguments
-    const auto result = options.parse( argc, argv );
+    // Parse arguments
+    const auto result = options.parse(argc, argv);
 
-    if( result["h"].as< bool >() ) {
+    if (result["h"].as<bool>()) {
         std::cout << options.help();
 
         return 0;
@@ -265,99 +258,88 @@ int main( int argc, char** argv )
     // ---------------------------------------
     // Generate data layout
     // ---------------------------------------
-    //Create top level collection
-    auto universes = Collections::ParticleCollection::create( "Universes" );
-    if( !universes ) {
-        throw std::runtime_error( "Failed to initialize 'Universes'." );
+    // Create top level collection
+    auto universes = Collections::ParticleCollection::create("Universes");
+    if (!universes) {
+        throw std::runtime_error("Failed to initialize 'Universes'.");
     }
 
-    //Prepare cell collection
-    auto spheres = universes->add( Collections::ParticleCollection::create( "Spheres" ) );
+    // Prepare cell collection
+    auto spheres = universes->add(Collections::ParticleCollection::create("Spheres"));
 
-    //Prepare DoFs for Universes
-    // - time management: current time (t), time step (dt), final time (t_end), current run time (t_elapsed), impulse start and end time (impulse_start, impulse_end)
-    universes->add( DegreesOfFreedom::DegreeOfFreedom< Types::Scalar >::create( "dt", SIUnits::second ) );
-    universes->add( DegreesOfFreedom::DegreeOfFreedom< Types::Scalar >::create( "t", SIUnits::second ) );
-    universes->add( DegreesOfFreedom::DegreeOfFreedom< Types::Scalar >::create( "t_end", SIUnits::second ) );
-    universes->add( DegreesOfFreedom::DegreeOfFreedom< Types::Scalar >::create( "t_elapsed", SIUnits::second ) );
-    universes->add( DegreesOfFreedom::DegreeOfFreedom< Types::Scalar >::create( "impulse_start", SIUnits::second ) );
-    universes->add( DegreesOfFreedom::DegreeOfFreedom< Types::Scalar >::create( "impulse_end", SIUnits::second ) );
+    // Prepare DoFs for Universes
+    //  - time management: current time (t), time step (dt), final time (t_end), current run time (t_elapsed), impulse start and end time (impulse_start, impulse_end)
+    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("dt", SIUnits::second));
+    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("t", SIUnits::second));
+    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("t_end", SIUnits::second));
+    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("t_elapsed", SIUnits::second));
+    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("impulse_start", SIUnits::second));
+    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("impulse_end", SIUnits::second));
 
     // - VTK writer parameters: writer interval (output_interval), time of next output (next_output), current frame index (frame)
-    universes->add( DegreesOfFreedom::DegreeOfFreedom< Types::Scalar >::create( "output_interval", SIUnits::second ) );
-    universes->add( DegreesOfFreedom::DegreeOfFreedom< Types::Scalar >::create( "next_output", SIUnits::second ) );
-    universes->add( DegreesOfFreedom::DegreeOfFreedom< Types::Count >::create( "current_frame", SIUnits::dimensionless ) );
+    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("output_interval", SIUnits::second));
+    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("next_output", SIUnits::second));
+    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Count>::create("current_frame", SIUnits::dimensionless));
 
-    //Prepare DoFs for Spheres
-    // - kinematic DoFs: position for explicit and implicit scheme (x_explicit, x_implicit), velocity for explicit and implicit scheme (v_explicit, v_implicit)
-    spheres->add( DegreesOfFreedom::DegreeOfFreedom< Types::Position >::create( "x_explicit", SIUnits::meter ) );
-    spheres->add( DegreesOfFreedom::DegreeOfFreedom< Types::Vector >::create( "v_explicit", SIUnits::meter / SIUnits::second ) );
-    spheres->add( DegreesOfFreedom::DegreeOfFreedom< Types::Position >::create( "x_implicit", SIUnits::meter ) );
-    spheres->add( DegreesOfFreedom::DegreeOfFreedom< Types::Vector >::create( "v_implicit", SIUnits::meter / SIUnits::second ) );
-    // - dynamic DoFs: mass (m), mass matrix (M), local initial force (F_loc), total force for explicit and implicit scheme (F_explicit, F_implicit), friction coefficient (gamma)
-    spheres->add( DegreesOfFreedom::DegreeOfFreedom< Types::Scalar >::create( "m", SIUnits::kilogram ) );
-    spheres->add( DegreesOfFreedom::DegreeOfFreedom< Types::Matrix >::create( "M", SIUnits::kilogram ) );
-    spheres->add( DegreesOfFreedom::DegreeOfFreedom< Types::Vector >::create( "F_loc", SIUnits::newton ) );
-    spheres->add( DegreesOfFreedom::DegreeOfFreedom< Types::Vector >::create( "F_explicit", SIUnits::newton ) );
-    spheres->add( DegreesOfFreedom::DegreeOfFreedom< Types::Vector >::create( "F_implicit", SIUnits::newton ) );
-    spheres->add( DegreesOfFreedom::DegreeOfFreedom< Types::Scalar >::create( "gamma", SIUnits::kilogram / SIUnits::second ) );
+    // Prepare DoFs for Spheres
+    //  - kinematic DoFs: position (x), velocity (v)
+    spheres->add(DegreesOfFreedom::DegreeOfFreedom<Types::Position>::create("x", SIUnits::meter));
+    spheres->add(DegreesOfFreedom::DegreeOfFreedom<Types::Vector>::create("v", SIUnits::meter / SIUnits::second));
+    // - dynamic DoFs: total force (F), external force (F_loc), friction coefficient (gamma)
+    spheres->add(DegreesOfFreedom::DegreeOfFreedom<Types::Vector>::create("F", SIUnits::newton));
+    spheres->add(DegreesOfFreedom::DegreeOfFreedom<Types::Vector>::create("F_loc", SIUnits::newton));
+    spheres->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("gamma", SIUnits::newton * SIUnits::second / SIUnits::meter));
 
     // ---------------------------------------
     // Set particles' data
     // ---------------------------------------
     // - verbosity, without_io
-    const auto verbose = result["v"].as< bool >();
-    const auto without_io = result["without-io"].as< bool >();
+    const auto verbose = result["v"].as<bool>();
+    const auto without_io = result["without-io"].as<bool>();
 
     // - Global parameters:
-    //Simulation duration time
+    // Simulation duration time
     constexpr Types::Scalar t_end = 12.; // [ s ]
-    //Time-step size
+    // Time-step size
     constexpr Types::Scalar dt = 0.1; // [ s ]
-    //Start of impulse
+    // Start of impulse
     constexpr Types::Scalar t0 = 3.; // [ s ]
-    //Duration of impulse
+    // Duration of impulse
     constexpr Types::Scalar impulse_duration = 3.; // [ s ]
-    //Output interval
+    // Output interval
     constexpr auto output_interval = 0.1; // [ s ]
 
     // - Physical and geometrical parameters:
-    //Sphere radius
+    // Sphere radius
     constexpr Types::Scalar sphere_radius = 5e-6; // [ m ]
-    //Sphere volume
-    constexpr Types::Scalar sphere_volume = 4. * Math::pi * Math::pow< 3 >( sphere_radius ) / 3.; // [ m^3 ]
-    //Sphere density
-    constexpr Types::Scalar sphere_density = 1000.; // [ kg / m^3 ]
-    //Initial external local force
+    // Initial external local force
     const Types::Vector F_loc = 20e-12 * Types::Vector::UnitX(); // [ N ]
-    //Friction coefficient
+    // Friction coefficient
     constexpr Types::Scalar gamma = 7.2; // [ kg / min ]
 
     // - IO
-    const std::string output_dir = result["output-dir"].as< std::string >();
+    const std::string output_dir = result["output-dir"].as<std::string>();
 
-    //Create unverse and sphere
+    // Create unverse and sphere
     auto universe = [&]() {
         // View for universe
-        auto u_view = Particles::make_particles_view( Access::Modes::read_write, universes );
+        auto u_view = Particles::make_particles_view(Access::Modes::read_write, universes);
         auto u = u_view.add();
 
         // Set values for universe
-        u.set< Types::Scalar >( Access::Modes::read_write, "dt", SIUnits::second, dt );
-        u.set< Types::Scalar >( Access::Modes::read_write, "t_end", SIUnits::second, t_end );
-        u.set< Types::Scalar >( Access::Modes::read_write, "impulse_start", SIUnits::second, t0 );
-        u.set< Types::Scalar >( Access::Modes::read_write, "impulse_end", SIUnits::second, t0 + impulse_duration );
-        u.set< Types::Scalar >( Access::Modes::read_write, "output_interval", SIUnits::second, output_interval );
+        u.set<Types::Scalar>(Access::Modes::read_write, "dt", SIUnits::second, dt);
+        u.set<Types::Scalar>(Access::Modes::read_write, "t_end", SIUnits::second, t_end);
+        u.set<Types::Scalar>(Access::Modes::read_write, "impulse_start", SIUnits::second, t0);
+        u.set<Types::Scalar>(Access::Modes::read_write, "impulse_end", SIUnits::second, t0 + impulse_duration);
+        u.set<Types::Scalar>(Access::Modes::read_write, "output_interval", SIUnits::second, output_interval);
 
         // View for spheres
-        auto s_view = Particles::make_particles_view( Access::Modes::read_write, spheres );
-        auto s = s_view.add( u );
+        auto s_view = Particles::make_particles_view(Access::Modes::read_write, spheres);
+        auto s = s_view.add(u);
 
         // Set values for spheres
-        s.set< Types::Scalar >( Access::Modes::read_write, "m", SIUnits::kilogram, 1. );
-        s.set< Types::Matrix >( Access::Modes::read_write, "M", SIUnits::kilogram, 1. * Types::Matrix::Identity() );
-        s.set< Types::Scalar >( Access::Modes::read_write, "gamma", SIUnits::kilogram / SIUnits::minute, gamma );
-        s.set< Types::Vector >( Access::Modes::read_write, "F_loc", SIUnits::newton, F_loc );
+        s.set<Types::Scalar>(Access::Modes::read_write, "gamma", SIUnits::kilogram / SIUnits::minute, gamma);
+        s.set<Types::Vector>(Access::Modes::read_write, "F_loc", SIUnits::newton, F_loc);
 
         return u;
     }();
@@ -365,242 +347,160 @@ int main( int argc, char** argv )
     // ---------------------------------------
     // Generate simulation
     // ---------------------------------------
-    //Prepare simulation
+    // Prepare simulation
     using Actions::create_executable;
     using namespace Parameters::Values;
 
     // create simulation itself
-    auto simulation = create_executable( "OnActions::And", "Simulation" );
-    if( !simulation ) {
-        throw std::runtime_error( "Failed to initialize 'Simulation'." );
+    auto simulation = create_executable("OnActions::And", "Simulation");
+    if (!simulation) {
+        throw std::runtime_error("Failed to initialize 'Simulation'.");
     }
 
     // add data structure
-    simulation->add( universes );
+    simulation->add(universes);
 
     // prepare main loop
     {
-        auto loop = simulation->add( create_executable( "OnActions::Loop", "Loop" ) );
+        auto loop = simulation->add(create_executable("OnActions::Loop", "Loop"));
 
         // - condition for termination (simulation time)
         {
-            auto action = loop->add( create_executable( "OnActions::Triggers::ExecuteWhileLess", "Check simulation time" ) );
-            action->set_parameter_value( "a", path_from_root( "Universes/t" ) );
-            action->set_parameter_value( "b", path_from_root( "Universes/t_end" ) );
+            auto action = loop->add(create_executable("OnActions::Triggers::ExecuteWhileLess", "Check simulation time"));
+            action->set_parameter_value("a", path_from_root("Universes/t"));
+            action->set_parameter_value("b", path_from_root("Universes/t_end"));
         }
 
-        // - explicit forces pipeline
+        // - forces pipeline
         {
-            auto forces_explicit = loop->add( create_executable( "OnActions::And", "Explicit: forces pipeline" ) );
+            auto forces = loop->add(create_executable("OnActions::And", "Forces pipeline"));
 
             // -- reset the sum of forces
             {
-                auto action = forces_explicit->add( create_executable( "Elementary::Reset", "Explicit: reset total force" ) );
-                action->set_parameter_value( "collection", path_from_root( "Universes/Spheres" ) );
-                action->set_parameter_value( "dof", path_from_root( "Universes/Spheres/F_explicit" ) );
+                auto action = forces->add(create_executable("Elementary::Reset", "Reset total force"));
+                action->set_parameter_value("collection", path_from_root("Universes/Spheres"));
+                action->set_parameter_value("dof", path_from_root("Universes/Spheres/F"));
             }
 
             // -- apply the Heaviside impulse
             {
-                auto impulse = forces_explicit->add( create_executable( "OnActions::Queue", "Explicit: Heaviside impulse" ) );
+                auto impulse = forces->add(create_executable("OnActions::Queue", "Heaviside impulse"));
 
-                // --- start condition
+                // --- check the impulse has started
                 {
-                    auto action = impulse->add( create_executable( "OnActions::Triggers::ExecuteWhileLess", "Explicit: Heaviside start" ) );
-                    action->set_parameter_value( "a", path_from_root( "Universes/impulse_start" ) );
-                    action->set_parameter_value( "b", path_from_root( "Universes/t" ) );
+                    auto action = impulse->add(create_executable("OnActions::Triggers::ExecuteWhileLess", "Check impulse has started"));
+                    action->set_parameter_value("a", path_from_root("Universes/impulse_start"));
+                    action->set_parameter_value("b", path_from_root("Universes/t"));
                 }
-                // --- end condition
+                // --- check the impulse has not ended
                 {
-                    auto action = impulse->add( create_executable( "OnActions::Triggers::ExecuteWhileLess", "Explicit: Heaviside end" ) );
-                    action->set_parameter_value( "a", path_from_root( "Universes/t" ) );
-                    action->set_parameter_value( "b", path_from_root( "Universes/impulse_end" ) );
+                    auto action = impulse->add(create_executable("OnActions::Triggers::ExecuteWhileLess", "Check impulse has not ended"));
+                    action->set_parameter_value("a", path_from_root("Universes/t"));
+                    action->set_parameter_value("b", path_from_root("Universes/impulse_end"));
                 }
-                // --- add the initial force
+                // --- add the external force
                 {
-                    auto action = impulse->add( create_executable( "Elementary::Algebraic::Add", "Explicit: apply explicit local force" ) );
-                    action->set_parameter_value( "result", path_from_root( "Universes/Spheres/F_explicit" ) );
-                    action->set_parameter_value( "b", path_from_root( "Universes/Spheres/F_loc" ) );
+                    auto action = impulse->add(create_executable("Elementary::Algebraic::Add", "Apply external force"));
+                    action->set_parameter_value("result", path_from_root("Universes/Spheres/F"));
+                    action->set_parameter_value("b", path_from_root("Universes/Spheres/F_loc"));
                 }
-            }
-
-            // -- compute Stokes drag force and sets mass matrix
-            {
-                auto stokes = forces_explicit->add( create_executable( "Forces::StokesDrag", "Explicit: compute Stokes drag force" ) );
-                stokes->set_parameter_value( "F", path_from_root( "Universes/Spheres/F_explicit" ) );
-                stokes->set_parameter_value( "gamma", path_from_root( "Universes/Spheres/gamma" ) );
-                stokes->set_parameter_value( "v_rel", path_from_root( "Universes/Spheres/v_explicit" ) );
-            }
-        }
-
-        // - implicit forces pipeline
-        {
-            auto forces_implicit = loop->add( create_executable( "OnActions::And", "Implicit: forces pipeline" ) );
-
-            // -- reset the sum of forces
-            {
-                auto action = forces_implicit->add( create_executable( "Elementary::Reset", "Implicit: reset total force" ) );
-                action->set_parameter_value( "collection", path_from_root( "Universes/Spheres" ) );
-                action->set_parameter_value( "dof", path_from_root( "Universes/Spheres/F_implicit" ) );
-            }
-
-            // -- reset the mass matrix
-            {
-                auto action = forces_implicit->add( create_executable( "Elementary::Reset", "Implicit: reset mass matrix" ) );
-                action->set_parameter_value( "collection", path_from_root( "Universes/Spheres" ) );
-                action->set_parameter_value( "dof", path_from_root( "Universes/Spheres/M" ) );
-            }
-
-            // -- apply the Heaviside impulse
-            {
-                auto impulse = forces_implicit->add( create_executable( "OnActions::Queue", "Implicit: Heaviside impulse" ) );
-
-                // --- start condition
-                {
-                    auto action = impulse->add( create_executable( "OnActions::Triggers::ExecuteWhileLess", "Implicit: Heaviside start" ) );
-                    action->set_parameter_value( "a", path_from_root( "Universes/impulse_start" ) );
-                    action->set_parameter_value( "b", path_from_root( "Universes/t" ) );
-                }
-                // --- end condition
-                {
-                    auto action = impulse->add( create_executable( "OnActions::Triggers::ExecuteWhileLess", "Implicit: Heaviside end" ) );
-                    action->set_parameter_value( "a", path_from_root( "Universes/t" ) );
-                    action->set_parameter_value( "b", path_from_root( "Universes/impulse_end" ) );
-                }
-                // --- add the initial force
-                {
-                    auto action = impulse->add( create_executable( "Elementary::Algebraic::Add", "Implicit: apply explicit local force" ) );
-                    action->set_parameter_value( "result", path_from_root( "Universes/Spheres/F_implicit" ) );
-                    action->set_parameter_value( "b", path_from_root( "Universes/Spheres/F_loc" ) );
-                }
-            }
-
-            // -- compute Stokes drag force and sets mass matrix
-            {
-                auto stokes = forces_implicit->add( create_executable( "Forces::StokesDrag", "Implicit: compute Stokes drag force" ) );
-                stokes->set_parameter_value( "F", path_from_root( "Universes/Spheres/F_implicit" ) );
-                stokes->set_parameter_value( "gamma", path_from_root( "Universes/Spheres/gamma" ) );
-                stokes->set_parameter_value( "v_rel", path_from_root( "Universes/Spheres/v_implicit" ) );
-                stokes->set_parameter_value( "M", path_from_root( "Universes/Spheres/M" ) );
-                stokes->set_parameter_value( "dt", path_from_root( "Universes/dt" ) );
             }
         }
 
         // - IO pipeline
-        if( !without_io ) {
-            auto io_pipeline = loop->add( create_executable( "OnActions::Queue", "IO" ) );
+        if (!without_io) {
+            auto io_pipeline = loop->add(create_executable("OnActions::Queue", "IO"));
 
             // - check simulation time
             {
-                auto action = io_pipeline->add( create_executable( "OnActions::Triggers::ExecuteUntilLess", "Check simulation time" ) );
-                action->set_parameter_value( "a", path_from_root( "Universes/t" ) );
-                action->set_parameter_value( "b", path_from_root( "Universes/next_output" ) );
+                auto action = io_pipeline->add(create_executable("OnActions::Triggers::ExecuteUntilLess", "Check simulation time"));
+                action->set_parameter_value("a", path_from_root("Universes/t"));
+                action->set_parameter_value("b", path_from_root("Universes/next_output"));
             }
 
             // -- write cells data
             {
-                auto action = io_pipeline->add( create_executable( "IO::SimpleVTKWriter", "Write VTK files for cells" ) );
-                action->set_parameter_value( "collection", path_from_root( "Universes/Spheres" ) );
-                action->set_parameter_value( "file_index", path_from_root( "Universes/current_frame" ) );
-                action->set_parameter_value( "filename", std::make_unique< String >( output_dir + "/Cells_{:03}.vtp" ) );
+                auto action = io_pipeline->add(create_executable("IO::SimpleVTKWriter", "Write VTK files for cells"));
+                action->set_parameter_value("collection", path_from_root("Universes/Spheres"));
+                action->set_parameter_value("file_index", path_from_root("Universes/current_frame"));
+                action->set_parameter_value("filename", std::make_unique<String>(output_dir + "/Cells_{:03}.vtp"));
             }
 
             // -- write the whole data to XML file
             {
-                auto action = io_pipeline->add( create_executable( "IO::Save", "Write VTK files for faces" ) );
-                action->set_parameter_value( "root", std::make_unique< ComponentList >( path_from_root( "Universes" ) ) );
-                action->set_parameter_value( "file_index", path_from_root( "Universes/current_frame" ) );
-                action->set_parameter_value( "filename", std::make_unique< String >( output_dir + "/Universes_{:03}.xml" ) );
+                auto action = io_pipeline->add(create_executable("IO::Save", "Write XML files"));
+                action->set_parameter_value("root", std::make_unique<ComponentList>(path_from_root("Universes")));
+                action->set_parameter_value("file_index", path_from_root("Universes/current_frame"));
+                action->set_parameter_value("filename", std::make_unique<String>(output_dir + "/Universes_{:03}.xml"));
             }
 
             // -- increment frame counter
             {
-                auto action = io_pipeline->add( create_executable( "Elementary::Algebraic::Increment", "Increment frame counter" ) );
-                action->set_parameter_value( "result", path_from_root( "Universes/current_frame" ) );
+                auto action = io_pipeline->add(create_executable("Elementary::Algebraic::Increment", "Increment frame counter"));
+                action->set_parameter_value("result", path_from_root("Universes/current_frame"));
             }
 
             // -- advance time checkpoint
             {
-                auto action = io_pipeline->add( create_executable( "Elementary::Algebraic::Add", "Advance time checkpoint" ) );
-                action->set_parameter_value( "result", path_from_root( "Universes/next_output" ) );
-                action->set_parameter_value( "b", path_from_root( "Universes/output_interval" ) );
+                auto action = io_pipeline->add(create_executable("Elementary::Algebraic::Add", "Advance time checkpoint"));
+                action->set_parameter_value("result", path_from_root("Universes/next_output"));
+                action->set_parameter_value("b", path_from_root("Universes/output_interval"));
             }
         }
 
-        // - explicit integration pipeline
-        auto explicit_integration_pipeline = loop->add( create_executable( "OnActions::And", "Explicit: integration pipeline" ) );
+        // - integration pipeline
         {
-            // -- position integration
-            {
-                auto action = explicit_integration_pipeline->add( create_executable( "Integration::ForwardEuler", "Explicit: integrate position" ) );
-                action->set_parameter_value( "y", path_from_root( "Universes/Spheres/x_explicit" ) );
-                action->set_parameter_value( "dy_dt", path_from_root( "Universes/Spheres/v_explicit" ) );
-                action->set_parameter_value( "dt", path_from_root( "Universes/dt" ) );
-            }
+            auto integration_pipeline = loop->add(create_executable("OnActions::And", "Integration pipeline"));
 
-            // -- velocity integration
+            // -- velocity from force balance: v = F / gamma
             {
-                auto action = explicit_integration_pipeline->add( create_executable( "Integration::WeightedForwardEuler", "Explicit: integrate velocity" ) );
-                action->set_parameter_value( "y", path_from_root( "Universes/Spheres/v_explicit" ) );
-                action->set_parameter_value( "w", path_from_root( "Universes/Spheres/m" ) );
-                action->set_parameter_value( "dy_dt", path_from_root( "Universes/Spheres/F_explicit" ) );
-                action->set_parameter_value( "dt", path_from_root( "Universes/dt" ) );
-            }
-        }
-
-        // - implicit integration pipeline
-        auto implicit_integration_pipeline = loop->add( create_executable( "OnActions::And", "Implicit: integration pipeline" ) );
-        {
-            // -- velocity integration
-            {
-                auto action = implicit_integration_pipeline->add( create_executable( "Integration::WeightedForwardEuler", "Implicit: integrate velocity" ) );
-                action->set_parameter_value( "y", path_from_root( "Universes/Spheres/v_implicit" ) );
-                action->set_parameter_value( "w", path_from_root( "Universes/Spheres/M" ) );
-                action->set_parameter_value( "dy_dt", path_from_root( "Universes/Spheres/F_implicit" ) );
-                action->set_parameter_value( "dt", path_from_root( "Universes/dt" ) );
+                auto action = integration_pipeline->add(create_executable("Elementary::Algebraic::Divide", "Compute velocity from force balance"));
+                action->set_parameter_value("result", path_from_root("Universes/Spheres/v"));
+                action->set_parameter_value("a", path_from_root("Universes/Spheres/F"));
+                action->set_parameter_value("b", path_from_root("Universes/Spheres/gamma"));
             }
 
             // -- position integration
             {
-                auto action = implicit_integration_pipeline->add( create_executable( "Integration::ForwardEuler", "Implicit: integrate position" ) );
-                action->set_parameter_value( "y", path_from_root( "Universes/Spheres/x_implicit" ) );
-                action->set_parameter_value( "dy_dt", path_from_root( "Universes/Spheres/v_implicit" ) );
-                action->set_parameter_value( "dt", path_from_root( "Universes/dt" ) );
+                auto action = integration_pipeline->add(create_executable("Integration::ForwardEuler", "Integrate position"));
+                action->set_parameter_value("y", path_from_root("Universes/Spheres/x"));
+                action->set_parameter_value("dy_dt", path_from_root("Universes/Spheres/v"));
+                action->set_parameter_value("dt", path_from_root("Universes/dt"));
             }
         }
 
         // - time advance
         {
-            auto action = loop->add( create_executable( "Elementary::Algebraic::Add", "Advance time" ) );
-            action->set_parameter_value( "result", path_from_root( "Universes/t" ) );
-            action->set_parameter_value( "b", path_from_root( "Universes/dt" ) );
+            auto action = loop->add(create_executable("Elementary::Algebraic::Add", "Advance time"));
+            action->set_parameter_value("result", path_from_root("Universes/t"));
+            action->set_parameter_value("b", path_from_root("Universes/dt"));
         }
 
         // - store elapsed time of simulation
         {
-            auto action = loop->add( create_executable( "OnActions::StoreElapsedTime", "Store simulation runtime" ) );
-            action->set_parameter_value( "elapsed_time", path_from_root( "Universes/t_elapsed" ) );
-            action->set_parameter_value( "executable", path_from_root( "Loop" ) );
+            auto action = loop->add(create_executable("OnActions::StoreElapsedTime", "Store simulation runtime"));
+            action->set_parameter_value("elapsed_time", path_from_root("Universes/t_elapsed"));
+            action->set_parameter_value("executable", path_from_root("Loop"));
         }
     }
 
-    //If we are verbose print the initial tree
-    if( verbose ) {
+    // If we are verbose print the initial tree
+    if (verbose) {
         std::cout << "  Initial tree:\n"
-                  << "    " << tree_to_yaml( simulation, verbose, "    " ) << "\n";
+                  << "    " << tree_to_yaml(simulation, verbose, "    ") << "\n";
     }
 
-    //Execute simulation:
-    if( !simulation->execute() ) {
-        throw std::runtime_error( "Simulation failed." );
+    // Execute simulation:
+    if (!simulation->execute()) {
+        throw std::runtime_error("Simulation failed.");
     }
 
-    //Print the tree after execution
+    // Print the tree after execution
     std::cout << "- Final tree:\n"
-              << "    " << tree_to_yaml( simulation, verbose, "    " ) << "\n";
+              << "    " << tree_to_yaml(simulation, verbose, "    ") << "\n";
 
-    auto t_elapsed = universe.get< Types::Scalar >( Access::Modes::read_only, "t_elapsed", SIUnits::second );
-    auto t = universe.get< Types::Scalar >( Access::Modes::read_only, "t", SIUnits::second );
+    auto t_elapsed = universe.get<Types::Scalar>(Access::Modes::read_only, "t_elapsed", SIUnits::second);
+    auto t = universe.get<Types::Scalar>(Access::Modes::read_only, "t", SIUnits::second);
     std::cout << "  Timings:\n"
               << "    Target simulation time: " << t_end << "\n"
               << "    Final simulation time: " << t << "\n"

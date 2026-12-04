@@ -1,6 +1,6 @@
 # External impulse
 
-This example simulates the motion of one sphere representing a cell under a short constant external impulse and viscous friction. It compares explicit and implicit integration schemes.
+This example simulates the motion of one sphere representing a cell under a short constant external impulse and viscous friction. The motion is overdamped and is integrated with an explicit scheme: the velocity is computed from the force balance, v = F / γ, and the position is updated by forward Euler.
 
 ## Contents
 
