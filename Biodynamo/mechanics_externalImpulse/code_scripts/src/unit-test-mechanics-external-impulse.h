@@ -78,7 +78,7 @@ inline int Simulate(int argc, const char** argv) {
   track_pos_op->GetImplementation<TrackPosition>()->positions_ =
       &cell_positions;
   track_pos_op->frequency_ = 1;
-  scheduler->ScheduleOp(track_pos_op);
+  scheduler->ScheduleOp(track_pos_op, OpType::kPreSchedule);  // Run before each simulation step so that the positions are recorded at the beginning of each step
 
   // Track speeds
   std::vector<std::vector<Double3>> cell_speeds(number_of_cells);
@@ -86,7 +86,7 @@ inline int Simulate(int argc, const char** argv) {
   track_speed_op->GetImplementation<TrackSpeed>()->speeds_ =
       &cell_speeds;
   track_speed_op->frequency_ = 1;
-  scheduler->ScheduleOp(track_speed_op);
+  scheduler->ScheduleOp(track_speed_op, OpType::kPreSchedule);  // Run before each simulation step so that the speeds are recorded at the beginning of each step
 
   // Move behaviour
   auto* behavior_op = scheduler->GetOps("behavior")[0];

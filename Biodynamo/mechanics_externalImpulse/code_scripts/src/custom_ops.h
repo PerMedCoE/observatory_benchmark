@@ -6,32 +6,36 @@
 
 namespace bdm {
 
-struct TrackPosition : public AgentOperationImpl {
+struct TrackPosition : public StandaloneOperationImpl { // Make standalone instead of per agent so we can schedule it before each simulation step
   BDM_OP_HEADER(TrackPosition);
 
-  // GetUid()
+  void operator()() override {
+    auto* rm = Simulation::GetActive()->GetResourceManager();
 
-  void operator()(Agent* agent) override {
-    if (auto* cell = bdm_static_cast<Moving_cell*>(agent)) {
-      (*positions_)[cell->GetId()].push_back(cell->GetPosition());
-    }
+    rm->ForEachAgent([&](Agent* agent) {
+      if (auto* cell = bdm_static_cast<Moving_cell*>(agent)) {
+        (*positions_)[cell->GetId()].push_back(cell->GetPosition());
+      }
+    });
   }
 
-  std::vector<std::vector<Double3>>* positions_;
+  std::vector<std::vector<Double3>>* positions_ = nullptr;
 };
 
-struct TrackSpeed : public AgentOperationImpl {
+struct TrackSpeed : public StandaloneOperationImpl {
   BDM_OP_HEADER(TrackSpeed);
 
-  // GetUid()
+  void operator()() override {
+    auto* rm = Simulation::GetActive()->GetResourceManager();
 
-  void operator()(Agent* agent) override {
-    if (auto* cell = bdm_static_cast<Moving_cell*>(agent)) {
-      (*speeds_)[cell->GetId()].push_back(cell->GetSpeed());
-    }
+    rm->ForEachAgent([&](Agent* agent) {
+      if (auto* cell = bdm_static_cast<Moving_cell*>(agent)) {
+        (*speeds_)[cell->GetId()].push_back(cell->GetSpeed());
+      }
+    });
   }
 
-  std::vector<std::vector<Double3>>* speeds_;
+  std::vector<std::vector<Double3>>* speeds_ = nullptr;
 };
 
 }  // namespace bdm
