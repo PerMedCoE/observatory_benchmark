@@ -8,7 +8,7 @@
 Command				: ./build/unit-test-mechanics-external-impulse  
 Simulation name			: unit-test-mechanics-external-impulse
 Total simulation runtime	: 5 ms
-Peak memory usage (MB)		: 284.711
+Peak memory usage (MB)		: 284.586
 Number of iterations executed	: 61
 Number of agents		: 1
 Output directory		: output/unit-test-mechanics-external-impulse
@@ -24,9 +24,9 @@ behavior: 0
 bound space: 0
 continuum: 0
 discretization: 0
-load balancing: 0
+load balancing: 1
 mechanical forces: 0
-set up iteration: 0
+set up iteration: 1
 tear down iteration: 0
 track_position: 0
 track_speed: 0
