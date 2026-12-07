@@ -7,8 +7,8 @@
 [1mGeneral[0m
 Command				: ./build/unit-test-mechanics-two-cells-hertz-relaxation  
 Simulation name			: unit-test-mechanics-two-cells-hertz-relaxation
-Total simulation runtime	: 685 ms
-Peak memory usage (MB)		: 305.836
+Total simulation runtime	: 684 ms
+Peak memory usage (MB)		: 305.773
 Number of iterations executed	: 10800
 Number of agents		: 2
 Output directory		: output/unit-test-mechanics-two-cells-hertz-relaxation
@@ -19,21 +19,21 @@ BioDynaMo real type:		: double
 ***********************************************
 
 [1mTotal execution time per operation[0m
-agent ops: 90
-behavior: 0
-bound space: 1
-continuum: 8
-discretization: 2
+agent ops: 62
+behavior: 3
+bound space: 2
+continuum: 7
+discretization: 1
 load balancing: 0
-mechanical forces: 4
-set up iteration: 57
-tear down iteration: 64
-track_force: 0
+mechanical forces: 6
+set up iteration: 55
+tear down iteration: 57
+track_force: 1
 track_position: 0
-update environment: 122
-update staticness: 6
-update time series: 5
-visualize: 2
+update environment: 108
+update staticness: 4
+update time series: 1
+visualize: 3
 
 ***********************************************
 
@@ -117,7 +117,7 @@ numa node 0 -> size: 2
     },
     "bdm::SimParam": {
         "_typename": "bdm::SimParam",
-        "binding_energy_single_bond": 8.28e-14,
+        "binding_energy_single_bond": 8.56e-14,
         "cell1_position": {
             "_typename": "bdm::MathArray<double,3>",
             "data_": [
@@ -138,7 +138,7 @@ numa node 0 -> size: 2
         "composite_young_modulus": 2.67857142857143e-10,
         "density_adhesion_molecules": 1e-07,
         "poisson_ratio": 0.4,
-        "specific_adhesion_energy": 8.28e-21,
+        "specific_adhesion_energy": 8.56e-21,
         "total_time": 10800,
         "young_modulus": 4.5e-10
     }
