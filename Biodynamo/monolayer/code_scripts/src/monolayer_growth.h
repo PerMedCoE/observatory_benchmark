@@ -86,7 +86,7 @@ inline int Simulate(int argc, const char** argv) {
   // Check if the cells have moved along the z direction and, if so, move them
   // back
   auto* move_cells_back = NewOperation("move_cells_plane");
-  simulation.GetScheduler()->ScheduleOp(move_cells_back);
+  simulation.GetScheduler()->ScheduleOp(move_cells_back, OpType::kPreSchedule);
 
   // Set time series freq (will measure the size of the uniform grid
   // environment)
