@@ -30,82 +30,49 @@ struct GrowthAndCellCycle : public Behavior {
   virtual ~GrowthAndCellCycle() {}
 
   void Run(Agent* agent) override {
-    // Define the maximum times for each phase of the cell cycle
-    const real_t kG1Duration = 7;
-    const real_t kSDuration = 6;
-    const real_t kG2Duration = 3;
-    const real_t kMDuration = 2;
-
     if (auto* cell = dynamic_cast<CyclingCell*>(agent)) {
-      auto* random = Simulation::GetActive()->GetRandom();
-      real_t ran = random->Uniform(0, 1) * 1.0;
       const auto* param = Simulation::GetActive()->GetParam();
       const auto* sparam = param->Get<SimParam>();
+      const real_t time_step = param->simulation_time_step;
+      const real_t cycle_time = cell->GetCycleTime() + time_step;
+      cell->SetCycleTime(cycle_time);
 
-      // Counter for Delta t at each stage
-      // Used for calculating probability of moving to next state.
-      cell->SetDeltaT(cell->GetDeltaT() + param->simulation_time_step);
-
-      // If statements for checking what states we are in and if
-      // a cell moves to the next state based on cumulative probability.
-      if (cell->GetCycle() == CellState::kG1) {
-        real_t p1 = (cell->GetDeltaT() / kG1Duration);
-        if (p1 > ran) {
-          // Changing cells state number or "cycle" postiion.
-          cell->SetCycle(CellState::kS);
-          // Delta t is always reset when exiting a state for use in the next
-          // state.
-          cell->SetDeltaT(0);
-        }
-
-      } else if (cell->GetCycle() == CellState::kS) {
-        real_t p2 = (cell->GetDeltaT() / kSDuration);
-        if (p2 > ran) {
-          cell->SetCycle(CellState::kG2);
-          cell->SetDeltaT(0);
-        }
-
-      } else if (cell->GetCycle() == CellState::kG2) {
-        real_t p3 = (cell->GetDeltaT() / kG2Duration);
-        if (p3 > ran) {
-          cell->SetCycle(CellState::kM);
-          cell->SetDeltaT(0);
-        }
-
+      if (cycle_time <= 7.0) {
+        cell->SetCycle(CellState::kG1);
+      } else if (cycle_time <= 13.0) {
+        cell->SetCycle(CellState::kS);
+      } else if (cycle_time <= 18.0) {
+        cell->SetCycle(CellState::kG2);
       } else {
-        real_t p4 = (cell->GetDeltaT() / kMDuration);
-        if (p4 > ran) {
+        cell->SetCycle(CellState::kM);
+        int neighbours_counter = 0;
+        auto* ctxt = Simulation::GetActive()->GetExecutionContext();
+        auto check_surrounding_cells =
+            L2F([&](Agent* neighbor, real_t squared_distance) {
+              neighbours_counter++;
+            });
+        ctxt->ForEachNeighbor(check_surrounding_cells, *cell,
+          (pow(cell->GetDiameter(), 2)));
+        // Divide only if the number  of neighbours doesn't exceed a
+        // predefined threshold (might represent direct contact signal,
+        // pressure, etc)
+        if (neighbours_counter <= sparam->neighbours_threshold) {
           cell->SetCycle(CellState::kG1);
-          cell->SetDeltaT(0);
-          // Checking if cell has reached the critical volume which leads to
-          // cell division. Here 0.975 Vmax is roughly 195% the initial cell
-          // volume.
-          if (cell->GetVolume() > cell->GetVmax() * 0.975) {
-            int neighbours_counter = 0;
-            auto* ctxt = Simulation::GetActive()->GetExecutionContext();
-            auto check_surrounding_cells =
-                L2F([&](Agent* neighbor, real_t squared_distance) {
-                  neighbours_counter++;
-                });
-            ctxt->ForEachNeighbor(check_surrounding_cells, *cell,
-                                  (pow(cell->GetDiameter(), 2)));
-            // Divide only if the number  of neighbours doesn't exceed a
-            // predefined threshold (might represent direct contact signal,
-            // pressure, etc)
-            if (neighbours_counter <= sparam->neighbours_threshold) {
-              cell->Divide(1);
-            }
-          }
+          cell->SetCycleTime(0);
+          auto* random = Simulation::GetActive()->GetRandom();
+          const real_t theta = 2.0 * Math::kPi * random->Uniform(0, 1);
+          // phi = pi/2 constrains the division axis to the xy plane.
+          cell->Divide(1.0, Math::kPi / 2.0, theta);
         }
       }
 
-      // Checking if our cells volume is less than the maximum possible valuable
-      // achievalbe. if yes cell grows if no then cell does not grow.
-      if (cell->GetVolume() < cell->GetVmax()) {
-        real_t alpha = 1.0;
-        cell->ChangeVolume(
-            alpha * cell->GetVolume() *
-            ((cell->GetVmax() - cell->GetVolume()) / cell->GetVmax()));
+      // This comes from the growth model based on the cell cycle time
+      if (cell->GetCycle() == CellState::kS ||
+          cell->GetCycle() == CellState::kG2) {
+        const real_t volume_factor =
+            -0.00908 * pow(cycle_time, 2.0) + 0.316 * cycle_time - 0.752;
+        const real_t volume = cell->GetVinit() * volume_factor;
+        cell->SetVolume(volume > cell->GetVmax() ? cell->GetVmax() : volume);
       }
     }
   }
