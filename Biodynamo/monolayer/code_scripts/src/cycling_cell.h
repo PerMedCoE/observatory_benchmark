@@ -37,23 +37,17 @@ class CyclingCell : public Cell {  // our object extends the Cell object
     Base::Initialize(event);
 
     if (auto* mother = dynamic_cast<CyclingCell*>(event.existing_agent)) {
-      cycle_ = mother->cycle_;
-      delta_t_ = mother->delta_t_;
       vmax_ = mother->vmax_;
-      delta_t_ = mother->vinit_;
+      vinit_ = mother->vinit_;
       if (event.GetUid() == CellDivisionEvent::kUid) {
-        // the daughter will be able to divide
-        can_divide_ = true;
+        cycle_ = CellState::kG1;
+        cycle_time_ = 0;
       } else {
-        can_divide_ = mother->can_divide_;
+        cycle_ = mother->cycle_;
+        cycle_time_ = mother->cycle_time_;
       }
     }
   }
-
-  // getter and setter for division
-  // A cell can either divide or not divide so is a simple bool.
-  void SetCanDivide(bool d) { can_divide_ = d; }
-  bool GetCanDivide() const { return can_divide_; }
 
   // getter and setter for cells current phase of cell cycle
   // keeps track of cells current state
@@ -74,19 +68,15 @@ class CyclingCell : public Cell {  // our object extends the Cell object
   void SetVinit(real_t vi) { vinit_ = vi; }
   real_t GetVinit() const { return vinit_; }
 
-  // getter and setter for delta_t_
-  // Delta_t is used for comparing against a cells maximum amount of time it can
-  // be within a given state and needs to be kept track of throughout the whole
-  // simulation.
-  void SetDeltaT(real_t dt) { delta_t_ = dt; }
-  real_t GetDeltaT() const { return delta_t_; }
+  // getter and setter for cells current cycle time
+  void SetCycleTime(real_t time) { cycle_time_ = time; }
+  real_t GetCycleTime() const { return cycle_time_; }
 
  private:
-  bool can_divide_;                   // can the cell divide?
   CellState cycle_ = CellState::kG1;  // what state is the cell in?
-  real_t vmax_;     // maximum volume the cell can reach before dividing
-  real_t vinit_;    // initial volume of the cell
-  real_t delta_t_;  // time spent in a given state
+  real_t vmax_ = 0;     // maximum volume the cell can reach before dividing
+  real_t vinit_ = 0;    // initial volume of the cell
+  real_t cycle_time_ = 0;
 };
 
 }  // namespace bdm
