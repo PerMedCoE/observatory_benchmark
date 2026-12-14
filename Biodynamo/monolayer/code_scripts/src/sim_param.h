@@ -23,32 +23,25 @@ namespace bdm {
 struct SimParam : public ParamGroup {
   BDM_PARAM_GROUP_HEADER(SimParam, 1);
   // Cell diameter
-  real_t cell_diam = 20.;
-
-  // Monolayer initial size
-  real_t nn = 1140;
-
-  // Positions for initialization of cells
-  real_t pos0 = -(nn / 2.) + (cell_diam / 2.);
-  real_t posN = nn / 2.;
+  real_t cell_diam = 20.; // µm
 
   // Frequency of time series information extraction
-  size_t ts_freq = 200;
+  size_t ts_freq = 200; // Every 20 hours if the time step is 0.1 hours
 
-  // Total simulation time in hours
-  size_t total_time = 310;
+  // Total simulation time in hours (27 days)
+  size_t total_time = 27 * 24;
 
   // Initial time in days (for plotting purposes)
-  real_t t0 = 14.;
+  real_t t0 = 0.;
 
   // Forces: attraction coeff default 1
-  real_t attraction_coeff = 0.001;
+  real_t attraction_coeff = 1.0;
 
   // Forces: repulsion coeff default 2
-  real_t repulsion_coeff = 300;
+  real_t repulsion_coeff = 2.0;
 
   // Threshold for cell division depending on how "filled" the surrounding is
-  int neighbours_threshold = 20;
+  int neighbours_threshold = 4;
 };
 
 }  // namespace bdm
