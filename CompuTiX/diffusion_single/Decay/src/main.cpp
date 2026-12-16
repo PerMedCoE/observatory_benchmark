@@ -63,6 +63,8 @@
 //!
 //! Dirichlet boundary conditions are set by introducing ghost voxels (see figure below) with same volumes than internal ones and surrounding the box.
 //! Those ghost voxels have constant concentration \f$c_\text{BC}\f$.
+//! They are coupled to the boundary voxels with the usual \f$D/\Delta x^2\f$ term, so \f$c_\text{BC}\f$ is imposed
+//! at the ghost voxel centres, i.e. half a voxel outside the box, and not on the box surface itself.
 //!
 //! \image html Example_Diffusion_BoxInitiallyFull_ghost_voxels.png Figure: 2D slice with ghost voxels representation. width=50%
 
@@ -154,11 +156,9 @@ int main(int argc, char** argv)
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("next_output", SIUnits::second));
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Count>::create("current_frame", SIUnits::dimensionless));
 
-    // - CG: iterations counter
+    // - CG: iterations counter and tolerance
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Count>::create("CG_iterations", SIUnits::dimensionless));
-
-    // - for float comparison: relative tolerance
-    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("relative_tolerance", SIUnits::dimensionless));
+    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("CG_tolerance", SIUnits::dimensionless));
 
     // - for voxels-voxels contacts detection: epsilon buffer (epsilon)
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("epsilon", SIUnits::meter));
@@ -331,8 +331,8 @@ int main(int argc, char** argv)
         // - write out interval
         u.set<Types::Scalar>(Access::Modes::read_write, "output_interval", SIUnits::second, output_interval);
 
-        // - set relative tolerance for float comparison
-        u.set<Types::Scalar>(Access::Modes::read_write, "relative_tolerance", SIUnits::dimensionless, relative_tolerance);
+        // - set CG relative tolerance
+        u.set<Types::Scalar>(Access::Modes::read_write, "CG_tolerance", SIUnits::dimensionless, relative_tolerance);
 
         // - diffusion coefficient
         u.set<Types::Scalar>(Access::Modes::read_write, "D", (SIUnits::meter ^ 2) / SIUnits::second, D);
