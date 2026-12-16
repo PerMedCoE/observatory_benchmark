@@ -35,7 +35,32 @@ From the selected example directory, parse one or more directories containing `U
 
 ```
 python3 scripts/parse.py --dirs build
-python3 scripts/plot.py --files build.yaml
 ```
 
-Use `--help` for the available plotting options. The checked-in results in the [CellsAtCenter results](CellsAtCenter/results) and [Decay results](Decay/results) folders, and the corresponding figures in [CellsAtCenter figures](CellsAtCenter/figures) and [Decay figures](Decay/figures), show comparisons with the analytical solution.
+### Plotting
+
+`scripts/plot.py` compares one or more YAML files with the analytical solution and writes:
+
+* `center_of_box.png` and `center_of_box_error_stationary_state.png`: concentration in the central voxel over time, and its error with respect to the analytical stationary state;
+* `whole_box.png` and `whole_box_error_stationary_state.png`: the same for the average concentration over the box;
+* `stationnary_state_dt-min-<dt>_N-<N>.png` (one per YAML file, with `<dt>` in minutes) and `stationnary_state_analytical.png`: 2D maps of the stationary state on the plane z = 0.
+
+The analytical solution is in `scripts/AnalyticalSolution.py`, next to the script. Use `--prefix` to choose where the figures go; without it, they are written to the current directory.
+
+Run the script in the Docker image, because a local matplotlib may not match the local numpy. The image's default entrypoint only opens a shell, so give `python3` as entrypoint. From the repository root, to regenerate the Decay figures from the checked-in results:
+
+```
+docker run --rm -u "$(id -u):$(id -g)" -e MPLCONFIGDIR=/tmp \
+  -v "$(pwd):/repo" -w /repo/CompuTiX/diffusion_single/Decay \
+  --entrypoint python3 registry.gitlab.inria.fr/computix/computix/devel:latest \
+  scripts/plot.py --prefix figures/ --files \
+  results/dt-s-0-006_N-{7,15,31,63}.yaml results/dt-s-0-0006_N-{7,15,31,63}.yaml
+```
+
+The legend lists the files in the order they are given: the order above is the one of the checked-in figures.
+
+For CellsAtCenter, use `-w /repo/CompuTiX/diffusion_single/CellsAtCenter`.
+
+Plotting all eight result files takes a few minutes, mostly spent loading the YAML files of the N = 63 runs. Use `--count-modes` to reduce the number of modes per dimension (default 25), and `--without-center`, `--without-average` or `--without-stationary-2D` to skip figures. Use `--help` for all options.
+
+The checked-in results in the [CellsAtCenter results](CellsAtCenter/results) and [Decay results](Decay/results) folders, and the corresponding figures in [CellsAtCenter figures](CellsAtCenter/figures) and [Decay figures](Decay/figures), show comparisons with the analytical solution.
