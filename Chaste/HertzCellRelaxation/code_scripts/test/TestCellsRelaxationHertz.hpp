@@ -73,8 +73,8 @@ public:
 
         EXIT_IF_PARALLEL;
 
-        const double sim_end_time = 3*3600; // 3 hours in seconds (or chosen time unit)
-        const double sim_dt = 3;
+        const double sim_end_time = 5*3600; // 3 hours in seconds (or chosen time unit)
+        const double sim_dt = 30;
         const unsigned int sim_sampling = 10;
         const std::vector<double> cell_drag_values = {0.01, 0.1, 1.0};
         const std::vector<std::string> output_suffixes = {"001", "01", "1"};
