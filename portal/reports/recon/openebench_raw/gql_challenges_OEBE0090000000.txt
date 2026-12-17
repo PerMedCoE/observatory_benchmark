@@ -1,0 +1,4 @@
+POST https://openebench.bsc.es/api/scientific/graphql
+Content-Type: application/json
+
+{getChallenges(challengeFilters:{benchmarking_event_id:"OEBE0090000000"}){_id name acronym orig_id description url is_automated challenge_contact_ids references dates{creation modification challenge_start challenge_stop public} metrics_categories{category description metrics{metrics_id tool_id orig_id}} _schema _metadata}}

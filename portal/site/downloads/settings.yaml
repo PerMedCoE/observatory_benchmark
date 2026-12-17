@@ -1,0 +1,158 @@
+# Simulation settings declared in the repository, per tool and per test.
+#
+# Every entry has:
+#   value   the setting as declared (text, with unit)
+#   source  file:line in the repository (at the commit recorded by collect.py)
+#   match   a substring that must appear on that line (checked by check.py)
+#   note    optional
+# A setting that no file declares is written as value "not declared" with no source.
+# Nothing here is estimated. Where the declared value belongs to a source file that does not
+# match the stored run, the note says so.
+
+tools:
+  BioDynaMo:
+    version: {value: "v1.05.158-c4704305", source: "Biodynamo/diffusion_decay_test/results/metadata:26", match: "v1.05.158-c4704305",
+              note: "same version in the metadata of every BioDynaMo run"}
+    folder: Biodynamo
+  Chaste:
+    version: {value: "not declared"}
+    folder: Chaste
+  CompuTiX:
+    version: {value: "Docker image release:r26.03", source: "CompuTiX/diffusion_single/README.md:16", match: "release:r26.03",
+              note: "same image named in every CompuTiX test README"}
+    folder: CompuTiX
+  PhysiCell:
+    version: {value: "1.14.2", source: "PhysiCell/results/diffusion_decay/size_5/final.xml:6", match: "1.14.2",
+              note: "same version in final.xml of every PhysiCell run; PhysiCell_settings*.xml say version=\"devel-version\""}
+    folder: PhysiCell
+  TiSim:
+    version: {value: "not declared", source: "Tisim/README.md:3", match: "TiSim version",
+              note: "README defers version and parameter tables to the manuscript"}
+    folder: Tisim
+
+tests:
+  diffusion_decay:
+    BioDynaMo:
+      time_step: {value: "0.001 min", source: "Biodynamo/diffusion_decay_test/code_scripts/src/diffusion_decay.h:35", match: "0.001",
+                  note: "source holds the N = 48 run only; the N = 6 and N = 12 files are sampled every 0.01 min"}
+      grid_spacing: {value: "240 um / N", source: "meta_test/table1_summary.py:218", match: "BOX_UM / n"}
+      centre_definition: {value: "central voxel", source: "Biodynamo/diffusion_decay_test/README_new_diffusion.txt:9", match: "central voxel"}
+    Chaste:
+      time_step: {value: "0.01 min", source: "Chaste/DiffusionNoCells/code_scripts/test/TestDiffusionSimple3d.hpp:187", match: "0.01",
+                  note: "the same source sets hasCells = true (line 74), so it does not match the stored decay run"}
+      grid_spacing: {value: "240 um / N", source: "meta_test/table1_summary.py:224", match: "BOX_UM / n"}
+      centre_definition: {value: "not declared (column centre_concentration(uM))"}
+    CompuTiX:
+      time_step: {value: "0.006 s", source: "meta_test/table1_summary.py:233", match: "dt = 0.006 s",
+                  note: "dt is also stored in each result YAML; runs with dt = 0.0006 s exist and are not read"}
+      grid_spacing: {value: "dx from the result YAML", source: "meta_test/table1_summary.py:237", match: "dx"}
+      centre_definition: {value: "concentration in central voxel", source: "meta_test/table1_summary.py:241", match: "c_central"}
+    PhysiCell:
+      time_step: {value: "0.01 min (dt_diffusion)", source: "PhysiCell/results/diffusion_decay/size_5/PhysiCell_settings_5.xml:20", match: "0.01"}
+      grid_spacing: {value: "dx from the export CSV", source: "meta_test/table1_summary.py:245", match: "dx_um"}
+      centre_definition: {value: "mean over centre voxels (column center_source of the export CSV)", source: "meta_test/table1_summary.py:245", match: "center_uM"}
+    TiSim:
+      time_step: {value: "0.1 min", source: "Tisim/README.md:21", match: "0.1 min",
+                  note: "output sampled every 0.048 min; the centre column is linearly interpolated by Tisim/xlsx_to_csv.py:41-43"}
+      grid_spacing: {value: "240 um / N", source: "meta_test/table1_summary.py:250", match: "BOX_UM / n"}
+      centre_definition: {value: "not declared; interpolated onto the average time grid", source: "Tisim/xlsx_to_csv.py:41", match: ""}
+  diffusion_uptake:
+    BioDynaMo:
+      time_step: {value: "0.001 min", source: "Biodynamo/diffusion_uptake_test/code_scripts/src/diffusion_uptake.h:35", match: "0.001",
+                  note: "source holds the N = 24 run only"}
+      grid_spacing: {value: "240 um / N", source: "meta_test/table1_summary.py:218", match: "BOX_UM / n"}
+      centre_definition: {value: "central voxel", source: "Biodynamo/diffusion_decay_test/README_new_diffusion.txt:9", match: "central voxel"}
+    Chaste:
+      time_step: {value: "0.01 min", source: "Chaste/DiffusionWithCells/code_scripts/test/TestDiffusionWithCells.hpp:127", match: "0.01"}
+      grid_spacing: {value: "240 um / N", source: "meta_test/table1_summary.py:231", match: "BOX_UM / n"}
+      centre_definition: {value: "not declared (unlabelled column read as centre, as in the notebook)", source: "meta_test/table1_summary.py:229", match: "unlabelled"}
+    CompuTiX:
+      time_step: {value: "0.006 s", source: "meta_test/table1_summary.py:233", match: "dt = 0.006 s"}
+      grid_spacing: {value: "dx from the result YAML", source: "meta_test/table1_summary.py:237", match: "dx"}
+      centre_definition: {value: "concentration in central voxel", source: "meta_test/table1_summary.py:241", match: "c_central"}
+    PhysiCell:
+      time_step: {value: "0.01 min (dt_diffusion)", source: "PhysiCell/results/diffusion_uptake/size_5_uptake/PhysiCell_settings_5_uptake.xml:20", match: "0.01"}
+      grid_spacing: {value: "dx from the export CSV", source: "meta_test/table1_summary.py:245", match: "dx_um"}
+      centre_definition: {value: "single centre voxel nearest the origin (column center_source of the export CSV)", source: "meta_test/table1_summary.py:245", match: "center_uM",
+                          note: "differs from the PhysiCell decay export (mean over centre voxels)"}
+    TiSim:
+      time_step: {value: "0.1 min", source: "Tisim/README.md:21", match: "0.1 min"}
+      grid_spacing: {value: "240 um / N", source: "meta_test/table1_summary.py:250", match: "BOX_UM / n"}
+      centre_definition: {value: "not declared; interpolated onto the average time grid", source: "Tisim/xlsx_to_csv.py:41", match: ""}
+  mechanics_external_impulse:
+    BioDynaMo:
+      time_step: {value: "0.2 s", source: "Biodynamo/mechanics_externalImpulse/code_scripts/src/unit-test-mechanics-external-impulse.h:37", match: "0.2"}
+    Chaste:
+      time_step: {value: "0.1 s", source: "Chaste/MechanicsWithFriction/code_scripts/test/TestCellMovementWithFriction.hpp:126", match: "0.1"}
+    CompuTiX:
+      time_step: {value: "0.1 s", source: "CompuTiX/external_impulse/src/main.cpp:316", match: "0.1",
+                  note: "the documentation table in the same file (line 202) says 1e-4 s"}
+    PhysiCell:
+      time_step: {value: "0.001 min (dt_mechanics)", source: "PhysiCell/results/mechanics_external_impulse/PhysiCell_settings.xml:21", match: "0.001"}
+    TiSim:
+      time_step: {value: "not declared"}
+  mechanics_common_extended_hertz:
+    BioDynaMo:
+      time_step: {value: "1 s", source: "Biodynamo/mechanics_hertz_relaxation/code_scripts/src/unit-test-mechanics-two-cells-hertz-relaxation.h:233", match: "= 1"}
+      contact_law: {value: "common extended Hertz law", source: "Biodynamo/mechanics_hertz_relaxation/code_scripts/src/extended_hertz_force.h:23", match: "ExtendedHertzForce"}
+      adhesion: {value: "8.28e-15 J/m2 equivalent (1e-7 /um2 adhesion molecules, 20 kT at 300 K)", source: "Biodynamo/mechanics_hertz_relaxation/code_scripts/src/sim_param.h:41", match: "1e-7",
+                 note: "reference ODE uses 8.56e-15 J/m2 (meta_test/table1_summary.py:371)"}
+    Chaste:
+      time_step: {value: "not declared for the stored run", note: "the source (in the swapped file Chaste/CellRelaxation/code_scripts/test/TestCellsRelaxation.hpp) runs to 10800 s; the stored file runs to 18000 s"}
+      contact_law: {value: "common extended Hertz law", source: "Chaste/HertzCellRelaxation/code_scripts/src/HertzForce.hpp:82", match: "HertzForce"}
+      adhesion: {value: "8.56e-15 J/m2", source: "Chaste/CellRelaxation/code_scripts/test/TestCellsRelaxation.hpp:131", match: "8.56e-15"}
+    CompuTiX:
+      time_step: {value: "not recorded for the stored runs", note: "source default 0.6 s; command-line options not recorded"}
+      contact_law: {value: "common extended Hertz law", source: "CompuTiX/overlap_relaxation/src/main.cpp:9", match: "ext_Hertz"}
+      adhesion: {value: "4.28e-15 J/m2 (8.56e-15 / 2)", source: "CompuTiX/overlap_relaxation/src/main.cpp:370", match: "8.56e-15 / 2"}
+    PhysiCell:
+      time_step: {value: "0.1 min (dt_mechanics)", source: "PhysiCell/results/mechanics_pushing_extended_hertz/drag_1/PhysiCell_settings.xml:30", match: "0.1"}
+      contact_law: {value: "common extended Hertz law (modified PhysiCell core in PhysiCell/code/extended_Hertz/)", source: "PhysiCell/results/mechanics_pushing_extended_hertz/drag_1/PhysiCell_settings.xml:236", match: "Extended Hertz"}
+      adhesion: {value: "adhesion_density 1e5 /m2 (current settings; outputs 1001 to 3000 were produced with 10e5)", source: "PhysiCell/results/mechanics_pushing_extended_hertz/drag_1/PhysiCell_settings.xml:236", match: "1e5"}
+    TiSim:
+      time_step: {value: "not declared"}
+      contact_law: {value: "common extended Hertz law; drag multiplied by contact area", source: "Tisim/README.md:22", match: "contact area"}
+      adhesion: {value: "not declared"}
+  mechanics_builtin_pushing:
+    BioDynaMo:
+      time_step: {value: "0.1 min", source: "Biodynamo/mechanics_pushing/code_scripts/src/unit-test-mechanics-two-cells.h:38", match: "0.1"}
+      contact_law: {value: "BioDynaMo default force, k delta - gamma sqrt(r delta)", source: "Biodynamo/mechanics_pushing/code_scripts/src/cell_cell_force.cc:66", match: ""}
+    Chaste:
+      time_step: {value: "not declared", note: "no source code for this run"}
+      contact_law: {value: "not declared"}
+    CompuTiX:
+      time_step: {value: "0.1 min", source: "CompuTiX/mechanics_pushing/src/main.cpp:400", match: "0.1"}
+      contact_law: {value: "JKR", source: "CompuTiX/mechanics_pushing/src/main.cpp:37", match: "JKR"}
+    PhysiCell:
+      time_step: {value: "0.1 min (dt_mechanics)", source: "PhysiCell/results/mechanics_pushing/PhysiCell_settings.xml:30", match: "0.1"}
+      contact_law: {value: "PhysiCell standard repulsion and adhesion potentials (repulsion 10 um/min, adhesion 0.4 um/min) [TO CONFIRM]", source: "PhysiCell/results/mechanics_pushing/PhysiCell_settings.xml:149", match: "repulsion"}
+    TiSim:
+      time_step: {value: "not declared"}
+      contact_law: {value: "not declared"}
+  cell_cycle:
+    BioDynaMo:
+      time_step: {value: "0.01 h", source: "Biodynamo/fixed_cell_cycle/code_scripts/src/cellcycle1.h:158", match: "0.01"}
+    Chaste:
+      time_step: {value: "1/60 h", source: "Chaste/FixedCellCycle/code_scripts/FixedDurationCellCycle/test/TestFixedDurationCellCycle.hpp:116", match: "1.0 / 60.0"}
+    CompuTiX:
+      time_step: {value: "10 s", source: "CompuTiX/fixed_cell_cycle/src/main.cpp:356", match: "10."}
+    PhysiCell:
+      time_step: {value: "0.1 min (dt_mechanics), 6 min (dt_phenotype)", source: "PhysiCell/results/cell_cycle_fixed/PhysiCell_settings.xml:21", match: "0.1"}
+    TiSim:
+      time_step: {value: "not declared"}
+  monolayer:
+    BioDynaMo:
+      time_step: {value: "0.1 (unit not declared; 3100 iterations over 310 h)", source: "Biodynamo/monolayer/code_scripts/src/monolayer_growth.h:44", match: "0.1"}
+      diameter_definition: {value: "maximum of the x and y extent of the cell centres (tumor_diameter)", source: "meta_test/table1_summary.py:615", match: "extent of cell centres"}
+    Chaste:
+      time_step: {value: "not declared for the stored run", note: "source (dt 0.02, one cell, to 552 h) does not match the stored run (336 to 648 h, from 9124 cells)"}
+      diameter_definition: {value: "not declared (undocumented run)", source: "meta_test/table1_summary.py:619", match: "undocumented"}
+    CompuTiX:
+      time_step: {value: "10 s", source: "CompuTiX/monolayer/src/main.cpp:356", match: "10."}
+      diameter_definition: {value: "largest pairwise centre distance", source: "meta_test/table1_summary.py:624", match: "largest pairwise centre distance"}
+    PhysiCell:
+      time_step: {value: "0.1 min (dt_mechanics), 6 min (dt_phenotype)", source: "PhysiCell/results/monolayer_pres/PhysiCell_settings.xml:20", match: "0.1"}
+      diameter_definition: {value: "cell-centre extent plus one diameter (diameter_bbox_with_radii)", source: "meta_test/table1_summary.py:630", match: "diameter_bbox_with_radii"}
+    TiSim:
+      time_step: {value: "not declared"}
+      diameter_definition: {value: "twice the population radius", source: "meta_test/table1_summary.py:635", match: "twice the population radius"}

@@ -1,0 +1,1 @@
+GET https://openebench.bsc.es/api/scientific/public/Challenge/OEBX0090000001 -H Accept: application/json

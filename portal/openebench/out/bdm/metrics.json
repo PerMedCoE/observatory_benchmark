@@ -1,0 +1,1014 @@
+[
+ {
+  "_id": "PerMedCoE:active_from",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "First sample with non-zero velocity",
+  "description": "Time of the first sample with non-zero velocity; depends on the output interval.",
+  "formal_definition": "min t_i with v(t_i) != 0",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "s",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "active_from"
+  }
+ },
+ {
+  "_id": "PerMedCoE:active_to",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Last sample with non-zero velocity",
+  "description": "Time of the last sample with non-zero velocity; depends on the output interval.",
+  "formal_definition": "max t_i with v(t_i) != 0",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "s",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "active_to"
+  }
+ },
+ {
+  "_id": "PerMedCoE:average_conc_end",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Average concentration at the last sample",
+  "description": "Concentration averaged over the whole domain, at the last sample of the run.",
+  "formal_definition": "c_avg(t_end)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "uM",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "average_conc_end"
+  }
+ },
+ {
+  "_id": "PerMedCoE:average_conc_end_dev",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Average concentration at the last sample: deviation from the reference",
+  "description": "Deviation of average_conc_end from its reference. 100 (c_avg(t_end) - c_avg,ref(t_end)) / c_avg,ref(t_end), signed",
+  "formal_definition": "100 (c_avg(t_end) - c_avg,ref(t_end)) / c_avg,ref(t_end), signed",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "%",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "average_conc_end_dev"
+  }
+ },
+ {
+  "_id": "PerMedCoE:average_max_rel_error",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Maximum relative error of the average concentration over the run",
+  "description": "Maximum over all samples of the absolute relative error of the average concentration.",
+  "formal_definition": "max_i 100 |c_avg(t_i) - c_avg,ref(t_i*)| / |c_avg,ref(t_i*)|",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "%",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "average_max_rel_error"
+  }
+ },
+ {
+  "_id": "PerMedCoE:average_mean_rel_error",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Mean relative error of the average concentration over the run",
+  "description": "Mean over all samples of the absolute relative error of the average concentration.",
+  "formal_definition": "mean_i 100 |c_avg(t_i) - c_avg,ref(t_i*)| / |c_avg,ref(t_i*)|, t_i* the analytical sample nearest to t_i",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "%",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "average_mean_rel_error"
+  }
+ },
+ {
+  "_id": "PerMedCoE:cells_first",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Number of cells at the first sample",
+  "description": "Number of cells at the first stored sample (tools start from one cell or from a pre-grown colony).",
+  "formal_definition": "N(t_0)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "count",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "cells_first"
+  }
+ },
+ {
+  "_id": "PerMedCoE:cells_last",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Number of cells at the last sample",
+  "description": "Number of cells at the last stored sample.",
+  "formal_definition": "N(t_end)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "count",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "cells_last"
+  }
+ },
+ {
+  "_id": "PerMedCoE:centre_conc_end",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Centre concentration at the last sample",
+  "description": "Concentration at the centre of the domain, at the last sample. The centre is the value each tool exports (central voxel, mean over central voxels, or interpolated; see settings).",
+  "formal_definition": "c_centre(t_end)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "uM",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "centre_conc_end"
+  }
+ },
+ {
+  "_id": "PerMedCoE:centre_conc_end_dev",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Centre concentration at the last sample: deviation from the reference",
+  "description": "Deviation of centre_conc_end from its reference. 100 (c_centre(t_end) - c_centre,ref(t_end)) / c_centre,ref(t_end), signed",
+  "formal_definition": "100 (c_centre(t_end) - c_centre,ref(t_end)) / c_centre,ref(t_end), signed",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "%",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "centre_conc_end_dev"
+  }
+ },
+ {
+  "_id": "PerMedCoE:centre_mean_rel_error",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Mean relative error of the centre concentration over the run",
+  "description": "Mean over all samples of the absolute relative error of the centre concentration.",
+  "formal_definition": "mean_i 100 |c_centre(t_i) - c_centre,ref(t_i*)| / |c_centre,ref(t_i*)|",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "%",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "centre_mean_rel_error"
+  }
+ },
+ {
+  "_id": "PerMedCoE:d_day14",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Colony diameter at day 14",
+  "description": "Simulated diameter at the sample nearest to day 14 (start of the experimental series). The diameter definition differs between tools (see settings).",
+  "formal_definition": "d(t_k), t_k nearest to 14 days",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "d_day14"
+  }
+ },
+ {
+  "_id": "PerMedCoE:d_last",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Colony diameter at the last sample",
+  "description": "Simulated diameter at the last sample; its day is given in the condition column.",
+  "formal_definition": "d(t_end)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "d_last"
+  }
+ },
+ {
+  "_id": "PerMedCoE:dev_max",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Most positive deviation from the experimental diameter",
+  "description": "Maximum of the signed deviation d(t_i) - d_exp,interp(t_i).",
+  "formal_definition": "max_i (d(t_i) - d_exp,interp(t_i))",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "dev_max"
+  }
+ },
+ {
+  "_id": "PerMedCoE:dev_max_abs",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Maximum absolute deviation from the experimental diameter",
+  "description": "Maximum over the same samples of |d(t_i) - d_exp,interp(t_i)|.",
+  "formal_definition": "max_{t_i in [14, 26.92] d} |d(t_i) - d_exp,interp(t_i)|",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "dev_max_abs"
+  }
+ },
+ {
+  "_id": "PerMedCoE:dev_max_abs_pct",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Maximum absolute deviation, as a percentage of the experimental diameter",
+  "description": "dev_max_abs divided by the interpolated experimental diameter at the same time.",
+  "formal_definition": "100 dev_max_abs / d_exp,interp(t*)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "%",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "dev_max_abs_pct"
+  }
+ },
+ {
+  "_id": "PerMedCoE:dev_mean_abs",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Mean absolute deviation from the experimental diameter, days 14.0 to 26.92",
+  "description": "Simulated diameter minus the linear interpolation of the Brú et al. points, absolute value, averaged over the simulated samples between 14.0 and 26.92 days (t1s:57-58, 594-605).",
+  "formal_definition": "mean_{t_i in [14, 26.92] d} |d(t_i) - d_exp,interp(t_i)|",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "dev_mean_abs"
+  }
+ },
+ {
+  "_id": "PerMedCoE:dev_min",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Most negative deviation from the experimental diameter",
+  "description": "Minimum of the signed deviation d(t_i) - d_exp,interp(t_i).",
+  "formal_definition": "min_i (d(t_i) - d_exp,interp(t_i))",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "dev_min"
+  }
+ },
+ {
+  "_id": "PerMedCoE:displacement",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Displacement at the last sample",
+  "description": "x position at the last sample (the cell starts at x = 0).",
+  "formal_definition": "x(t_end)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "displacement"
+  }
+ },
+ {
+  "_id": "PerMedCoE:displacement_dev",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Displacement at the last sample: deviation from the reference",
+  "description": "Deviation of displacement from its reference. 100 (x_tool - x_ref) / x_ref, signed",
+  "formal_definition": "100 (x_tool - x_ref) / x_ref, signed",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "%",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "displacement_dev"
+  }
+ },
+ {
+  "_id": "PerMedCoE:distance_end",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Centre-to-centre distance at the last sample",
+  "description": "10 um minus the overlap at the last sample.",
+  "formal_definition": "10 um - delta(t_end)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "distance_end"
+  }
+ },
+ {
+  "_id": "PerMedCoE:division_count",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Number of division events detected",
+  "description": "Number of drops of the tracked volume by more than 25 % of V0 between consecutive samples (t1s:55-56, 526); the intervals in which they occur are given in the condition column.",
+  "formal_definition": "#{i : V(t_i+1) - V(t_i) < -0.25 V(t_0)}",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "count",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "division_count"
+  }
+ },
+ {
+  "_id": "PerMedCoE:final_distance",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Centre-to-centre distance at the last sample",
+  "description": "Distance between the two cell centres at the last sample; the time of that sample is given in the condition column.",
+  "formal_definition": "d(t_end)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "final_distance"
+  }
+ },
+ {
+  "_id": "PerMedCoE:mean_abs_dev_ode",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Mean absolute deviation from the reference ODE, first 3 h",
+  "description": "Mean over the samples with t <= 10800 s of |delta_tool(t) - delta_ODE(t)|.",
+  "formal_definition": "mean_{t_i <= 10800 s} |delta(t_i) - delta_ODE(t_i)|",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "mean_abs_dev_ode"
+  }
+ },
+ {
+  "_id": "PerMedCoE:min_distance",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Minimum centre-to-centre distance",
+  "description": "Smallest distance between the two cell centres over the run; the time at which it occurs is given in the condition column.",
+  "formal_definition": "min_t d(t)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "min_distance"
+  }
+ },
+ {
+  "_id": "PerMedCoE:overlap_end",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Overlap at the last sample",
+  "description": "Overlap of the two cells, delta = 10 um - centre distance (floored at 0), at the last sample of the run.",
+  "formal_definition": "delta(t_end)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "overlap_end"
+  }
+ },
+ {
+  "_id": "PerMedCoE:overlap_end_dev",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Overlap at the last sample: deviation from the reference",
+  "description": "Deviation of overlap_end from its reference. value - reference_value (computed by collect.py)",
+  "formal_definition": "value - reference_value (computed by collect.py)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "overlap_end_dev"
+  }
+ },
+ {
+  "_id": "PerMedCoE:plateau_velocity",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Velocity while the force is applied",
+  "description": "Mean of the non-zero velocity samples (the plateau while the external force acts).",
+  "formal_definition": "mean of v(t_i) over samples with v(t_i) != 0",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um/s",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "plateau_velocity"
+  }
+ },
+ {
+  "_id": "PerMedCoE:plateau_velocity_dev",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Velocity while the force is applied: deviation from the reference",
+  "description": "Deviation of plateau_velocity from its reference. 100 (v_tool - v_ref) / v_ref, signed",
+  "formal_definition": "100 (v_tool - v_ref) / v_ref, signed",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "%",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "plateau_velocity_dev"
+  }
+ },
+ {
+  "_id": "PerMedCoE:residual_overlap",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Residual overlap at the last sample",
+  "description": "Cell diameter (10 um) minus the final centre-to-centre distance (t1s:513).",
+  "formal_definition": "10 um - d(t_end)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "residual_overlap"
+  }
+ },
+ {
+  "_id": "PerMedCoE:start_distance",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Initial centre-to-centre distance",
+  "description": "Distance between the two cell centres at the first sample.",
+  "formal_definition": "d(t_0)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "um",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "start_distance"
+  }
+ },
+ {
+  "_id": "PerMedCoE:t_half_overlap",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Time to halve the overlap",
+  "description": "Time at which the overlap first falls to 0.5 um, interpolated linearly between the two samples that bracket it (t1s:150-164).",
+  "formal_definition": "t such that delta(t) = 0.5 um",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "s",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "t_half_overlap"
+  }
+ },
+ {
+  "_id": "PerMedCoE:t_half_overlap_dev",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Time to halve the overlap: deviation from the reference",
+  "description": "Deviation of t_half_overlap from its reference. value - reference_value (computed by collect.py)",
+  "formal_definition": "value - reference_value (computed by collect.py)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "s",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "t_half_overlap_dev"
+  }
+ },
+ {
+  "_id": "PerMedCoE:t_overlap_0p1",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Time for the overlap to fall to 0.1 um",
+  "description": "Time at which the overlap first falls to 0.1 um, interpolated as t_half_overlap.",
+  "formal_definition": "t such that delta(t) = 0.1 um",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "s",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "t_overlap_0p1"
+  }
+ },
+ {
+  "_id": "PerMedCoE:t_overlap_0p1_dev",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Time for the overlap to fall to 0.1 um: deviation from the reference",
+  "description": "Deviation of t_overlap_0p1 from its reference. value - reference_value (computed by collect.py)",
+  "formal_definition": "value - reference_value (computed by collect.py)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "s",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "t_overlap_0p1_dev"
+  }
+ },
+ {
+  "_id": "PerMedCoE:t_steady_average",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Time to steady state, average concentration",
+  "description": "First time after which the average concentration stays within 1 % of its final value, the 1 % being relative to the total change over the run (t1s:44-45, 122-133).",
+  "formal_definition": "min t such that |c(s) - c(t_end)| <= 0.01 |c(0) - c(t_end)| for all s >= t",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "min",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "t_steady_average"
+  }
+ },
+ {
+  "_id": "PerMedCoE:t_steady_average_dev",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Time to steady state, average concentration: deviation from the reference",
+  "description": "Deviation of t_steady_average from its reference. value - reference_value (computed by collect.py)",
+  "formal_definition": "value - reference_value (computed by collect.py)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "min",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "t_steady_average_dev"
+  }
+ },
+ {
+  "_id": "PerMedCoE:t_steady_centre",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Time to steady state, centre concentration",
+  "description": "As t_steady_average, for the centre concentration.",
+  "formal_definition": "as t_steady_average",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "min",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "t_steady_centre"
+  }
+ },
+ {
+  "_id": "PerMedCoE:t_steady_centre_dev",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Time to steady state, centre concentration: deviation from the reference",
+  "description": "Deviation of t_steady_centre from its reference. value - reference_value (computed by collect.py)",
+  "formal_definition": "value - reference_value (computed by collect.py)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "min",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "t_steady_centre_dev"
+  }
+ },
+ {
+  "_id": "PerMedCoE:t_vmax",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Time of the maximum volume",
+  "description": "Time at which the tracked cell reaches its largest volume (first occurrence).",
+  "formal_definition": "argmax_t V(t)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "h",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "t_vmax"
+  }
+ },
+ {
+  "_id": "PerMedCoE:t_vmax_dev",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Time of the maximum volume: deviation from the reference",
+  "description": "Deviation of t_vmax from its reference. value - reference_value (computed by collect.py)",
+  "formal_definition": "value - reference_value (computed by collect.py)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "h",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "t_vmax_dev"
+  }
+ },
+ {
+  "_id": "PerMedCoE:v0",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Initial volume",
+  "description": "Volume of the tracked cell at the first sample (BioDynaMo mother cell, Chaste first cell record, CompuTiX volume per parent or child cell, PhysiCell cell id 0, TiSim cell 1).",
+  "formal_definition": "V(t_0)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "BioDynaMo: um3; Chaste: dimensionless (as written by Chaste); CompuTiX: um3; PhysiCell: um3; TiSim: relative volume (dimensionless)",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "v0"
+  }
+ },
+ {
+  "_id": "PerMedCoE:vmax_pct",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Maximum volume, as a percentage of the initial volume",
+  "description": "Largest volume of the tracked cell over the run, divided by its initial volume.",
+  "formal_definition": "100 max_t V(t) / V(t_0)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "%",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "vmax_pct"
+  }
+ },
+ {
+  "_id": "PerMedCoE:vmax_pct_dev",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Metrics",
+  "title": "Maximum volume, as a percentage of the initial volume: deviation from the reference",
+  "description": "Deviation of vmax_pct from its reference. value - reference_value (computed by collect.py)",
+  "formal_definition": "value - reference_value (computed by collect.py)",
+  "metrics_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "representation_hints": {
+   "unit": "percentage points",
+   "preferred_direction": "none"
+  },
+  "links": [
+   {
+    "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py",
+    "label": "implementation"
+   }
+  ],
+  "_metadata": {
+   "level_2:metric_id": "vmax_pct_dev"
+  }
+ }
+]

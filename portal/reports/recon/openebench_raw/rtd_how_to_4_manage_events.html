@@ -1,0 +1,219 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organize Benchmarking Events &mdash; OpenEBench 2021 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/opeb_documentation.css?v=5b8af5e2" />
+
+  
+      <script src="../_static/documentation_options.js?v=37e646e6"></script>
+      <script src="../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/js/expand_tabs.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Manage User Accounts and Roles" href="5_users_accounts.html" />
+    <link rel="prev" title="Publish your data to EUDAT" href="participate/publish_eudat.html" /> 
+<script async type="text/javascript" src="/_/static/javascript/readthedocs-addons.js"></script><meta name="readthedocs-project-slug" content="openebench" /><meta name="readthedocs-version-slug" content="latest" /><meta name="readthedocs-resolver-filename" content="/how_to/4_manage_events.html" /><meta name="readthedocs-http-status" content="200" /></head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Introduction</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/1_overview.html">Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/2_perspectives.html">Benchmarking Perspectives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/3_background.html">Background</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">OpenEBench General Concepts</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../concepts/1_scientific_benchmarking.html">Community-driven Scientific Benchmarking</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../concepts/2_software_quality_metrics.html">Assessment of Research Software Quality</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../concepts/3_platform.html">Platforms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../concepts/4_user_roles.html">User Roles</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Technical References</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../technical_references/1_scientific_data_model.html">Scientific Benchmarking Data Model</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../technical_references/2_scientific_datasets.html">Scientific Benchmarking Datasets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../technical_references/3_software_metrics.html">Software Metrics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../technical_references/4_benchmarking_workflows.html">Benchmarking Workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../technical_references/5_web_components.html">Web Components</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../technical_references/6_oeb_apis.html">OpenEBench APIs</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../technical_references/7_authentication_and_authorization.html">Authentication and Authorization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../technical_references/8_source_code_repositories.html">Source Code Repositories</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">How to</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="1_explore_results.html">Explore Benchmarking Results</a></li>
+<li class="toctree-l1"><a class="reference internal" href="2_explore_monitoring_data.html">Explore Tools Monitoring Data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="3_participate.html">Participate in Benchmarking Events</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Organize Benchmarking Events</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#who">Who</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#how-to-prepare-a-benchmarking-event">How to prepare a Benchmarking Event</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#step-1-benchmarking-event-definition">Step 1: Benchmarking Event definition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#step-2-benchmarking-workflow-implementation">Step 2: Benchmarking workflow implementation</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="5_users_accounts.html">Manage User Accounts and Roles</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Glossary</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../glossary/glossary.html">Glossary</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Legal Framework</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../legal/considerations.html">Legal Framework</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../legal/notice.html">Legal Notice</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../legal/tou.html">Terms of Use</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">OpenEBench</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Organize Benchmarking Events</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/how_to/4_manage_events.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="organize-benchmarking-events">
+<h1>Organize Benchmarking Events<a class="headerlink" href="#organize-benchmarking-events" title="Link to this heading">¶</a></h1>
+<section id="who">
+<h2>Who<a class="headerlink" href="#who" title="Link to this heading">¶</a></h2>
+<p>OpenEBench roles, as described in the <a class="reference internal" href="#../../technical_references/7_authentication_and_authorization.md"><span class="xref myst">Authentication and Authorization</span></a> section, grant certain privileges to a the user account they are related to. In order to be able to create a Benchmarking Event for the community you belong to, you should make sure your account has one of the following roles:</p>
+<ul class="simple">
+<li><p><strong>Community Owner</strong>, able to administrate all the events happening in the context of its community.</p></li>
+<li><p><strong>Benchmarking Event Manager</strong>, able to manage a particular Benchmarking Event.</p></li>
+</ul>
+<p>The roles mentioned above not only allow the user to create new Benchmarking events, but also to accept or deny the participant assessments willing to be part of the contest. Learn what are your privileges checking your user’s profile, and request for the appropiate role if necessary following the instructions at <a class="reference internal" href="#users_accounts.html"><span class="xref myst">Manage User Accounts</span></a>.</p>
+</section>
+<section id="how-to-prepare-a-benchmarking-event">
+<h2>How to prepare a Benchmarking Event<a class="headerlink" href="#how-to-prepare-a-benchmarking-event" title="Link to this heading">¶</a></h2>
+<p>To be able to register a new Benchmarking Event, two interrelated items need to be prepared by the organizer:</p>
+<ul class="simple">
+<li><p>A set of metadata defining the new Benchmarking Event.</p></li>
+<li><p>A benchmarking workflow implementing the metrics of the Benchmarking Event.</p></li>
+</ul>
+<p>The following seccions explain in detail how to prepare both items. Eventually, this data will be loaded to the OpenEBench platform by the user. However, currently there is no specific user interface to do it automatically and should be done by a member of the OpenBench support team. The communication with the team is via the following email: <strong>openebench-support&#64;bsc.es</strong>. Please, don’t hesitate to contact us for any doubt or issue.</p>
+<section id="step-1-benchmarking-event-definition">
+<h3>Step 1: Benchmarking Event definition<a class="headerlink" href="#step-1-benchmarking-event-definition" title="Link to this heading">¶</a></h3>
+<p>This step consists on formaly defining the Benckmarking Event to integrate it at the platform. Please, send us a copy of <a class="reference external" href="https://docs.google.com/document/d/1ZlZYD4pF0SJ9CyZvAwDyEDgmofV5pSSugRMo_GTcnRw/edit?usp=sharing">this form</a> with the information of the Benchmarking Event you want to create.</p>
+</section>
+<section id="step-2-benchmarking-workflow-implementation">
+<h3>Step 2: Benchmarking workflow implementation<a class="headerlink" href="#step-2-benchmarking-workflow-implementation" title="Link to this heading">¶</a></h3>
+<p>This step consists on building a set of software containers following OpenEBench guidelines and good practices. These containers have specific purposes as part of a 3-steps workflow that will assess a participant dataset using a set of objective and unbiased metrics. The workflow must follow a particular structure as detailed in the section <a class="reference internal" href="#../technical_references/4_benchmarking_workflows.html"><span class="xref myst">Benchmarking Workflows</span></a>. Eventually, the workflow should be ready to be integrated in the OpenEBench platform in the context of a specific Benchmarking Event for a community. In order to do that, these steps need to be followed:</p>
+<ol class="arabic simple">
+<li><p>Create the <strong>canonical docker containers</strong> taking as reference the following repository: <a class="reference external" href="https://github.com/inab/TCGA_benchmarking_dockers">TCGA Cancer Driver Benchmarking dockers</a>.</p>
+<ul class="simple">
+<li><p>Clone the given repository and take it as a template to prepare your own containers.</p></li>
+<li><p>Define the format of the participant’s dataset and build the validation container accordingly.</p></li>
+<li><p>Build the metrics container that will output the report assessing the participant. For that, the developer requires:</p>
+<ul>
+<li><p>Define golden or reference dataset(s).</p></li>
+<li><p>Develop the relevant metrics and apply them to the given participant dataset.</p></li>
+<li><p>Build the final report following the OpenEBench data model. For an eventual integration, make sure the following reported terms are in agreement with the formal definition of the Benchmarking Event (previous section):</p>
+<ul>
+<li><p>Challenge’s acronyms</p></li>
+<li><p>Metrics names</p></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p>Make sure the given consolidation container produce the expected plots from the report generated by the metrics container.</p></li>
+</ul>
+</li>
+<li><p><strong>Compose the Benchmarking Workflow</strong> from the canonical docker containers taking as reference the following repository: <a class="reference external" href="https://github.com/inab/TCGA_benchmarking_workflow">TCGA Cancer Driver Benchmarking workflow</a>.</p>
+<ul class="simple">
+<li><p>Clone the given repository and take it as a template to prepare your own workflow. Most of the changes would correspond simple adaptations for:</p>
+<ul>
+<li><p>Input and output file paths</p></li>
+<li><p>Image container names</p></li>
+</ul>
+</li>
+<li><p>Run locally the workflow as instructed at the repository’s documentation.</p></li>
+</ul>
+</li>
+<li><p>Send to the OpenEBench support team the resulting implementation via email. Make sure to indicate:</p>
+<ul class="simple">
+<li><p>The URL of the repositories and the specific tag commit.</p></li>
+<li><p>The location of the golden reference data.</p></li>
+<li><p>A test data including a valid participant dataset and the expected output files of the workflow execution.</p></li>
+</ul>
+</li>
+</ol>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="participate/publish_eudat.html" class="btn btn-neutral float-left" title="Publish your data to EUDAT" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="5_users_accounts.html" class="btn btn-neutral float-right" title="Manage User Accounts and Roles" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2021, OpenEBench Team.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

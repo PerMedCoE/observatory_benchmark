@@ -1,0 +1,175 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scientific Benchmarking Data Model &mdash; OpenEBench 2021 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/opeb_documentation.css?v=5b8af5e2" />
+
+  
+      <script src="../_static/documentation_options.js?v=37e646e6"></script>
+      <script src="../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/js/expand_tabs.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Scientific Benchmarking Datasets" href="2_scientific_datasets.html" />
+    <link rel="prev" title="User Roles" href="../concepts/4_user_roles.html" /> 
+<script async type="text/javascript" src="/_/static/javascript/readthedocs-addons.js"></script><meta name="readthedocs-project-slug" content="openebench" /><meta name="readthedocs-version-slug" content="latest" /><meta name="readthedocs-resolver-filename" content="/technical_references/1_scientific_data_model.html" /><meta name="readthedocs-http-status" content="200" /></head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Introduction</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/1_overview.html">Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/2_perspectives.html">Benchmarking Perspectives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/3_background.html">Background</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">OpenEBench General Concepts</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../concepts/1_scientific_benchmarking.html">Community-driven Scientific Benchmarking</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../concepts/2_software_quality_metrics.html">Assessment of Research Software Quality</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../concepts/3_platform.html">Platforms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../concepts/4_user_roles.html">User Roles</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Technical References</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Scientific Benchmarking Data Model</a></li>
+<li class="toctree-l1"><a class="reference internal" href="2_scientific_datasets.html">Scientific Benchmarking Datasets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="3_software_metrics.html">Software Metrics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="4_benchmarking_workflows.html">Benchmarking Workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="5_web_components.html">Web Components</a></li>
+<li class="toctree-l1"><a class="reference internal" href="6_oeb_apis.html">OpenEBench APIs</a></li>
+<li class="toctree-l1"><a class="reference internal" href="7_authentication_and_authorization.html">Authentication and Authorization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="8_source_code_repositories.html">Source Code Repositories</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">How to</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../how_to/1_explore_results.html">Explore Benchmarking Results</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../how_to/2_explore_monitoring_data.html">Explore Tools Monitoring Data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../how_to/3_participate.html">Participate in Benchmarking Events</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../how_to/4_manage_events.html">Organize Benchmarking Events</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../how_to/5_users_accounts.html">Manage User Accounts and Roles</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Glossary</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../glossary/glossary.html">Glossary</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Legal Framework</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../legal/considerations.html">Legal Framework</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../legal/notice.html">Legal Notice</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../legal/tou.html">Terms of Use</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">OpenEBench</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Scientific Benchmarking Data Model</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/technical_references/1_scientific_data_model.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="scientific-benchmarking-data-model">
+<h1>Scientific Benchmarking Data Model<a class="headerlink" href="#scientific-benchmarking-data-model" title="Link to this heading">¶</a></h1>
+<p>In an effort to standardize the benchmarking process per se, we have
+developed a refined data-model to reflect the process itself and allow
+scientists to refer to a particular step and/or data set in a defined
+way.</p>
+<p>OpenEBench Benchmarking Data Model defines the structure of a whole
+benchmarking process that takes place in the platform. It uses <a class="reference external" href="https://json-schema.org/">JSON
+Schemas</a>, based on JSON Schema
+Draft 04 standard, to validate the objects that are used in the
+different communities benchmarking services.</p>
+<p>Those objects structured to model the elements that come into play in a
+benchmarking service; and they also have properties/keys that are used
+to set the values for a particular community and results, or to connect
+objects between each other.</p>
+<p><img alt="1" src="../_images/image4.png" /></p>
+<p>The schemas that are currently considered in the model (version 1.0) can be found in our data model’s <a class="reference external" href="https://github.com/inab/benchmarking-data-model/tree/master/json-schemas/1.0.x">repository</a>. Here is a short description about each of them:</p>
+<ul class="simple">
+<li><p><strong>Community</strong>: The description of a benchmarking community, like CASP, CAFA, Quest for Orthologs, etc…</p></li>
+<li><p><strong>Contact</strong>: A reference contact of a community, tool, metrics or any other object.</p></li>
+<li><p><strong>Reference</strong>: A bibliographic reference, used to document a community, a contact, a tool, a dataset, a benchmarking event or metrics.</p></li>
+<li><p><strong>Tool</strong>: Software which can be used in the lifecycle of one or more benchmarking communities. Can be a participant in a particular benchmarking challenge, or software used to perform the benchmark itself.</p></li>
+<li><p><strong>Metrics</strong>: Defined metrics which can be computed from a dataset. Could be, for instance, the numerical values indicating some tools performance.</p></li>
+<li><p><strong>Dataset</strong>: Any one of the datasets involved in the benchmarking events lifecycle. So, they can be interrelated (for data provenance) and cross-referenced from the other concepts. There are 7 types of datasets defined in the model, which correspond to the specific data used in the different steps of a benchmarking event (e.g. metrics_reference, participant…) They are further explained in the data types section.</p></li>
+<li><p><strong>BenchmarkingEvent</strong>: A benchmarking event is defined as a set of challenges coordinated by a community, either attended or unattended.</p></li>
+<li><p><strong>Challenge</strong>: A challenge is the evaluation strategy defined by the community. It can be defined by a set of one or more metrics, reference datasets and test actions, related to the participants involved in the challenge.</p></li>
+<li><p><strong>TestAction</strong>: The involvement of a tool in a challenge, taking as input the datasets defined for the challenge, and generating the result datasets in the format agreed by the community. The generated datasets are later related to metrics datasets, which are the metrics agreed by the community for the challenge, used later to assess the quality of the result.</p></li>
+<li><p><strong>idSolv</strong>: This side concept is used to model <a class="reference external" href="https://en.wikipedia.org/wiki/CURIE">CURIE’s</a> which are not yet registered in <a class="reference external" href="https://identifiers.org">identifiers.org</a>.</p></li>
+</ul>
+<p>Sample JSON files can be validated against these schemas using scripts located in <a class="reference external" href="https://github.com/inab/extended-json-schema-validators">extended JSON Schema validators</a> repository or the online tool <a class="reference external" href="http://www.jsonschemavalidator.net/">JSON Schema Validator</a>.</p>
+<p>Find more about the benchmarking data model in our Github repository (https://github.com/inab/benchmarking-data-model).</p>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../concepts/4_user_roles.html" class="btn btn-neutral float-left" title="User Roles" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="2_scientific_datasets.html" class="btn btn-neutral float-right" title="Scientific Benchmarking Datasets" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2021, OpenEBench Team.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

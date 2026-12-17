@@ -1,0 +1,63 @@
+[
+  {
+    "@timestamp": "2026-11-26T23:24:55.919338301Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [],
+    "description": "CompuTiX is a flexible open-source library for off-lattice agent based modeling (not only) in biomedical applications including liver tissue microarchitecture reconstruction with deformable cell model (Pesek J. et al, in preparation) and NMR signal modeling (Boulitrop C. et al., in preparation). The main focus of the library is on extensibility, flexibility and transparency of internal state.",
+    "languages": [],
+    "name": "CompuTiX",
+    "os": [],
+    "publications": [],
+    "repositories": [],
+    "tags": [],
+    "validated": 0,
+    "web": {
+      "homepage": "https://gitlab.inria.fr/computix/computix"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/computix",
+    "@nmsp": "openebench",
+    "@type": null,
+    "@label": "computix",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-26T23:24:55.970540019Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [],
+    "description": "CompuTiX is a flexible open-source library for off-lattice agent based modeling (not only) in biomedical applications including liver tissue microarchitecture reconstruction with deformable cell model (Pesek J. et al, in preparation) and NMR signal modeling (Boulitrop C. et al., in preparation). The main focus of the library is on extensibility, flexibility and transparency of internal state.",
+    "languages": [],
+    "license": "AGPL-3.0",
+    "maturity": "Emerging",
+    "name": "CompuTiX",
+    "os": [
+      "Linux"
+    ],
+    "publications": [],
+    "repositories": [],
+    "semantics": {
+      "inputs": [],
+      "operations": [],
+      "outputs": [],
+      "topics": [
+        "http://edamontology.org/topic_3316",
+        "http://edamontology.org/topic_0602"
+      ]
+    },
+    "tags": [],
+    "validated": 0,
+    "web": {
+      "homepage": "https://gitlab.inria.fr/computix/computix"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/biotools:computix/lib/gitlab.inria.fr",
+    "@nmsp": "biotools",
+    "@type": "lib",
+    "@label": "computix",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]

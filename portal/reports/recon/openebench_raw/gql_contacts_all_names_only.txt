@@ -1,0 +1,4 @@
+POST https://openebench.bsc.es/api/scientific/graphql
+Content-Type: application/json
+
+{getContacts{_id givenName surname contact_type community_ids}}

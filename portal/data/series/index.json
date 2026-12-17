@@ -1,0 +1,1214 @@
+{
+ "column_units": {
+  "time_min": "min",
+  "time_s": "s",
+  "time_h": "h",
+  "time_day": "day",
+  "average_uM": "uM",
+  "centre_uM": "uM",
+  "x_um": "um",
+  "vx_um_per_s": "um/s",
+  "overlap_um": "um",
+  "distance_um": "um",
+  "step": "count",
+  "volume": "as written by the tool (see note)",
+  "volume_pct_of_V0": "%",
+  "diameter_um": "um",
+  "cells": "count"
+ },
+ "series": [
+  {
+   "test_id": "diffusion_decay",
+   "tool": "BioDynaMo",
+   "variant": "N = 12, dx = 20 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/BioDynaMo_N_12_dx_20_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1000,
+   "source_file": "Biodynamo/diffusion_decay_test/data_12.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "BioDynaMo",
+   "variant": "N = 24, dx = 10 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/BioDynaMo_N_24_dx_10_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 10000,
+   "source_file": "Biodynamo/diffusion_decay_test/data_24.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "BioDynaMo",
+   "variant": "N = 48, dx = 5 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/BioDynaMo_N_48_dx_5_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 10000,
+   "source_file": "Biodynamo/diffusion_decay_test/data_48.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "BioDynaMo",
+   "variant": "N = 6, dx = 40 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/BioDynaMo_N_6_dx_40_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1000,
+   "source_file": "Biodynamo/diffusion_decay_test/data_6.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "Chaste",
+   "variant": "N = 12, dx = 20 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/Chaste_N_12_dx_20_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1001,
+   "source_file": "Chaste/DiffusionNoCells/results/12.dat",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "Chaste",
+   "variant": "N = 24, dx = 10 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/Chaste_N_24_dx_10_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1001,
+   "source_file": "Chaste/DiffusionNoCells/results/24.dat",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "Chaste",
+   "variant": "N = 48, dx = 5 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/Chaste_N_48_dx_5_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1001,
+   "source_file": "Chaste/DiffusionNoCells/results/48.dat",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "Chaste",
+   "variant": "N = 6, dx = 40 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/Chaste_N_6_dx_40_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1001,
+   "source_file": "Chaste/DiffusionNoCells/results/6.dat",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "CompuTiX",
+   "variant": "N = 15, dx = 16.00 um, dt = 0.006 s",
+   "kind": "tool",
+   "file": "series/diffusion_decay/CompuTiX_N_15_dx_16.00_um_dt_0.006_s.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 100,
+   "source_file": "CompuTiX/diffusion_single/Decay/results/dt-s-0-006_N-15.yaml",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "CompuTiX",
+   "variant": "N = 31, dx = 7.74 um, dt = 0.006 s",
+   "kind": "tool",
+   "file": "series/diffusion_decay/CompuTiX_N_31_dx_7.74_um_dt_0.006_s.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 100,
+   "source_file": "CompuTiX/diffusion_single/Decay/results/dt-s-0-006_N-31.yaml",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "CompuTiX",
+   "variant": "N = 63, dx = 3.81 um, dt = 0.006 s",
+   "kind": "tool",
+   "file": "series/diffusion_decay/CompuTiX_N_63_dx_3.81_um_dt_0.006_s.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 100,
+   "source_file": "CompuTiX/diffusion_single/Decay/results/dt-s-0-006_N-63.yaml",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "CompuTiX",
+   "variant": "N = 7, dx = 34.29 um, dt = 0.006 s",
+   "kind": "tool",
+   "file": "series/diffusion_decay/CompuTiX_N_7_dx_34.29_um_dt_0.006_s.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 100,
+   "source_file": "CompuTiX/diffusion_single/Decay/results/dt-s-0-006_N-7.yaml",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "PhysiCell",
+   "variant": "dx = 10 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/PhysiCell_dx_10_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1001,
+   "source_file": "PhysiCell/results/diffusion_decay/size_10/physicell_decay_plot_data.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "PhysiCell",
+   "variant": "dx = 20 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/PhysiCell_dx_20_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1001,
+   "source_file": "PhysiCell/results/diffusion_decay/size_20/physicell_decay_plot_data.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "PhysiCell",
+   "variant": "dx = 40 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/PhysiCell_dx_40_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1001,
+   "source_file": "PhysiCell/results/diffusion_decay/size_40/physicell_decay_plot_data.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "PhysiCell",
+   "variant": "dx = 5 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/PhysiCell_dx_5_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1001,
+   "source_file": "PhysiCell/results/diffusion_decay/size_5/physicell_decay_plot_data.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "TiSim",
+   "variant": "N = 10, dx = 24 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/TiSim_N_10_dx_24_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 201,
+   "source_file": "Tisim/diffusion_decay_test/data_10.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "TiSim",
+   "variant": "N = 20, dx = 12 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/TiSim_N_20_dx_12_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 201,
+   "source_file": "Tisim/diffusion_decay_test/data_20.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "TiSim",
+   "variant": "N = 40, dx = 6 um",
+   "kind": "tool",
+   "file": "series/diffusion_decay/TiSim_N_40_dx_6_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 201,
+   "source_file": "Tisim/diffusion_decay_test/data_40.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_decay",
+   "tool": "Reference",
+   "variant": "analytical",
+   "kind": "reference",
+   "file": "series/diffusion_decay/Reference_analytical.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 10001,
+   "source_file": "ResultAnalysis/analytical_solutions/diffusion/Decay/analytical_values.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "BioDynaMo",
+   "variant": "N = 12, dx = 20 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/BioDynaMo_N_12_dx_20_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1000,
+   "source_file": "Biodynamo/diffusion_uptake_test/data_12.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "BioDynaMo",
+   "variant": "N = 24, dx = 10 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/BioDynaMo_N_24_dx_10_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 10000,
+   "source_file": "Biodynamo/diffusion_uptake_test/data_24.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "BioDynaMo",
+   "variant": "N = 48, dx = 5 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/BioDynaMo_N_48_dx_5_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 10000,
+   "source_file": "Biodynamo/diffusion_uptake_test/data_48.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "BioDynaMo",
+   "variant": "N = 6, dx = 40 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/BioDynaMo_N_6_dx_40_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1000,
+   "source_file": "Biodynamo/diffusion_uptake_test/data_6.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "Chaste",
+   "variant": "N = 12, dx = 20 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/Chaste_N_12_dx_20_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 101,
+   "source_file": "Chaste/DiffusionWithCells/results/12.txt",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "Chaste",
+   "variant": "N = 24, dx = 10 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/Chaste_N_24_dx_10_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 101,
+   "source_file": "Chaste/DiffusionWithCells/results/24.txt",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "Chaste",
+   "variant": "N = 48, dx = 5 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/Chaste_N_48_dx_5_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 101,
+   "source_file": "Chaste/DiffusionWithCells/results/48.txt",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "Chaste",
+   "variant": "N = 6, dx = 40 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/Chaste_N_6_dx_40_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 101,
+   "source_file": "Chaste/DiffusionWithCells/results/6.txt",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "CompuTiX",
+   "variant": "N = 15, dx = 16.00 um, dt = 0.006 s",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/CompuTiX_N_15_dx_16.00_um_dt_0.006_s.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 100,
+   "source_file": "CompuTiX/diffusion_single/CellsAtCenter/results/dt-s-0-006_N-15.yaml",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "CompuTiX",
+   "variant": "N = 31, dx = 7.74 um, dt = 0.006 s",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/CompuTiX_N_31_dx_7.74_um_dt_0.006_s.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 100,
+   "source_file": "CompuTiX/diffusion_single/CellsAtCenter/results/dt-s-0-006_N-31.yaml",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "CompuTiX",
+   "variant": "N = 63, dx = 3.81 um, dt = 0.006 s",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/CompuTiX_N_63_dx_3.81_um_dt_0.006_s.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 100,
+   "source_file": "CompuTiX/diffusion_single/CellsAtCenter/results/dt-s-0-006_N-63.yaml",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "CompuTiX",
+   "variant": "N = 7, dx = 34.29 um, dt = 0.006 s",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/CompuTiX_N_7_dx_34.29_um_dt_0.006_s.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 100,
+   "source_file": "CompuTiX/diffusion_single/CellsAtCenter/results/dt-s-0-006_N-7.yaml",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "PhysiCell",
+   "variant": "dx = 10 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/PhysiCell_dx_10_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1001,
+   "source_file": "PhysiCell/results/diffusion_uptake/size_10_uptake/physicell_uptake_plot_data.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "PhysiCell",
+   "variant": "dx = 20 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/PhysiCell_dx_20_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1001,
+   "source_file": "PhysiCell/results/diffusion_uptake/size_20_uptake/physicell_uptake_plot_data.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "PhysiCell",
+   "variant": "dx = 40 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/PhysiCell_dx_40_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1001,
+   "source_file": "PhysiCell/results/diffusion_uptake/size_40_uptake/physicell_uptake_plot_data.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "PhysiCell",
+   "variant": "dx = 5 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/PhysiCell_dx_5_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 1001,
+   "source_file": "PhysiCell/results/diffusion_uptake/size_5_uptake/physicell_uptake_plot_data.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "TiSim",
+   "variant": "N = 10, dx = 24 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/TiSim_N_10_dx_24_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 101,
+   "source_file": "Tisim/diffusion_uptake_test/data_10.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "TiSim",
+   "variant": "N = 20, dx = 12 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/TiSim_N_20_dx_12_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 101,
+   "source_file": "Tisim/diffusion_uptake_test/data_20.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "TiSim",
+   "variant": "N = 40, dx = 6 um",
+   "kind": "tool",
+   "file": "series/diffusion_uptake/TiSim_N_40_dx_6_um.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 101,
+   "source_file": "Tisim/diffusion_uptake_test/data_40.csv",
+   "note": ""
+  },
+  {
+   "test_id": "diffusion_uptake",
+   "tool": "Reference",
+   "variant": "analytical",
+   "kind": "reference",
+   "file": "series/diffusion_uptake/Reference_analytical.csv",
+   "columns": [
+    "time_min",
+    "average_uM",
+    "centre_uM"
+   ],
+   "rows": 100001,
+   "source_file": "ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/analytical_values.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_external_impulse",
+   "tool": "BioDynaMo",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/mechanics_external_impulse/BioDynaMo.csv",
+   "columns": [
+    "time_s",
+    "x_um",
+    "vx_um_per_s"
+   ],
+   "rows": 61,
+   "source_file": "Biodynamo/mechanics_externalImpulse/results_3s_force/speeds.csv",
+   "note": "positions from positions.csv, velocities from speeds.csv (nm and nm/s in file)"
+  },
+  {
+   "test_id": "mechanics_external_impulse",
+   "tool": "CompuTiX",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/mechanics_external_impulse/CompuTiX.csv",
+   "columns": [
+    "time_s",
+    "x_um",
+    "vx_um_per_s"
+   ],
+   "rows": 121,
+   "source_file": "CompuTiX/external_impulse/results/external_impulse.yaml",
+   "note": "implicit overdamped series"
+  },
+  {
+   "test_id": "mechanics_external_impulse",
+   "tool": "PhysiCell",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/mechanics_external_impulse/PhysiCell.csv",
+   "columns": [
+    "time_s",
+    "x_um",
+    "vx_um_per_s"
+   ],
+   "rows": 201,
+   "source_file": "PhysiCell/results/mechanics_external_impulse/physicell_mechanics_external_impulse_data.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_external_impulse",
+   "tool": "TiSim",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/mechanics_external_impulse/TiSim.csv",
+   "columns": [
+    "time_s",
+    "x_um",
+    "vx_um_per_s"
+   ],
+   "rows": 61,
+   "source_file": "Tisim/mechanics_external_impulse/mechanics_external_impulse.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_external_impulse",
+   "tool": "Chaste",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/mechanics_external_impulse/Chaste.csv",
+   "columns": [
+    "time_s",
+    "x_um",
+    "vx_um_per_s"
+   ],
+   "rows": 61,
+   "source_file": "Chaste/MechanicsWithFriction/results/node_locations.dat",
+   "note": "velocity computed from positions (backward difference), as in the summary script"
+  },
+  {
+   "test_id": "mechanics_external_impulse",
+   "tool": "Reference",
+   "variant": "analytical",
+   "kind": "reference",
+   "file": "series/mechanics_external_impulse/Reference_analytical.csv",
+   "columns": [
+    "time_s",
+    "x_um",
+    "vx_um_per_s"
+   ],
+   "rows": 61,
+   "source_file": "ResultAnalysis/analytical_solutions/mechanics/analytical_values.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "BioDynaMo",
+   "variant": "drag = 0.01 N s/m",
+   "kind": "tool",
+   "file": "series/mechanics_common_extended_hertz/BioDynaMo_drag_0.01_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 181,
+   "source_file": "Biodynamo/mechanics_hertz_relaxation/results_drag_0.01/positions.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "CompuTiX",
+   "variant": "drag = 0.01 N s/m",
+   "kind": "tool",
+   "file": "series/mechanics_common_extended_hertz/CompuTiX_drag_0.01_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 600,
+   "source_file": "CompuTiX/overlap_relaxation/results/overlap_relaxation_mu_0.01.yaml",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "PhysiCell",
+   "variant": "drag = 0.01 N s/m",
+   "kind": "tool",
+   "file": "series/mechanics_common_extended_hertz/PhysiCell_drag_0.01_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 3001,
+   "source_file": "PhysiCell/results/mechanics_pushing_extended_hertz/drag_0.01/physicell_mechanics_pushing_extended_hertz.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "TiSim",
+   "variant": "drag = 0.01 N s/m",
+   "kind": "tool",
+   "file": "series/mechanics_common_extended_hertz/TiSim_drag_0.01_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 6001,
+   "source_file": "Tisim/mechanics_relaxation/data_drag_0.01.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "Reference",
+   "variant": "drag = 0.01 N s/m",
+   "kind": "reference",
+   "file": "series/mechanics_common_extended_hertz/Reference_drag_0.01_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 2078,
+   "source_file": "meta_test/table1_summary.py",
+   "note": "solver steps of the reference ODE, as computed by hertz_ode (t1s:375-382)"
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "BioDynaMo",
+   "variant": "drag = 0.1 N s/m",
+   "kind": "tool",
+   "file": "series/mechanics_common_extended_hertz/BioDynaMo_drag_0.1_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 181,
+   "source_file": "Biodynamo/mechanics_hertz_relaxation/results_drag_0.1/positions.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "CompuTiX",
+   "variant": "drag = 0.1 N s/m",
+   "kind": "tool",
+   "file": "series/mechanics_common_extended_hertz/CompuTiX_drag_0.1_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 100,
+   "source_file": "CompuTiX/overlap_relaxation/results/overlap_relaxation_mu_0.1.yaml",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "PhysiCell",
+   "variant": "drag = 0.1 N s/m",
+   "kind": "tool",
+   "file": "series/mechanics_common_extended_hertz/PhysiCell_drag_0.1_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 3001,
+   "source_file": "PhysiCell/results/mechanics_pushing_extended_hertz/drag_0.1/physicell_mechanics_pushing_extended_hertz.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "TiSim",
+   "variant": "drag = 0.1 N s/m",
+   "kind": "tool",
+   "file": "series/mechanics_common_extended_hertz/TiSim_drag_0.1_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 6001,
+   "source_file": "Tisim/mechanics_relaxation/data_drag_0.1.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "Reference",
+   "variant": "drag = 0.1 N s/m",
+   "kind": "reference",
+   "file": "series/mechanics_common_extended_hertz/Reference_drag_0.1_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 2015,
+   "source_file": "meta_test/table1_summary.py",
+   "note": "solver steps of the reference ODE, as computed by hertz_ode (t1s:375-382)"
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "BioDynaMo",
+   "variant": "drag = 1 N s/m",
+   "kind": "tool",
+   "file": "series/mechanics_common_extended_hertz/BioDynaMo_drag_1_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 181,
+   "source_file": "Biodynamo/mechanics_hertz_relaxation/results_drag_1/positions.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "CompuTiX",
+   "variant": "drag = 1 N s/m",
+   "kind": "tool",
+   "file": "series/mechanics_common_extended_hertz/CompuTiX_drag_1_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 100,
+   "source_file": "CompuTiX/overlap_relaxation/results/overlap_relaxation_mu_1.yaml",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "PhysiCell",
+   "variant": "drag = 1 N s/m",
+   "kind": "tool",
+   "file": "series/mechanics_common_extended_hertz/PhysiCell_drag_1_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 3001,
+   "source_file": "PhysiCell/results/mechanics_pushing_extended_hertz/drag_1/physicell_mechanics_pushing_extended_hertz.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "TiSim",
+   "variant": "drag = 1 N s/m",
+   "kind": "tool",
+   "file": "series/mechanics_common_extended_hertz/TiSim_drag_1_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 6001,
+   "source_file": "Tisim/mechanics_relaxation/data_drag_1.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "Chaste",
+   "variant": "drag = 1 N s/m",
+   "kind": "tool",
+   "file": "series/mechanics_common_extended_hertz/Chaste_drag_1_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 61,
+   "source_file": "Chaste/HertzCellRelaxation/results/node_locations.dat",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_common_extended_hertz",
+   "tool": "Reference",
+   "variant": "drag = 1 N s/m",
+   "kind": "reference",
+   "file": "series/mechanics_common_extended_hertz/Reference_drag_1_N_s_m.csv",
+   "columns": [
+    "time_s",
+    "overlap_um"
+   ],
+   "rows": 2004,
+   "source_file": "meta_test/table1_summary.py",
+   "note": "solver steps of the reference ODE, as computed by hertz_ode (t1s:375-382)"
+  },
+  {
+   "test_id": "mechanics_builtin_pushing",
+   "tool": "BioDynaMo",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/mechanics_builtin_pushing/BioDynaMo.csv",
+   "columns": [
+    "step",
+    "time_min",
+    "distance_um"
+   ],
+   "rows": 100,
+   "source_file": "Biodynamo/mechanics_pushing/results_timestep0.1/positions.csv",
+   "note": "time_min = step x 0.1 min (time step declared in unit-test-mechanics-two-cells.h:38)"
+  },
+  {
+   "test_id": "mechanics_builtin_pushing",
+   "tool": "Chaste",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/mechanics_builtin_pushing/Chaste.csv",
+   "columns": [
+    "time_min",
+    "distance_um"
+   ],
+   "rows": 501,
+   "source_file": "Chaste/mechanics_pushing/results/results.viznodelocations",
+   "note": "assumed 10 um per length unit and time in hours (known issue KI-08)"
+  },
+  {
+   "test_id": "mechanics_builtin_pushing",
+   "tool": "CompuTiX",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/mechanics_builtin_pushing/CompuTiX.csv",
+   "columns": [
+    "time_min",
+    "distance_um"
+   ],
+   "rows": 100,
+   "source_file": "CompuTiX/mechanics_pushing/results/mechanics_pushing.yaml",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_builtin_pushing",
+   "tool": "PhysiCell",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/mechanics_builtin_pushing/PhysiCell.csv",
+   "columns": [
+    "time_min",
+    "distance_um"
+   ],
+   "rows": 101,
+   "source_file": "PhysiCell/results/mechanics_pushing/physicell_mechanics_pushing.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_builtin_pushing",
+   "tool": "TiSim",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/mechanics_builtin_pushing/TiSim.csv",
+   "columns": [
+    "time_min",
+    "distance_um"
+   ],
+   "rows": 6000,
+   "source_file": "Tisim/mechanics_pushing/mechanics_pushing.csv",
+   "note": ""
+  },
+  {
+   "test_id": "mechanics_builtin_pushing",
+   "tool": "TiSim",
+   "variant": "older run, force never removed",
+   "kind": "tool",
+   "file": "series/mechanics_builtin_pushing/TiSim_older_run_force_never_removed.csv",
+   "columns": [
+    "time_min",
+    "distance_um"
+   ],
+   "rows": 101,
+   "source_file": "Tisim/mechanics_pushing/mechanical pushing.csv",
+   "note": ""
+  },
+  {
+   "test_id": "cell_cycle",
+   "tool": "BioDynaMo",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/cell_cycle/BioDynaMo.csv",
+   "columns": [
+    "time_h",
+    "volume",
+    "volume_pct_of_V0"
+   ],
+   "rows": 4800,
+   "source_file": "Biodynamo/fixed_cell_cycle/results/cell-0.csv",
+   "note": "mother cell; volume in um3"
+  },
+  {
+   "test_id": "cell_cycle",
+   "tool": "Chaste",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/cell_cycle/Chaste.csv",
+   "columns": [
+    "time_h",
+    "volume",
+    "volume_pct_of_V0"
+   ],
+   "rows": 481,
+   "source_file": "Chaste/FixedCellCycle/results/cellcycle_fixed.dat",
+   "note": "first cell record; volume dimensionless as written"
+  },
+  {
+   "test_id": "cell_cycle",
+   "tool": "CompuTiX",
+   "variant": "volume_per_parent_cell",
+   "kind": "tool",
+   "file": "series/cell_cycle/CompuTiX_volume_per_parent_cell.csv",
+   "columns": [
+    "time_h",
+    "volume",
+    "volume_pct_of_V0"
+   ],
+   "rows": 380,
+   "source_file": "CompuTiX/fixed_cell_cycle/results/cell_volume.yaml",
+   "note": "um3"
+  },
+  {
+   "test_id": "cell_cycle",
+   "tool": "CompuTiX",
+   "variant": "volume_per_child_cell",
+   "kind": "tool",
+   "file": "series/cell_cycle/CompuTiX_volume_per_child_cell.csv",
+   "columns": [
+    "time_h",
+    "volume",
+    "volume_pct_of_V0"
+   ],
+   "rows": 380,
+   "source_file": "CompuTiX/fixed_cell_cycle/results/cell_volume.yaml",
+   "note": "um3"
+  },
+  {
+   "test_id": "cell_cycle",
+   "tool": "PhysiCell",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/cell_cycle/PhysiCell.csv",
+   "columns": [
+    "time_h",
+    "volume",
+    "volume_pct_of_V0"
+   ],
+   "rows": 97,
+   "source_file": "PhysiCell/results/cell_cycle_fixed/cell_volumes.csv",
+   "note": "cell id 0; um3"
+  },
+  {
+   "test_id": "cell_cycle",
+   "tool": "TiSim",
+   "variant": "file used in Figure 4B",
+   "kind": "tool",
+   "file": "series/cell_cycle/TiSim_file_used_in_Figure_4B.csv",
+   "columns": [
+    "time_h",
+    "volume",
+    "volume_pct_of_V0"
+   ],
+   "rows": 100,
+   "source_file": "Tisim/fixed_cell_cycle/cell cycle fix.csv",
+   "note": "relative volume"
+  },
+  {
+   "test_id": "cell_cycle",
+   "tool": "Reference",
+   "variant": "experimental",
+   "kind": "reference",
+   "file": "series/cell_cycle/Reference_experimental.csv",
+   "columns": [
+    "time_h",
+    "volume",
+    "volume_pct_of_V0"
+   ],
+   "rows": 49,
+   "source_file": "ResultAnalysis/analytical_solutions/experimental_data/Cell cycle volume dynamics.txt",
+   "note": "volume in um3"
+  },
+  {
+   "test_id": "monolayer",
+   "tool": "BioDynaMo",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/monolayer/BioDynaMo.csv",
+   "columns": [
+    "time_day",
+    "diameter_um",
+    "cells"
+   ],
+   "rows": 16,
+   "source_file": "Biodynamo/monolayer/results/monolayer_growth.json",
+   "note": ""
+  },
+  {
+   "test_id": "monolayer",
+   "tool": "Chaste",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/monolayer/Chaste.csv",
+   "columns": [
+    "time_day",
+    "diameter_um",
+    "cells"
+   ],
+   "rows": 79,
+   "source_file": "Chaste/MonolayerUseCase/results/monolayer.dat",
+   "note": ""
+  },
+  {
+   "test_id": "monolayer",
+   "tool": "CompuTiX",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/monolayer/CompuTiX.csv",
+   "columns": [
+    "time_day",
+    "diameter_um",
+    "cells"
+   ],
+   "rows": 648,
+   "source_file": "CompuTiX/monolayer/results/monolayer.yaml",
+   "note": ""
+  },
+  {
+   "test_id": "monolayer",
+   "tool": "PhysiCell",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/monolayer/PhysiCell.csv",
+   "columns": [
+    "time_day",
+    "diameter_um",
+    "cells"
+   ],
+   "rows": 673,
+   "source_file": "PhysiCell/results/monolayer_pres/monolayer_disk_summary.csv",
+   "note": ""
+  },
+  {
+   "test_id": "monolayer",
+   "tool": "TiSim",
+   "variant": "",
+   "kind": "tool",
+   "file": "series/monolayer/TiSim.csv",
+   "columns": [
+    "time_day",
+    "diameter_um",
+    "cells"
+   ],
+   "rows": 260,
+   "source_file": "Tisim/monolayer/2D disk.csv",
+   "note": ""
+  },
+  {
+   "test_id": "monolayer",
+   "tool": "Reference",
+   "variant": "experimental",
+   "kind": "reference",
+   "file": "series/monolayer/Reference_experimental.csv",
+   "columns": [
+    "time_day",
+    "diameter_um"
+   ],
+   "rows": 6,
+   "source_file": "ResultAnalysis/analytical_solutions/experimental_data/2D monolayer data from Bru et al 1998.txt",
+   "note": "Br\u00fa et al. 1998"
+  }
+ ]
+}

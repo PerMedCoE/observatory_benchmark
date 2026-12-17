@@ -1,0 +1,1 @@
+GET https://openebench.bsc.es/api/scientific/public/Challenge -H Accept: text/uri-list

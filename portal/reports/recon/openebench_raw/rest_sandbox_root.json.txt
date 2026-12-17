@@ -1,0 +1,1 @@
+GET https://openebench.bsc.es/api/scientific/sandbox/ -H Accept: application/json

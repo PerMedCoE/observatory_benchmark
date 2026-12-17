@@ -1,0 +1,4 @@
+POST https://openebench.bsc.es/api/scientific/graphql
+Content-Type: application/json
+
+{getTools(toolFilters:{community_id:"OEBC009"}){_id name orig_id description status registry_tool_id is_automated community_ids tool_contact_ids references activation deactivation tool_access{tool_access_type link techdocs{label uri}} _schema _metadata}}

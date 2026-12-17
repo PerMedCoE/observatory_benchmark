@@ -1,0 +1,222 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Benchmarking Workflows &mdash; OpenEBench 2021 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/opeb_documentation.css?v=5b8af5e2" />
+
+  
+      <script src="../_static/documentation_options.js?v=37e646e6"></script>
+      <script src="../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/js/expand_tabs.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Web Components" href="5_web_components.html" />
+    <link rel="prev" title="Software Metrics" href="3_software_metrics.html" /> 
+<script async type="text/javascript" src="/_/static/javascript/readthedocs-addons.js"></script><meta name="readthedocs-project-slug" content="openebench" /><meta name="readthedocs-version-slug" content="latest" /><meta name="readthedocs-resolver-filename" content="/technical_references/4_benchmarking_workflows.html" /><meta name="readthedocs-http-status" content="200" /></head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Introduction</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/1_overview.html">Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/2_perspectives.html">Benchmarking Perspectives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/3_background.html">Background</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">OpenEBench General Concepts</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../concepts/1_scientific_benchmarking.html">Community-driven Scientific Benchmarking</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../concepts/2_software_quality_metrics.html">Assessment of Research Software Quality</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../concepts/3_platform.html">Platforms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../concepts/4_user_roles.html">User Roles</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Technical References</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="1_scientific_data_model.html">Scientific Benchmarking Data Model</a></li>
+<li class="toctree-l1"><a class="reference internal" href="2_scientific_datasets.html">Scientific Benchmarking Datasets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="3_software_metrics.html">Software Metrics</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Benchmarking Workflows</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#workflows-structure">Workflows structure</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#workflow-parameters">Workflow parameters</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="5_web_components.html">Web Components</a></li>
+<li class="toctree-l1"><a class="reference internal" href="6_oeb_apis.html">OpenEBench APIs</a></li>
+<li class="toctree-l1"><a class="reference internal" href="7_authentication_and_authorization.html">Authentication and Authorization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="8_source_code_repositories.html">Source Code Repositories</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">How to</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../how_to/1_explore_results.html">Explore Benchmarking Results</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../how_to/2_explore_monitoring_data.html">Explore Tools Monitoring Data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../how_to/3_participate.html">Participate in Benchmarking Events</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../how_to/4_manage_events.html">Organize Benchmarking Events</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../how_to/5_users_accounts.html">Manage User Accounts and Roles</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Glossary</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../glossary/glossary.html">Glossary</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Legal Framework</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../legal/considerations.html">Legal Framework</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../legal/notice.html">Legal Notice</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../legal/tou.html">Terms of Use</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">OpenEBench</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Benchmarking Workflows</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/technical_references/4_benchmarking_workflows.md.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="benchmarking-workflows">
+<h1>Benchmarking Workflows<a class="headerlink" href="#benchmarking-workflows" title="Link to this heading">¶</a></h1>
+<section id="workflows-structure">
+<h2>Workflows structure<a class="headerlink" href="#workflows-structure" title="Link to this heading">¶</a></h2>
+<p>As seen in the Figure below, our benchmarking workflows are composed of
+three conceptual blocks (that might be formed of one or more workflow
+steps), which we encourage the communities to follow for compatibility
+with our system. Those blocks are:</p>
+<ol class="arabic simple">
+<li><p><strong>Validation and preprocessing</strong>: the input file format is checked and, if required, the content of the file is validated (e.g check whether the submitted file contains certain fields, or compare to a ‘public reference’ dataset to check if the submitted IDs exist). These are the parameters involved in this step (for more information about parameters visit the ‘workflow parameters’ structure):</p>
+<ul class="simple">
+<li><p><strong>Inputs</strong>: input, community_id, challenges_ids, participant_id, public_ref_dir</p></li>
+<li><p><strong>Outputs</strong>: validation_result (and an exit status which indicates whether the validation was successful or not).</p></li>
+</ul>
+</li>
+<li><p><strong>Metrics Generation</strong>: the predictions are compared with the ‘Gold Standards’ provided by the community, which results in one or more performance metrics (e.g. Precision &amp; Recall). These are the parameters involved in this step (for more information about parameters visit the ‘workflow parameters’ structure):</p>
+<ul class="simple">
+<li><p><strong>Inputs</strong>: input (depending on whether the validation step was successful), community_id, challenges_ids, participant_id, goldstandard_dir.</p></li>
+<li><p><strong>Outputs</strong>: assessment_results.</p></li>
+</ul>
+</li>
+<li><p><strong>Consolidation</strong>: the benchmark itself is performed by merging the tool metrics with the rest of the community’ reference data. The results are provided in JSON format and SVG format (scatter plot). These are the parameters involved in this step (for more information about parameters visit the ‘workflow parameters’ structure):</p>
+<ul class="simple">
+<li><p><strong>Inputs</strong>: assessment_results, validation_result, assess_dir</p></li>
+<li><p><strong>Outputs</strong>: outdir, data_model_export_dir</p></li>
+</ul>
+</li>
+</ol>
+<p><img alt="1" src="../_images/workflow_schema.jpg" /></p>
+<p>For reproducibility and interoperability purposes, OpenEBench encourages
+communities managers to submit their pipelines wrapped with a workflow
+management system (e.g <a class="reference external" href="https://www.nextflow.io/">Nextflow</a>) and its tools
+containerized (e.g. <a class="reference external" href="https://www.docker.com/">Docker</a>).</p>
+<p><strong>NOTE for developers: In
+order to make the workflow containers reproducible and stable in the
+long-term, make sure to use specific versions in the container base
+image (e.g.ubuntu:16.04, NOT ubuntu:latest).</strong></p>
+<p>For more information about how to build your own benchmarking workflow,
+see our TCGA sample workflow at
+<a class="reference external" href="https://github.com/inab/TCGA_benchmarking_workflow">https://github.com/inab/TCGA_benchmarking_workflow</a>.</p>
+<p><strong>NOTE for developers: In order to make your workflow compatible with the
+OpenEBench infrastructure, please make sure to use the same 3-step
+structure, output formats, and parameter names in it.</strong></p>
+</section>
+<section id="workflow-parameters">
+<h2>Workflow parameters<a class="headerlink" href="#workflow-parameters" title="Link to this heading">¶</a></h2>
+<p>Description of the parameters used in OEB benchmarking workflows:</p>
+<ul class="simple">
+<li><p><strong><u>INPUTS</u></strong></p>
+<ul>
+<li><p><strong>input</strong>: predictions file submitted by the participants</p></li>
+<li><p><strong>public_ref_dir</strong>: directory which contains one or more reference files used to validate input data.</p></li>
+<li><p><strong>participant_id</strong>: name of the tool used to generate the predictions. The final benchmarking plots are going to display this name.</p></li>
+<li><p><strong>goldstandard_dir</strong>: directory where the ‘gold standard’ or ‘reference data’ to compute the metrics are found.</p></li>
+<li><p><strong>challenges_ids</strong>: list of challenges (performance evaluation methods) which are performed in the benchmark - if you have only one evaluation method, just define a name for it.</p></li>
+<li><p><strong>assess_dir</strong>: directory where the performance metrics for other participants to be compared with the submitted one are found. If there is no other benchmark data yet, an empty aggregation dataset should be defined.</p></li>
+<li><p><strong>community_id</strong>: name or OEB permanent ID for the benchmarking community.</p></li>
+</ul>
+</li>
+<li><p><strong><u>OUTPUTS</u></strong></p>
+<ul>
+<li><p><strong>validation_result</strong>: file path where it is written the validated participant JSON, which corresponds to a minimal dataset compatible with the Elixir <a class="reference internal" href="#./level_1.md"><span class="xref myst">Benchmarking Data Model</span></a>.</p></li>
+<li><p><strong>assessment_results</strong>: file path where it is written the set of assessment datasets in JSON, which corresponds to minimal datasets compatible with the Elixir <a class="reference internal" href="#./level_1.md"><span class="xref myst">Benchmarking Data Model</span></a>.</p></li>
+<li><p><strong>outdir</strong>: directory where the run results are saved - one or more aggregation files used by the visualization, and several SVG/PNG plots.</p></li>
+<li><p><strong>statsdir</strong>: directory where all nextflow statistics (timeline, trace, report…) are written.</p></li>
+<li><p><strong>data_model_export_dir</strong>: file where all the datasets generated during the workflow, which are compatible with the Elixir <a class="reference internal" href="#./level_1.md"><span class="xref myst">Benchmarking Data Model</span></a>, are merged into a single JSON, which is ready to be validated and pushed to Level 1.</p></li>
+<li><p><strong>otherdir</strong>: directory where other community’ specific results can be written.</p></li>
+</ul>
+</li>
+</ul>
+<p><strong>NOTE for developers: In order to make your workflow compatible with
+the OpenEBench infrastructure, please make sure to use the same
+parameter names in it.</strong></p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="3_software_metrics.html" class="btn btn-neutral float-left" title="Software Metrics" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="5_web_components.html" class="btn btn-neutral float-right" title="Web Components" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2021, OpenEBench Team.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

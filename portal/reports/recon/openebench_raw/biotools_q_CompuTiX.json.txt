@@ -1,0 +1,1 @@
+GET https://bio.tools/api/tool/?q=CompuTiX&format=json 

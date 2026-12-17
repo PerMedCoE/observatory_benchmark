@@ -1,0 +1,449 @@
+[
+ {
+  "_id": "PerMedCoE:CBM2026_diffusion_decay",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Challenge",
+  "name": "Reaction-diffusion, constant decay without cells",
+  "acronym": "diffusion_decay",
+  "description": "A cube of side 240 um starts at a uniform concentration of 10 uM. The substance diffuses and decays at a constant first-order rate. Tools report the concentration averaged over the whole box and at its centre over time, for several grid resolutions. The reference is the series solution in ResultAnalysis/analytical_solutions/diffusion/Decay/AnalyticalSolution.py. [TO CONFIRM against the Methods: boundary conditions, and the end time of the test (the analytical values are exported to 10 min; plot_analytical.py has a default end time of 3 min).]",
+  "benchmarking_event_id": "PerMedCoE:CBM2026",
+  "is_automated": false,
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "challenge_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "metrics_categories": [
+   {
+    "category": "assessment",
+    "metrics": [
+     {
+      "metrics_id": "PerMedCoE:average_conc_end"
+     },
+     {
+      "metrics_id": "PerMedCoE:average_conc_end_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:centre_conc_end"
+     },
+     {
+      "metrics_id": "PerMedCoE:centre_conc_end_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:average_mean_rel_error"
+     },
+     {
+      "metrics_id": "PerMedCoE:average_max_rel_error"
+     },
+     {
+      "metrics_id": "PerMedCoE:centre_mean_rel_error"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_steady_average"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_steady_average_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_steady_centre"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_steady_centre_dev"
+     }
+    ]
+   }
+  ],
+  "_metadata": {
+   "level_2:challenge_id": "diffusion_decay"
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_diffusion_uptake",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Challenge",
+  "name": "Reaction-diffusion, uptake by 12 point sinks",
+  "acronym": "diffusion_uptake",
+  "description": "The same box (side 240 um, initial concentration 10 uM, D = 2000 um2/min) without decay. Twelve cells at fixed positions in the plane z = 0 take up the substance at a constant rate per cell. Tools report the average and centre concentrations over time for several grid resolutions. The reference is the series solution in ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/AnalyticalSolution.py. [TO CONFIRM against the Methods: how the point sinks are represented in each tool.]",
+  "benchmarking_event_id": "PerMedCoE:CBM2026",
+  "is_automated": false,
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "challenge_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "metrics_categories": [
+   {
+    "category": "assessment",
+    "metrics": [
+     {
+      "metrics_id": "PerMedCoE:average_conc_end"
+     },
+     {
+      "metrics_id": "PerMedCoE:average_conc_end_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:centre_conc_end"
+     },
+     {
+      "metrics_id": "PerMedCoE:centre_conc_end_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:average_mean_rel_error"
+     },
+     {
+      "metrics_id": "PerMedCoE:average_max_rel_error"
+     },
+     {
+      "metrics_id": "PerMedCoE:centre_mean_rel_error"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_steady_average"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_steady_average_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_steady_centre"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_steady_centre_dev"
+     }
+    ]
+   }
+  ],
+  "_metadata": {
+   "level_2:challenge_id": "diffusion_uptake"
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_external_impulse",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Challenge",
+  "name": "Mechanics, external impulse with friction",
+  "acronym": "external_impulse",
+  "description": "One cell of diameter 10 um is at rest. A constant force of 20 pN acts from t = 3 s to t = 6 s, and the motion is overdamped with a friction coefficient of 7.2 kg/min. The analytical velocity is F0 / mu while the force acts and zero otherwise; the displacement is the integral of the velocity. Tools report position and velocity over 12 s.",
+  "benchmarking_event_id": "PerMedCoE:CBM2026",
+  "is_automated": false,
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "challenge_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "metrics_categories": [
+   {
+    "category": "assessment",
+    "metrics": [
+     {
+      "metrics_id": "PerMedCoE:plateau_velocity"
+     },
+     {
+      "metrics_id": "PerMedCoE:plateau_velocity_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:displacement"
+     },
+     {
+      "metrics_id": "PerMedCoE:displacement_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:active_from"
+     },
+     {
+      "metrics_id": "PerMedCoE:active_to"
+     }
+    ]
+   }
+  ],
+  "_metadata": {
+   "level_2:challenge_id": "external_impulse"
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_extended_hertz_drag_0p01",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Challenge",
+  "name": "Mechanics, relaxation of two overlapping cells under a common extended Hertz law, drag = 0.01 N s/m",
+  "acronym": "extended_hertz_drag_0p01",
+  "description": "Two identical cells of radius 5 um start with an overlap of 1 um and relax under an extended Hertz law (repulsion minus a constant adhesion term), with overdamped motion, for three friction (drag) coefficients. All tools implement the same contact law. The reference is the overdamped ODE d(delta)/dt = -2 F(delta) / zeta solved by meta_test/table1_summary.py; the factor 2 accounts for both cells moving.",
+  "benchmarking_event_id": "PerMedCoE:CBM2026",
+  "is_automated": false,
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "challenge_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "metrics_categories": [
+   {
+    "category": "assessment",
+    "metrics": [
+     {
+      "metrics_id": "PerMedCoE:overlap_end"
+     },
+     {
+      "metrics_id": "PerMedCoE:overlap_end_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_half_overlap"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_half_overlap_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_overlap_0p1"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_overlap_0p1_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:mean_abs_dev_ode"
+     },
+     {
+      "metrics_id": "PerMedCoE:distance_end"
+     }
+    ]
+   }
+  ],
+  "_metadata": {
+   "level_2:challenge_id": "extended_hertz_drag_0p01"
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_extended_hertz_drag_0p1",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Challenge",
+  "name": "Mechanics, relaxation of two overlapping cells under a common extended Hertz law, drag = 0.1 N s/m",
+  "acronym": "extended_hertz_drag_0p1",
+  "description": "Two identical cells of radius 5 um start with an overlap of 1 um and relax under an extended Hertz law (repulsion minus a constant adhesion term), with overdamped motion, for three friction (drag) coefficients. All tools implement the same contact law. The reference is the overdamped ODE d(delta)/dt = -2 F(delta) / zeta solved by meta_test/table1_summary.py; the factor 2 accounts for both cells moving.",
+  "benchmarking_event_id": "PerMedCoE:CBM2026",
+  "is_automated": false,
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "challenge_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "metrics_categories": [
+   {
+    "category": "assessment",
+    "metrics": [
+     {
+      "metrics_id": "PerMedCoE:overlap_end"
+     },
+     {
+      "metrics_id": "PerMedCoE:overlap_end_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_half_overlap"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_half_overlap_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_overlap_0p1"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_overlap_0p1_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:mean_abs_dev_ode"
+     },
+     {
+      "metrics_id": "PerMedCoE:distance_end"
+     }
+    ]
+   }
+  ],
+  "_metadata": {
+   "level_2:challenge_id": "extended_hertz_drag_0p1"
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_extended_hertz_drag_1",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Challenge",
+  "name": "Mechanics, relaxation of two overlapping cells under a common extended Hertz law, drag = 1 N s/m",
+  "acronym": "extended_hertz_drag_1",
+  "description": "Two identical cells of radius 5 um start with an overlap of 1 um and relax under an extended Hertz law (repulsion minus a constant adhesion term), with overdamped motion, for three friction (drag) coefficients. All tools implement the same contact law. The reference is the overdamped ODE d(delta)/dt = -2 F(delta) / zeta solved by meta_test/table1_summary.py; the factor 2 accounts for both cells moving.",
+  "benchmarking_event_id": "PerMedCoE:CBM2026",
+  "is_automated": false,
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "challenge_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "metrics_categories": [
+   {
+    "category": "assessment",
+    "metrics": [
+     {
+      "metrics_id": "PerMedCoE:overlap_end"
+     },
+     {
+      "metrics_id": "PerMedCoE:overlap_end_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_half_overlap"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_half_overlap_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_overlap_0p1"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_overlap_0p1_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:mean_abs_dev_ode"
+     },
+     {
+      "metrics_id": "PerMedCoE:distance_end"
+     }
+    ]
+   }
+  ],
+  "_metadata": {
+   "level_2:challenge_id": "extended_hertz_drag_1"
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_builtin_pushing",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Challenge",
+  "name": "Mechanics, pushing with each tool's built-in contact model",
+  "acronym": "builtin_pushing",
+  "description": "Two cells of diameter 10 um are brought into contact and then released, and each tool uses its own default contact model and parameters. There is no common reference: the test shows how the built-in models differ. The summary script reports the start, minimum and final centre-to-centre distance and the residual overlap, 10 um minus the final distance. [TO CONFIRM against the Methods: the protocol (applied force, duration) and whether the cells are meant to start 30 um apart.]",
+  "benchmarking_event_id": "PerMedCoE:CBM2026",
+  "is_automated": false,
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "challenge_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "metrics_categories": [
+   {
+    "category": "assessment",
+    "metrics": [
+     {
+      "metrics_id": "PerMedCoE:start_distance"
+     },
+     {
+      "metrics_id": "PerMedCoE:min_distance"
+     },
+     {
+      "metrics_id": "PerMedCoE:final_distance"
+     },
+     {
+      "metrics_id": "PerMedCoE:residual_overlap"
+     }
+    ]
+   }
+  ],
+  "_metadata": {
+   "level_2:challenge_id": "builtin_pushing"
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_cell_cycle",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Challenge",
+  "name": "Cell cycle and volume growth",
+  "acronym": "cell_cycle",
+  "description": "A single cell goes through a cell cycle of fixed duration and its volume is followed over time. Volumes are normalised by the first sample (percentage of V0) and compared with an experimental volume trajectory annotated with G0/G1, S, G2 and M phases. Divisions are detected as volume drops of more than 25 % of V0 between consecutive samples. [TO CONFIRM against the Methods: cycle and phase durations.]",
+  "benchmarking_event_id": "PerMedCoE:CBM2026",
+  "is_automated": false,
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "challenge_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "metrics_categories": [
+   {
+    "category": "assessment",
+    "metrics": [
+     {
+      "metrics_id": "PerMedCoE:v0"
+     },
+     {
+      "metrics_id": "PerMedCoE:vmax_pct"
+     },
+     {
+      "metrics_id": "PerMedCoE:vmax_pct_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_vmax"
+     },
+     {
+      "metrics_id": "PerMedCoE:t_vmax_dev"
+     },
+     {
+      "metrics_id": "PerMedCoE:division_count"
+     }
+    ]
+   }
+  ],
+  "_metadata": {
+   "level_2:challenge_id": "cell_cycle"
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_monolayer",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Challenge",
+  "name": "Monolayer growth use case",
+  "acronym": "monolayer",
+  "description": "A monolayer colony grows from an initial population and its diameter is followed over time. Simulated diameters are compared with the measurements of Brú et al. (1998), linearly interpolated, over 14.0 to 26.92 days (336 to 646 h). [TO CONFIRM against the Methods: initial conditions, cycle and contact-inhibition parameters.]",
+  "benchmarking_event_id": "PerMedCoE:CBM2026",
+  "is_automated": false,
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "challenge_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ],
+  "metrics_categories": [
+   {
+    "category": "assessment",
+    "metrics": [
+     {
+      "metrics_id": "PerMedCoE:d_day14"
+     },
+     {
+      "metrics_id": "PerMedCoE:d_last"
+     },
+     {
+      "metrics_id": "PerMedCoE:dev_mean_abs"
+     },
+     {
+      "metrics_id": "PerMedCoE:dev_max_abs"
+     },
+     {
+      "metrics_id": "PerMedCoE:dev_max_abs_pct"
+     },
+     {
+      "metrics_id": "PerMedCoE:dev_min"
+     },
+     {
+      "metrics_id": "PerMedCoE:dev_max"
+     },
+     {
+      "metrics_id": "PerMedCoE:cells_first"
+     },
+     {
+      "metrics_id": "PerMedCoE:cells_last"
+     }
+    ]
+   }
+  ],
+  "_metadata": {
+   "level_2:challenge_id": "monolayer"
+  }
+ }
+]

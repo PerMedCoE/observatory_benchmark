@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview | CBM benchmark results</title>
+<meta name="description" content="Results of the PerMedCoE benchmark of off-lattice centre-based models (CBMs)">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">CBM benchmark <span>results portal</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Colour theme">Theme: auto</button>
+  </div>
+  <nav class="wrap" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Overview</a></li><li><a href="tests.html">Tests</a></li><li><a href="tools.html">Tools</a></li><li><a href="methods.html">Metrics and methods</a></li><li><a href="contribute.html">Add a tool or a test</a></li><li><a href="downloads.html">Downloads</a></li></ul></nav>
+</header>
+<div class="prov-strip"><div class="wrap">Data from repository commit
+  <a href="https://github.com/PerMedCoE/observatory_benchmark/tree/12259596b7552bab66fd74cf1121a4eed18ac229"><code>12259596b</code></a> (27 November 2026).
+  Tools are listed in alphabetical order. <span class="no-ranking">This portal does not rank tools.</span></div></div>
+<main id="main" class="wrap">
+<h1>Benchmark of off-lattice centre-based models (CBMs)</h1>
+<p class="lead">Results of the PerMedCoE community benchmark of five off-lattice centre-based
+models (CBMs): BioDynaMo, Chaste, CompuTiX, PhysiCell and TiSim. Six unit tests check
+reaction-diffusion, mechanics and the cell cycle against analytical or experimental references,
+and the monolayer growth use case compares colony growth with Brú et al. (1998). The benchmark
+supports the use of these tools as components of a Virtual Human Twin (VHT).</p>
+<section class="statement no-ranking" aria-labelledby="nr-h">
+<h2 id="nr-h">How to read these results</h2>
+<p>This portal compares each tool with a reference (analytical, numerical or experimental) and
+shows the settings each tool used. It does not rank tools, score them or name a preferred tool.
+Tools are always listed in alphabetical order and keep one colour and one marker throughout.
+Differences between tools come from modelling and numerical choices (grid spacing, time step,
+contact law, how a quantity is measured), which are listed next to each result; they are not a
+judgement of tool quality. Known issues are shown where they affect a value.</p>
+</section>
+<section class="banner" aria-labelledby="prov-h">
+<h2 id="prov-h">Provenance</h2>
+<dl class="kv">
+<dt>Repository</dt><dd><a href="https://github.com/PerMedCoE/observatory_benchmark">PerMedCoE/observatory_benchmark</a></dd>
+<dt>Commit</dt><dd><a href="https://github.com/PerMedCoE/observatory_benchmark/tree/12259596b7552bab66fd74cf1121a4eed18ac229"><code>12259596b7552bab66fd74cf1121a4eed18ac229</code></a>, 27 November 2026</dd>
+<dt>Values computed by</dt><dd><a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py"><code>meta_test/table1_summary.py</code></a> (blob <code>fa98c7d5413c</code>), Python 3.10.12, numpy 2.2.6, pandas 2.3.3</dd>
+<dt>Data collected</dt><dd>2026-11-27T10:50:41Z by <code>portal/build/collect.py</code>, checked by <code>portal/build/check.py</code></dd>
+<dt>Archive</dt><dd>Concept DOI <a href="https://doi.org/10.5281/zenodo.15911390">10.5281/zenodo.15911390</a>. The archived versions (1.0.0 and 1.0.1) contain tag v1.0.0, which is earlier than the commit shown here.</dd>
+<dt>Local changes</dt><dd>None of the source files differed from the commit when the data were collected.</dd>
+</dl>
+</section>
+<h2 id="tests">The seven tests</h2>
+<ul class="cards"><li class="card">
+<p class="kind">Test 1, unit test</p>
+<h3><a href="tests/diffusion_decay.html">Reaction-diffusion, constant decay without cells</a></h3>
+<p>Decay of a substance in a closed box, no cells.</p>
+<p class="meta">Reference: analytical. Open or to-confirm known issues: 2.</p>
+<ul class="chips"><li><span class="tool " data-tool="BioDynaMo"><span class="sw" style="background:#E69F00"></span>BioDynaMo</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="Chaste"><span class="sw" style="background:#0072B2"></span>Chaste</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="CompuTiX"><span class="sw" style="background:#D55E00"></span>CompuTiX</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="PhysiCell"><span class="sw" style="background:#009E73"></span>PhysiCell</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="TiSim"><span class="sw" style="background:#CC79A7"></span>TiSim</span> <span class="badge st-submitted">submitted</span></li></ul>
+</li><li class="card">
+<p class="kind">Test 2, unit test</p>
+<h3><a href="tests/diffusion_uptake.html">Reaction-diffusion, uptake by 12 point sinks</a></h3>
+<p>Diffusion with uptake by 12 point sinks at fixed positions.</p>
+<p class="meta">Reference: analytical. Open or to-confirm known issues: 2.</p>
+<ul class="chips"><li><span class="tool " data-tool="BioDynaMo"><span class="sw" style="background:#E69F00"></span>BioDynaMo</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="Chaste"><span class="sw" style="background:#0072B2"></span>Chaste</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="CompuTiX"><span class="sw" style="background:#D55E00"></span>CompuTiX</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="PhysiCell"><span class="sw" style="background:#009E73"></span>PhysiCell</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="TiSim"><span class="sw" style="background:#CC79A7"></span>TiSim</span> <span class="badge st-submitted">submitted</span></li></ul>
+</li><li class="card">
+<p class="kind">Test 3, unit test</p>
+<h3><a href="tests/mechanics_external_impulse.html">Mechanics, external impulse with friction</a></h3>
+<p>A single cell pushed by a constant force for 3 s, with friction.</p>
+<p class="meta">Reference: analytical. Open or to-confirm known issues: 1.</p>
+<ul class="chips"><li><span class="tool " data-tool="BioDynaMo"><span class="sw" style="background:#E69F00"></span>BioDynaMo</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="Chaste"><span class="sw" style="background:#0072B2"></span>Chaste</span> <span class="badge st-known-issue">known issue</span></li><li><span class="tool " data-tool="CompuTiX"><span class="sw" style="background:#D55E00"></span>CompuTiX</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="PhysiCell"><span class="sw" style="background:#009E73"></span>PhysiCell</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="TiSim"><span class="sw" style="background:#CC79A7"></span>TiSim</span> <span class="badge st-submitted">submitted</span></li></ul>
+</li><li class="card">
+<p class="kind">Test 4, unit test</p>
+<h3><a href="tests/mechanics_common_extended_hertz.html">Mechanics, relaxation of two overlapping cells under a common extended Hertz law</a></h3>
+<p>Two overlapping cells relax under the same extended Hertz contact law.</p>
+<p class="meta">Reference: analytical. Open or to-confirm known issues: 4.</p>
+<ul class="chips"><li><span class="tool " data-tool="BioDynaMo"><span class="sw" style="background:#E69F00"></span>BioDynaMo</span> <span class="badge st-known-issue">known issue</span></li><li><span class="tool " data-tool="Chaste"><span class="sw" style="background:#0072B2"></span>Chaste</span> <span class="badge st-partly-submitted">partly submitted</span></li><li><span class="tool " data-tool="CompuTiX"><span class="sw" style="background:#D55E00"></span>CompuTiX</span> <span class="badge st-known-issue">known issue</span></li><li><span class="tool " data-tool="PhysiCell"><span class="sw" style="background:#009E73"></span>PhysiCell</span> <span class="badge st-known-issue">known issue</span></li><li><span class="tool " data-tool="TiSim"><span class="sw" style="background:#CC79A7"></span>TiSim</span> <span class="badge st-known-issue">known issue</span></li></ul>
+</li><li class="card">
+<p class="kind">Test 5, unit test</p>
+<h3><a href="tests/mechanics_builtin_pushing.html">Mechanics, pushing with each tool&#x27;s built-in contact model</a></h3>
+<p>Two cells pushed together, each tool with its own built-in contact model.</p>
+<p class="meta">Reference: cross-tool. Open or to-confirm known issues: 2.</p>
+<ul class="chips"><li><span class="tool " data-tool="BioDynaMo"><span class="sw" style="background:#E69F00"></span>BioDynaMo</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="Chaste"><span class="sw" style="background:#0072B2"></span>Chaste</span> <span class="badge st-known-issue">known issue</span></li><li><span class="tool " data-tool="CompuTiX"><span class="sw" style="background:#D55E00"></span>CompuTiX</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="PhysiCell"><span class="sw" style="background:#009E73"></span>PhysiCell</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="TiSim"><span class="sw" style="background:#CC79A7"></span>TiSim</span> <span class="badge st-submitted">submitted</span></li></ul>
+</li><li class="card">
+<p class="kind">Test 6, unit test</p>
+<h3><a href="tests/cell_cycle.html">Cell cycle and volume growth</a></h3>
+<p>A single cell grows and divides with a fixed cell-cycle duration.</p>
+<p class="meta">Reference: experimental. Open or to-confirm known issues: 0.</p>
+<ul class="chips"><li><span class="tool " data-tool="BioDynaMo"><span class="sw" style="background:#E69F00"></span>BioDynaMo</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="Chaste"><span class="sw" style="background:#0072B2"></span>Chaste</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="CompuTiX"><span class="sw" style="background:#D55E00"></span>CompuTiX</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="PhysiCell"><span class="sw" style="background:#009E73"></span>PhysiCell</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="TiSim"><span class="sw" style="background:#CC79A7"></span>TiSim</span> <span class="badge st-submitted">submitted</span></li></ul>
+</li><li class="card">
+<p class="kind">Test 7, use case</p>
+<h3><a href="tests/monolayer.html">Monolayer growth use case</a></h3>
+<p>Growth of a two-dimensional colony compared with Brú et al. (1998).</p>
+<p class="meta">Reference: experimental. Open or to-confirm known issues: 1.</p>
+<ul class="chips"><li><span class="tool " data-tool="BioDynaMo"><span class="sw" style="background:#E69F00"></span>BioDynaMo</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="Chaste"><span class="sw" style="background:#0072B2"></span>Chaste</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="CompuTiX"><span class="sw" style="background:#D55E00"></span>CompuTiX</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="PhysiCell"><span class="sw" style="background:#009E73"></span>PhysiCell</span> <span class="badge st-submitted">submitted</span></li><li><span class="tool " data-tool="TiSim"><span class="sw" style="background:#CC79A7"></span>TiSim</span> <span class="badge st-submitted">submitted</span></li></ul>
+</li></ul>
+<p class="note">Status per tool: <em>submitted</em> (results stored in the repository),
+<em>partly submitted</em> (some variants only), <em>known issue</em> (at least one value is affected
+by an open or to-confirm known issue), <em>not submitted</em>.</p>
+</main>
+<footer class="site"><div class="wrap">
+  <p>PerMedCoE benchmark of off-lattice centre-based models (CBMs). Built 2026-11-27T12:21:54Z from
+  <code>portal/data</code> (collected 2026-11-27T10:50:41Z) by <code>portal/build/build_site.py</code>.
+  Plots drawn with plotly.js 3.3.0 (MIT licence), bundled with the site.</p>
+  <p>Concept DOI of the archived repository: <a href="https://doi.org/10.5281/zenodo.15911390">10.5281/zenodo.15911390</a>.</p>
+</div></footer>
+
+</body>
+</html>

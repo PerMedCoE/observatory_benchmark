@@ -1,0 +1,1 @@
+GET https://raw.githubusercontent.com/inab/openEBench-nuxt-v3/main/package.json

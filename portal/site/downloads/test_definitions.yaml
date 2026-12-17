@@ -1,0 +1,214 @@
+# Test definitions, parameters and plot layout for the results portal.
+#
+# Prose here is written for the portal from the repository; it is not the manuscript text.
+# Statements inferred from code rather than read in a document carry [TO CONFIRM]. Supplementary
+# Table S1 and the Methods are not in the repository, so every parameter list is marked
+# "to be checked against Supplementary Table S1".
+#
+# parameters: {name, value, source: "file:line", match}  (check_site.py verifies that the
+#             cited line contains "match")
+# plots:      one entry per figure; series are taken from portal/data/series/index.json.
+#             x / y name series columns. variant_filter (optional) keeps series whose
+#             variant equals the given value (references included).
+# why_differ: neutral text; differences are attributed to modelling and numerical choices.
+
+tools:
+  BioDynaMo:
+    colour: "#E69F00"
+    marker: circle
+    dash: solid
+    home: "https://biodynamo.org/"
+    home_source: "README.md:13"
+  Chaste:
+    colour: "#0072B2"
+    marker: square
+    dash: dash
+    home: "https://www.cs.ox.ac.uk/chaste/"
+    home_source: "README.md:14"
+  CompuTiX:
+    colour: "#D55E00"
+    marker: triangle-up
+    dash: dot
+    home: ""
+    home_source: "README.md:15"
+  PhysiCell:
+    colour: "#009E73"
+    marker: diamond
+    dash: dashdot
+    home: "http://physicell.org/"
+    home_source: "README.md:16"
+  TiSim:
+    colour: "#CC79A7"
+    marker: triangle-down
+    dash: longdash
+    home: ""
+    home_source: "README.md:17"
+palette_source: "ResultAnalysis/figure_style.py:51-63"
+
+tests:
+  diffusion_decay:
+    kind: unit test
+    short: "Decay of a substance in a closed box, no cells."
+    definition: >-
+      A cube of side 240 um starts at a uniform concentration of 10 uM. The substance diffuses
+      and decays at a constant first-order rate. Tools report the concentration averaged over the
+      whole box and at its centre over time, for several grid resolutions. The reference is the
+      series solution in ResultAnalysis/analytical_solutions/diffusion/Decay/AnalyticalSolution.py.
+      [TO CONFIRM against the Methods: boundary conditions, and the end time of the test (the
+      analytical values are exported to 10 min; plot_analytical.py has a default end time of 3 min).]
+    parameters:
+      - {name: "Box side, L", value: "240 um", source: "ResultAnalysis/analytical_solutions/diffusion/Decay/plot_analytical.py:38", match: "L = 240."}
+      - {name: "Initial concentration, c0", value: "10 uM (0.01 mol/m3)", source: "ResultAnalysis/analytical_solutions/diffusion/Decay/plot_analytical.py:37", match: "c_0 = 10."}
+      - {name: "Diffusion coefficient, D", value: "2000 um2/min", source: "ResultAnalysis/analytical_solutions/diffusion/Decay/plot_analytical.py:18", match: "default=2000."}
+      - {name: "Decay rate", value: "1 /min", source: "ResultAnalysis/analytical_solutions/diffusion/Decay/plot_analytical.py:19", match: "default=1."}
+      - {name: "Analytical values exported to", value: "10 min, every 0.001 min", source: "ResultAnalysis/analytical_solutions/diffusion/Decay/plot_analytical.py:22", match: "default=0.001"}
+    reference: "Analytical series solution, sampled in ResultAnalysis/analytical_solutions/diffusion/Decay/analytical_values.csv."
+    plots:
+      - {id: average, title: "Average concentration over the box", x: time_min, y: average_uM, x_label: "Time (min)", y_label: "Average concentration (uM)", runs: true}
+      - {id: centre, title: "Concentration at the centre of the box", x: time_min, y: centre_uM, x_label: "Time (min)", y_label: "Centre concentration (uM)", runs: true}
+    convergence: {metrics: [average_mean_rel_error, centre_mean_rel_error]}
+    why_differ: >-
+      The tools use different grid spacings (240 um / N for most tools, dx for PhysiCell), time
+      steps and output intervals, listed in the settings table below. The centre value is not
+      defined in the same way: a single central voxel, a mean over the central voxels, or a
+      value interpolated onto another time grid. The comparison takes the analytical sample
+      nearest in time, without interpolation. How each solver discretises the boundary of the
+      box is not documented in the repository [TO CONFIRM].
+  diffusion_uptake:
+    kind: unit test
+    short: "Diffusion with uptake by 12 point sinks at fixed positions."
+    definition: >-
+      The same box (side 240 um, initial concentration 10 uM, D = 2000 um2/min) without decay.
+      Twelve cells at fixed positions in the plane z = 0 take up the substance at a constant
+      rate per cell. Tools report the average and centre concentrations over time for several
+      grid resolutions. The reference is the series solution in
+      ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/AnalyticalSolution.py.
+      [TO CONFIRM against the Methods: how the point sinks are represented in each tool.]
+    parameters:
+      - {name: "Box side, L", value: "240 um", source: "ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/plot_analytical.py:38", match: "L = 240."}
+      - {name: "Initial concentration, c0", value: "10 uM (0.01 mol/m3)", source: "ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/plot_analytical.py:37", match: "c_0 = 10."}
+      - {name: "Diffusion coefficient, D", value: "2000 um2/min", source: "ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/plot_analytical.py:18", match: "default=2000."}
+      - {name: "Sink strength per cell", value: "-1.6e-16 mol/min", source: "ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/plot_analytical.py:19", match: "default=-1.6e-16"}
+      - {name: "Sink positions (x, y, z)", value: "(+-10, +-10, 0), (+-10, +-30, 0), (+-30, +-10, 0) um", source: "ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/plot_analytical.py:43", match: "x_cells"}
+      - {name: "Analytical values exported to", value: "10 min, every 0.0001 min", source: "ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/plot_analytical.py:22", match: "default=0.0001"}
+    reference: "Analytical series solution, sampled in ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/analytical_values.csv."
+    plots:
+      - {id: average, title: "Average concentration over the box", x: time_min, y: average_uM, x_label: "Time (min)", y_label: "Average concentration (uM)", runs: true}
+      - {id: centre, title: "Concentration at the centre of the box", x: time_min, y: centre_uM, x_label: "Time (min)", y_label: "Centre concentration (uM)", runs: true}
+    convergence: {metrics: [average_mean_rel_error, centre_mean_rel_error]}
+    why_differ: >-
+      As for the decay test, grid spacing, time step, output interval and the definition of the
+      centre value differ between tools (settings table below). In addition, a point sink has to
+      be assigned to one or more voxels, so the uptake is spread over a volume that depends on
+      the grid spacing [TO CONFIRM for each tool]. The PhysiCell centre value is a single voxel
+      here but a mean over central voxels in the decay test.
+  mechanics_external_impulse:
+    kind: unit test
+    short: "A single cell pushed by a constant force for 3 s, with friction."
+    definition: >-
+      One cell of diameter 10 um is at rest. A constant force of 20 pN acts from t = 3 s to
+      t = 6 s, and the motion is overdamped with a friction coefficient of 7.2 kg/min. The
+      analytical velocity is F0 / mu while the force acts and zero otherwise; the displacement
+      is the integral of the velocity. Tools report position and velocity over 12 s.
+    parameters:
+      - {name: "Cell diameter", value: "10 um", source: "ResultAnalysis/analytical_solutions/mechanics/external_impulse_reference.ipynb:80", match: "cell_diameter_um = 10.0"}
+      - {name: "Force onset, t0", value: "3 s", source: "ResultAnalysis/analytical_solutions/mechanics/external_impulse_reference.ipynb:81", match: "t0_s = 3.0"}
+      - {name: "Force duration", value: "3 s", source: "ResultAnalysis/analytical_solutions/mechanics/external_impulse_reference.ipynb:82", match: "impulse_duration_s = 3.0"}
+      - {name: "End time", value: "12 s", source: "ResultAnalysis/analytical_solutions/mechanics/external_impulse_reference.ipynb:83", match: "t_max_s = 12.0"}
+      - {name: "Output interval of the reference", value: "0.2 s", source: "ResultAnalysis/analytical_solutions/mechanics/external_impulse_reference.ipynb:85", match: "output_dt_s = 0.2"}
+      - {name: "Friction coefficient, mu", value: "7.2 kg/min", source: "ResultAnalysis/analytical_solutions/mechanics/external_impulse_reference.ipynb:86", match: "mu_kg_per_min = 7.2"}
+      - {name: "Force, F0", value: "20 pN", source: "ResultAnalysis/analytical_solutions/mechanics/external_impulse_reference.ipynb:87", match: "F0_pN = 20.0"}
+    reference: "Analytical piecewise solution, ResultAnalysis/analytical_solutions/mechanics/analytical_values.csv."
+    plots:
+      - {id: position, title: "Position along x", x: time_s, y: x_um, x_label: "Time (s)", y_label: "Position x (um)"}
+      - {id: velocity, title: "Velocity along x", x: time_s, y: vx_um_per_s, x_label: "Time (s)", y_label: "Velocity x (um/s)"}
+    why_differ: >-
+      The tools sample at different intervals (0.06 to 0.2 s), so the first and last samples
+      at which the force is seen active differ, and the onset and end of the force fall on
+      different time steps. Chaste writes positions only; its velocity is a backward difference
+      of positions. The Chaste units are not declared in its output (known issue KI-07).
+  mechanics_common_extended_hertz:
+    kind: unit test
+    short: "Two overlapping cells relax under the same extended Hertz contact law."
+    definition: >-
+      Two identical cells of radius 5 um start with an overlap of 1 um and relax under an
+      extended Hertz law (repulsion minus a constant adhesion term), with overdamped motion,
+      for three friction (drag) coefficients. All tools implement the same contact law. The
+      reference is the overdamped ODE d(delta)/dt = -2 F(delta) / zeta solved by
+      meta_test/table1_summary.py; the factor 2 accounts for both cells moving.
+    parameters:
+      - {name: "Young modulus E, Poisson ratio nu, cell radius R", value: "450 Pa, 0.4, 5 um", source: "meta_test/table1_summary.py:368", match: "E_PA, NU, R_M = 450.0, 0.4, 5e-6"}
+      - {name: "Effective radius", value: "R / 2 = 2.5 um", source: "meta_test/table1_summary.py:370", match: "R_TILDE = R_M / 2.0"}
+      - {name: "Adhesion energy density, gamma", value: "8.56e-15 J/m2 (reference ODE)", source: "meta_test/table1_summary.py:371", match: "GAMMA_ADH = 8.56e-15"}
+      - {name: "Initial overlap", value: "1 um", source: "meta_test/table1_summary.py:372", match: "DELTA0_M = 1e-6"}
+      - {name: "Drag coefficients, zeta", value: "0.01, 0.1, 1 N s/m", source: "meta_test/table1_summary.py:386", match: "0.01, 0.1 or 1"}
+    reference: "Overdamped ODE solved with scipy solve_ivp (meta_test/table1_summary.py:375-382)."
+    plots:
+      - {id: drag_0p01, title: "Overlap, drag 0.01 N s/m", x: time_s, y: overlap_um, x_label: "Time (s)", y_label: "Overlap (um)", variant_filter: "drag = 0.01 N s/m"}
+      - {id: drag_0p1, title: "Overlap, drag 0.1 N s/m", x: time_s, y: overlap_um, x_label: "Time (s)", y_label: "Overlap (um)", variant_filter: "drag = 0.1 N s/m"}
+      - {id: drag_1, title: "Overlap, drag 1 N s/m", x: time_s, y: overlap_um, x_label: "Time (s)", y_label: "Overlap (um)", variant_filter: "drag = 1 N s/m"}
+    why_differ: >-
+      The contact law is common, but the adhesion energy density is not the same in every tool
+      (known issue KI-10), the PhysiCell series combine two runs with different adhesion
+      settings (KI-09), and the CompuTiX runs end before 3 h. Time steps and output intervals
+      differ (settings table below). Chaste submitted the 1 N s/m case only, and the link
+      between its stored result and its source is not certain (KI-11).
+  mechanics_builtin_pushing:
+    kind: unit test
+    short: "Two cells pushed together, each tool with its own built-in contact model."
+    definition: >-
+      Two cells of diameter 10 um are brought into contact and then released, and each tool
+      uses its own default contact model and parameters. There is no common reference: the
+      test shows how the built-in models differ. The summary script reports the start, minimum
+      and final centre-to-centre distance and the residual overlap, 10 um minus the final
+      distance. [TO CONFIRM against the Methods: the protocol (applied force, duration) and
+      whether the cells are meant to start 30 um apart.]
+    parameters:
+      - {name: "Cell diameter used for the residual overlap", value: "10 um", source: "meta_test/table1_summary.py:513", match: "10.0 - df.final_distance_um"}
+    reference: "None. Tools are compared with one another, not with a reference."
+    plots:
+      - {id: distance, title: "Distance between the cell centres", x: time_min, y: distance_um, x_label: "Time (min)", y_label: "Centre-to-centre distance (um)"}
+    why_differ: >-
+      Each tool uses a different contact law, adhesion and stopping rule (settings table below),
+      so different final distances are expected and are the purpose of the test. The runs also
+      differ in duration and start distance (BioDynaMo starts at 28 um, KI-15), and the Chaste
+      units are assumed (KI-08).
+  cell_cycle:
+    kind: unit test
+    short: "A single cell grows and divides with a fixed cell-cycle duration."
+    definition: >-
+      A single cell goes through a cell cycle of fixed duration and its volume is followed over
+      time. Volumes are normalised by the first sample (percentage of V0) and compared with an
+      experimental volume trajectory annotated with G0/G1, S, G2 and M phases. Divisions are
+      detected as volume drops of more than 25 % of V0 between consecutive samples. [TO CONFIRM
+      against the Methods: cycle and phase durations.]
+    parameters:
+      - {name: "Phase blocks shown in the manuscript figure", value: "three repeated 18-hour blocks", source: "ResultAnalysis/README.md:80", match: "18-hour"}
+      - {name: "Division detection", value: "volume drop > 25 % of V0 between samples", source: "meta_test/table1_summary.py:526", match: "-0.25 * v0"}
+    reference: "Experimental volume trajectory, ResultAnalysis/analytical_solutions/experimental_data/Cell cycle volume dynamics.txt."
+    plots:
+      - {id: volume, title: "Cell volume relative to the first sample", x: time_h, y: volume_pct_of_V0, x_label: "Time (h)", y_label: "Volume (% of V0)"}
+    why_differ: >-
+      The tools follow different cells and quantities (the mother cell, the first cell record,
+      a parent or child cell, or a mean over cells), write volume in different units, and
+      sample at different intervals. How volume grows within the cycle (linear, exponential or
+      by phase) is a modelling choice of each tool [TO CONFIRM].
+  monolayer:
+    kind: use case
+    short: "Growth of a two-dimensional colony compared with Brú et al. (1998)."
+    definition: >-
+      A monolayer colony grows from an initial population and its diameter is followed over
+      time. Simulated diameters are compared with the measurements of Brú et al. (1998), linearly
+      interpolated, over 14.0 to 26.92 days (336 to 646 h). [TO CONFIRM against the Methods:
+      initial conditions, cycle and contact-inhibition parameters.]
+    parameters:
+      - {name: "Comparison window", value: "14.0 to 26.92 days (336 to 646 h)", source: "meta_test/table1_summary.py:58", match: "over 14.0 to 26.92 days"}
+    reference: "Brú et al. (1998), ResultAnalysis/analytical_solutions/experimental_data/2D monolayer data from Bru et al 1998.txt."
+    plots:
+      - {id: diameter, title: "Colony diameter", x: time_day, y: diameter_um, x_label: "Time (days)", y_label: "Colony diameter (um)"}
+      - {id: cells, title: "Number of cells", x: time_day, y: cells, x_label: "Time (days)", y_label: "Cells (count)", tools_only: true}
+    why_differ: >-
+      The tools start from different initial populations and times (the Chaste run starts at
+      336 h with 9124 cells, KI-13), define the colony diameter from cell positions in different
+      ways [TO CONFIRM], and use their own cycle, growth and contact-inhibition models. These are modelling
+      choices, listed in the settings table where they are declared.

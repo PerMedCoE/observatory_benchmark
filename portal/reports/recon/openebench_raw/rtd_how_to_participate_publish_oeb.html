@@ -1,0 +1,245 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publish your data to OpenEBench &mdash; OpenEBench 2021 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/opeb_documentation.css?v=5b8af5e2" />
+
+  
+      <script src="../../_static/documentation_options.js?v=37e646e6"></script>
+      <script src="../../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../_static/js/expand_tabs.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="Publish your data to EUDAT" href="publish_eudat.html" />
+    <link rel="prev" title="Evaluate your tool" href="evaluate_tool.html" /> 
+<script async type="text/javascript" src="/_/static/javascript/readthedocs-addons.js"></script><meta name="readthedocs-project-slug" content="openebench" /><meta name="readthedocs-version-slug" content="latest" /><meta name="readthedocs-resolver-filename" content="/how_to/participate/publish_oeb.html" /><meta name="readthedocs-http-status" content="200" /></head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Introduction</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1_overview.html">Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2_perspectives.html">Benchmarking Perspectives</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3_background.html">Background</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">OpenEBench General Concepts</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../concepts/1_scientific_benchmarking.html">Community-driven Scientific Benchmarking</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../concepts/2_software_quality_metrics.html">Assessment of Research Software Quality</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../concepts/3_platform.html">Platforms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../concepts/4_user_roles.html">User Roles</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Technical References</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../technical_references/1_scientific_data_model.html">Scientific Benchmarking Data Model</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../technical_references/2_scientific_datasets.html">Scientific Benchmarking Datasets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../technical_references/3_software_metrics.html">Software Metrics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../technical_references/4_benchmarking_workflows.html">Benchmarking Workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../technical_references/5_web_components.html">Web Components</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../technical_references/6_oeb_apis.html">OpenEBench APIs</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../technical_references/7_authentication_and_authorization.html">Authentication and Authorization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../technical_references/8_source_code_repositories.html">Source Code Repositories</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">How to</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../1_explore_results.html">Explore Benchmarking Results</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../2_explore_monitoring_data.html">Explore Tools Monitoring Data</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../3_participate.html">Participate in Benchmarking Events</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="evaluate_tool.html">Evaluate your tool</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Publish your data to OpenEBench</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#using-the-research-environment">Using the Research Environment</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#what-benchmkarking-data-can-be-published">What benchmkarking data can be published?</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#why-should-i-publish-data-to-openebench">Why should I publish data to OpenEBench?</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#who-is-allowed-to-do">Who is allowed to do?</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#how-do-i-publish-data-to-openebench">How do I publish data to OpenEBench?</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#administration-how-to-manage-user-publication-requests">Administration: How to manage user publication requests?</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#using-the-rest-api">Using the REST API</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="publish_eudat.html">Publish your data to EUDAT</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../4_manage_events.html">Organize Benchmarking Events</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../5_users_accounts.html">Manage User Accounts and Roles</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Glossary</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../glossary/glossary.html">Glossary</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Legal Framework</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../legal/considerations.html">Legal Framework</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../legal/notice.html">Legal Notice</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../legal/tou.html">Terms of Use</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">OpenEBench</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../3_participate.html">Participate in Benchmarking Events</a></li>
+      <li class="breadcrumb-item active">Publish your data to OpenEBench</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../../_sources/how_to/participate/publish_oeb.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="publish-your-data-to-openebench">
+<h1>Publish your data to OpenEBench<a class="headerlink" href="#publish-your-data-to-openebench" title="Link to this heading">¶</a></h1>
+<p>OpenEBench community managers and participants can upload the results of their benchmarking events to find them publicly available at the OpenEBench portal. The publication process is available online through the Virtual Research Environment, upon the organizator’s event approval. Community managers can also push the data in a programmatic way using the corresponding REST API. Find more details below.</p>
+<img alt="../../_images/UntitledDiagram1.drawio.png" src="../../_images/UntitledDiagram1.drawio.png" />
+<section id="using-the-research-environment">
+<h2>Using the Research Environment<a class="headerlink" href="#using-the-research-environment" title="Link to this heading">¶</a></h2>
+<p>As seen in the Figure below, user execute the benchmarking workflow in the Virtual Research Enviroment. All user files, input and outputs datasets of the workflow are private for user.
+Then user can decide if they want to publish the datasets to OpenEBench. Only afterwards, the possiblity to publish the datasets to remote repository EUDAT will be allowed.</p>
+<img alt="../../_images/OpenEBenchEOSC-SynergyDEMO.png" src="../../_images/OpenEBenchEOSC-SynergyDEMO.png" />
+<section id="what-benchmkarking-data-can-be-published">
+<span id="rst-data-to-be-published"></span><h3>What benchmkarking data can be published?<a class="headerlink" href="#what-benchmkarking-data-can-be-published" title="Link to this heading">¶</a></h3>
+<p>To publish data to OpenEBench portal, two types of datasets are allowed:</p>
+<ul class="simple">
+<li><p><strong>Participant dataset</strong>: Produced by participants with their tool from a specific input data.</p></li>
+<li><p><strong>Participant Assessments dataset</strong>: It includes participant data and assessment data. Generated once a benchmarking worflow has been successfully executed.</p></li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>For more details, see the <a class="reference external" href="https://openebench.readthedocs.io/en/latest/technical_references/2_scientific_datasets.html#datasets-types-and-cross-references">Scientific datasets</a> reference.</p>
+</div>
+<p>In order to publish in OpenEBench, these datasets must belong to an active benchmaking event, it means that a benchmarking workflow in VRE must have been executed. More info: <a class="reference external" href="https://openebench.readthedocs.io/en/latest/how_to/participate/evaluate_tool.html">Evaluate your tool</a>.</p>
+<p>As the process to publish includes to associate the data to a registered OpenEBench tool, participant tool must be registered in OpenEBench first in order to asign an OpenEBench id for the participant tool. More info: <a class="reference external" href="https://openebench.readthedocs.io/en/latest/how_to/participate/register_tool.html">Register your tool</a>.</p>
+</section>
+<section id="why-should-i-publish-data-to-openebench">
+<h3>Why should I publish data to OpenEBench?<a class="headerlink" href="#why-should-i-publish-data-to-openebench" title="Link to this heading">¶</a></h3>
+<p>As metion before, OpenEBench is the benchmarking and technical monitoring platform for bioinformatics tools, web servers and workflows. Publishing data from the  benchmarking workflows implies:</p>
+<ul class="simple">
+<li><p>Data will become publicly available on the OpenEBench data portal.</p></li>
+<li><p>Data will receive a unique OpenEBench identifier. This allow user to afterwards refrencee that data in publications or publish it to a remote repository, B2SHARE. More info: <a class="reference external" href="https://openebench.readthedocs.io/en/latest/how_to/participate/publish_eudat.html">Register your tool</a>.</p></li>
+<li><p>Data will be stored on the internal OpenEBecnh datastore (not persistent)</p></li>
+</ul>
+</section>
+<section id="who-is-allowed-to-do">
+<h3>Who is allowed to do?<a class="headerlink" href="#who-is-allowed-to-do" title="Link to this heading">¶</a></h3>
+<p>Any user with a minimum role contributor can request to publish their files in OpenEBench.</p>
+<p>To request an upgrade role, please see the section: <a class="reference external" href="https://openebench.readthedocs.io/en/latest/how_to/5_users_accounts.html#request-a-role-upgrade">Request a role upgrade</a>.</p>
+</section>
+<section id="how-do-i-publish-data-to-openebench">
+<h3>How do I publish data to OpenEBench?<a class="headerlink" href="#how-do-i-publish-data-to-openebench" title="Link to this heading">¶</a></h3>
+<p>Log into the <a class="reference external" href="http://openebench.bsc.es/vre">Virtual Research Environment (VRE)</a> and go to <strong>Publish/OEB/New Request</strong> tab:</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>More info: <a class="reference external" href="https://openebench.readthedocs.io/en/latest/concepts/3_platform.html">Virtual Research Enviroment</a>.</p>
+</div>
+<img alt="../../_images/VRE_publishOEB.png" src="../../_images/VRE_publishOEB.png" />
+<p>It appears the list of files available to publish from user workspace. Select which file/s to publish.</p>
+<img alt="../../_images/Screenshotfrom2021-10-0116-08-39.png" src="../../_images/Screenshotfrom2021-10-0116-08-39.png" />
+<p>Complete the form with the information of each dataset. You will be asked for your tool used to compute the participant data. It has to be registered in OpenEBench. Also any contact to introduce have to be in OpenEBench.</p>
+<img alt="../../_images/Screenshotfrom2021-10-0116-10-01.png" src="../../_images/Screenshotfrom2021-10-0116-10-01.png" />
+<p>A summary of the form is showed. Click submit to request to publish these data. Message with successfully request should appear.</p>
+<img alt="../../_images/Screenshotfrom2021-10-0116-10-35.png" src="../../_images/Screenshotfrom2021-10-0116-10-35.png" />
+<p>Once the request is sent, you can follow and manage it in <strong>Publish/OEB/Manage Request</strong>. In actions column, you can cancel it.
+The request can be cancelled only when it is in pending approval status.</p>
+<img alt="../../_images/Screenshotfrom2021-10-0116-11-08.png" src="../../_images/Screenshotfrom2021-10-0116-11-08.png" />
+<p>Once approved, the data will be publicly available in the <a class="reference external" href="http://openebench.bsc.es">OpenEBench</a>.</p>
+<img alt="../../_images/image22.png" src="../../_images/image22.png" />
+</section>
+<section id="administration-how-to-manage-user-publication-requests">
+<h3>Administration: How to manage user publication requests?<a class="headerlink" href="#administration-how-to-manage-user-publication-requests" title="Link to this heading">¶</a></h3>
+<p>Benchmarking event managers receive users petitions to publish their data results to benchmarking events.
+Notifications and emails are sent to alert manager that new requests are pending to be approved.
+To approve/deny these requests, managers should go to “Manage requests” on their Virtual Research Enviroment and a second table with all requests received is displayed. They can download participants datasets, see their results and manage the request from there.</p>
+<img alt="../../_images/adminRequests.png" src="../../_images/adminRequests.png" />
+<section id="id2">
+<h4><a class="headerlink" href="#id2" title="Link to this heading">¶</a></h4>
+<p></p>
+</section>
+</section>
+</section>
+<section id="using-the-rest-api">
+<h2>Using the REST API<a class="headerlink" href="#using-the-rest-api" title="Link to this heading">¶</a></h2>
+<p>OpenEBench Community Managers can upload the results from their full benchmarking event to the platform by using one of the scientific APIs
+(<a class="reference external" href="https://openebench.bsc.es/api/scientific/">https://openebench.bsc.es/api/scientific/</a>) . In order to do that they have to:</p>
+<ol class="arabic simple">
+<li><p>Covert their full experiment to the official <a class="reference external" href="https://openebench.readthedocs.io/en/latest/technical_references/1_scientific_data_model.html">Benchmarking Data Model</a> - datasets, tools, challenges… Please contact the OpenEBench team if you need any help in adapting your benchmarking process to the data model concepts.</p></li>
+<li><p>Validate the full set of generated JSON objects against the official <a class="reference external" href="https://openebench.readthedocs.io/en/latest/technical_references/1_scientific_data_model.html">Benchmarking Data Model</a>  using this <a class="reference external" href="https://github.com/inab/extended-json-schema-validators">JSON Schema validator</a>.</p></li>
+<li><p>Register the community and manager contact (if not already done) - now this is done by OEB managers with the community and main contact objects. New managers will be assigned an username and password.</p></li>
+<li><p>Merge the set of JSON objects into a single array. In Linux systems, executing the following command in the root directory that contains all files does the trick : <cite>jq -s . $(find . -type f -name “*.json”) &gt; your_file_name.json</cite> (jq library needs to be installed).</p></li>
+<li><p>Upload the array of JSON objects to the temporary database (using the assigned username and password) with the following command : <cite>curl -X POST -u &lt;user&gt;:&lt;passwd&gt; -H “Content-Type: application/json” https://openebench.bsc.es/api/scientific/sandbox/?community_id=OEBC002 -d &#64;your_file_name.json</cite></p></li>
+<li><p><cite>curl -X POST -u &lt;user&gt;:&lt;passwd&gt; https://openebench.bsc.es/api/scientific/execute/migrate?dryrun=false</cite></p></li>
+<li><p>Data is ready to be visualized in <a class="reference external" href="https://openebench.bsc.es/">OpenEBench</a>.</p></li>
+</ol>
+<img alt="../../_images/image8.png" src="../../_images/image8.png" />
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="evaluate_tool.html" class="btn btn-neutral float-left" title="Evaluate your tool" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="publish_eudat.html" class="btn btn-neutral float-right" title="Publish your data to EUDAT" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2021, OpenEBench Team.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

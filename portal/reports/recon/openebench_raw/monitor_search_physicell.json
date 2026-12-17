@@ -1,0 +1,509 @@
+[
+  {
+    "@timestamp": "2026-11-26T23:54:49.964396668Z",
+    "alt_ids": [],
+    "contacts": [],
+    "credits": [],
+    "description": "PhysiCell is a physics-based cell simulator.",
+    "name": "PhysiCell",
+    "publications": [],
+    "repositories": [],
+    "tags": [
+      "PerMedCoE"
+    ],
+    "web": {
+      "homepage": "http://physicell.mathcancer.org"
+    },
+    "languages": [],
+    "os": [],
+    "confidence": "ultimate",
+    "validated": 1,
+    "@id": "https://openebench.bsc.es/monitor/tool/physicell",
+    "@nmsp": "openebench",
+    "@type": null,
+    "@label": "physicell",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-26T23:54:50.016730600Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "cost": "Free of charge",
+    "credits": [
+      {
+        "name": "Jonathan Ozik",
+        "type": "Person"
+      }
+    ],
+    "description": "PhysiCell is a physics-based cell simulator.",
+    "documentation": {
+      "doc_links": [],
+      "manual": "http://www.mathcancer.org/blog/physicell-tutorials/"
+    },
+    "languages": [
+      "C++"
+    ],
+    "license": "BSD-3-Clause",
+    "name": "PhysiCell",
+    "os": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "publications": [
+      {
+        "doi": "10.1371/journal.pcbi.1005991",
+        "pmcid": "PMC5841829",
+        "pmid": "29474446"
+      },
+      {
+        "doi": "10.1039/c9me00036d",
+        "pmcid": "PMC6690424",
+        "pmid": "31497314"
+      }
+    ],
+    "repositories": [],
+    "semantics": {
+      "inputs": [],
+      "operations": [
+        "http://edamontology.org/operation_2476"
+      ],
+      "outputs": [],
+      "topics": [
+        "http://edamontology.org/topic_3400",
+        "http://edamontology.org/topic_3316",
+        "http://edamontology.org/topic_0602",
+        "http://edamontology.org/topic_2259"
+      ]
+    },
+    "tags": [
+      "PerMedCoE"
+    ],
+    "validated": 1,
+    "web": {
+      "homepage": "http://physicell.mathcancer.org"
+    },
+    "xid": "PhysiCell",
+    "@id": "https://openebench.bsc.es/monitor/tool/biotools:physicell/undefined/physicell.mathcancer.org",
+    "@nmsp": "biotools",
+    "@type": "undefined",
+    "@label": "physicell",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-26T23:22:48.304946754Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [],
+    "description": "PhysiCell Studio is a graphical tool designed to simplify the creation and modification of multicellular models using the PhysiCell framework. It provides a GUI for editing XML model definitions, facilitating the creation, deletion, and simulation of cell types and substrates, and allowing users to view results interactively.",
+    "languages": [],
+    "name": "PhysiCell Studio",
+    "os": [],
+    "publications": [],
+    "repositories": [],
+    "tags": [],
+    "validated": 0,
+    "web": {
+      "homepage": "http://nanohub.org/tools/pcstudio"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/physicell_studio",
+    "@nmsp": "openebench",
+    "@type": null,
+    "@label": "physicell_studio",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-26T23:22:48.361334301Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [
+      {
+        "email": "macklinp@iu.edu",
+        "name": "Paul Macklin",
+        "type": "Person"
+      }
+    ],
+    "description": "PhysiCell Studio is a graphical tool designed to simplify the creation and modification of multicellular models using the PhysiCell framework. It provides a GUI for editing XML model definitions, facilitating the creation, deletion, and simulation of cell types and substrates, and allowing users to view results interactively.",
+    "languages": [],
+    "name": "PhysiCell Studio",
+    "os": [],
+    "publications": [
+      {
+        "doi": "10.46471/GIGABYTE.128",
+        "pmcid": "PMC11211762",
+        "pmid": "38948511"
+      }
+    ],
+    "repositories": [],
+    "semantics": {
+      "inputs": [],
+      "operations": [
+        "http://edamontology.org/operation_2426",
+        "http://edamontology.org/operation_0337"
+      ],
+      "outputs": [],
+      "topics": [
+        "http://edamontology.org/topic_0625",
+        "http://edamontology.org/topic_0749",
+        "http://edamontology.org/topic_2229"
+      ]
+    },
+    "tags": [],
+    "validated": 0,
+    "web": {
+      "homepage": "http://nanohub.org/tools/pcstudio"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/biotools:physicell_studio/undefined/nanohub.org",
+    "@nmsp": "biotools",
+    "@type": "undefined",
+    "@label": "physicell_studio",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-27T00:02:50.168368950Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [],
+    "description": "PhysiCell-X is the distributed-shared parallel version of PhysiCell (http://physicell.org). PhysiCell is a open-source,\nmulti-physics, multi-scale, agent-based simulator for biological systems. It provides both the stage\n(micro-environment) and actors (cells or agents) for simulation.",
+    "languages": [],
+    "name": "PhysiCell-X",
+    "os": [],
+    "publications": [],
+    "repositories": [],
+    "tags": [
+      "PerMedCoE"
+    ],
+    "validated": 0,
+    "web": {
+      "homepage": "https://gitlab.bsc.es/gsaxena/physicell_x"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/physicell-x",
+    "@nmsp": "openebench",
+    "@type": null,
+    "@label": "physicell-x",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2023-05-04T01:58:51.124297Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [],
+    "description": "PhysiCell-X is the distributed-shared parallel version of PhysiCell (http://physicell.org). PhysiCell is a open-source,\nmulti-physics, multi-scale, agent-based simulator for biological systems. It provides both the stage\n(micro-environment) and actors (cells or agents) for simulation.",
+    "languages": [
+      "C++"
+    ],
+    "license": "BSD-3-Clause",
+    "maturity": "Emerging",
+    "name": "PhysiCell-X",
+    "os": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "publications": [],
+    "repositories": [],
+    "semantics": {
+      "inputs": [],
+      "operations": [],
+      "outputs": [],
+      "topics": []
+    },
+    "tags": [
+      "PerMedCoE"
+    ],
+    "validated": 0,
+    "web": {
+      "homepage": "https://gitlab.bsc.es/gsaxena/physicell_x"
+    },
+    "deprecated": true,
+    "@id": "https://openebench.bsc.es/monitor/tool/biotools:physicell-x/undefined/gitlab.bsc.es",
+    "@nmsp": "biotools",
+    "@type": "undefined",
+    "@label": "physicell-x",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-27T00:02:50.244360052Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "cost": "Free of charge",
+    "credits": [],
+    "description": "PhysiCell-X is the distributed-shared parallel version of PhysiCell (http://physicell.org). PhysiCell is a open-source,\nmulti-physics, multi-scale, agent-based simulator for biological systems. It provides both the stage\n(micro-environment) and actors (cells or agents) for simulation.",
+    "documentation": {
+      "doc_links": [],
+      "manual": "https://gitlab.bsc.es/gsaxena/physicell_x/-/blob/master/documentation/PhysiCell-X_UserGuide.pdf"
+    },
+    "languages": [
+      "C++"
+    ],
+    "license": "BSD-3-Clause",
+    "maturity": "Emerging",
+    "name": "PhysiCell-X",
+    "os": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "publications": [],
+    "repositories": [],
+    "semantics": {
+      "inputs": [],
+      "operations": [],
+      "outputs": [],
+      "topics": []
+    },
+    "tags": [
+      "PerMedCoE"
+    ],
+    "validated": 0,
+    "web": {
+      "homepage": "https://gitlab.bsc.es/gsaxena/physicell_x"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/biotools:physicell-x/app/gitlab.bsc.es",
+    "@nmsp": "biotools",
+    "@type": "app",
+    "@label": "physicell-x",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-27T00:02:57.907240510Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [],
+    "description": "A pharmacokinetics and pharmacodynamics module for PhysiCell.",
+    "languages": [],
+    "name": "PhysiPKPD",
+    "os": [],
+    "publications": [],
+    "repositories": [],
+    "tags": [],
+    "validated": 0,
+    "web": {
+      "homepage": "https://github.com/drbergman/PhysiPKPD"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/physipkpd",
+    "@nmsp": "openebench",
+    "@type": null,
+    "@label": "physipkpd",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-27T00:02:57.985476865Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "cost": "Free of charge",
+    "credits": [
+      {
+        "email": "bergmand@umich.edu",
+        "name": "Daniel Bergman",
+        "type": "Person"
+      },
+      {
+        "name": "Lauren Marazzi"
+      },
+      {
+        "name": "Jialun Li"
+      },
+      {
+        "name": "Tarunendu Mapder"
+      }
+    ],
+    "description": "A pharmacokinetics and pharmacodynamics module for PhysiCell.",
+    "languages": [
+      "C++"
+    ],
+    "license": "MIT",
+    "name": "PhysiPKPD",
+    "os": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "publications": [
+      {
+        "doi": "10.46471/gigabyte.72",
+        "pmcid": "PMC10027063",
+        "pmid": "36950142"
+      }
+    ],
+    "repositories": [],
+    "semantics": {
+      "inputs": [],
+      "operations": [
+        "http://edamontology.org/operation_2426",
+        "http://edamontology.org/operation_3096"
+      ],
+      "outputs": [],
+      "topics": [
+        "http://edamontology.org/topic_3375",
+        "http://edamontology.org/topic_2229",
+        "http://edamontology.org/topic_3315",
+        "http://edamontology.org/topic_3307"
+      ]
+    },
+    "tags": [],
+    "validated": 0,
+    "web": {
+      "homepage": "https://github.com/drbergman/PhysiPKPD"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/biotools:physipkpd/plugin/github.com",
+    "@nmsp": "biotools",
+    "@type": "plugin",
+    "@label": "physipkpd",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-27T01:22:45.017947319Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [],
+    "description": "physicell data loader (pcdl) provides a platform independent, python3 based, pip installable interface to transform output, generated with the PhysiCell agent based modeling framework, into standard formats.",
+    "languages": [],
+    "name": "pcdl",
+    "os": [],
+    "publications": [],
+    "repositories": [],
+    "tags": [],
+    "web": {
+      "homepage": "https://github.com/elmbeech/physicelldataloader"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/pcdl",
+    "@nmsp": "openebench",
+    "@type": null,
+    "@label": "pcdl",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-27T01:22:35.382363267Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [],
+    "ctime": 1748814058050,
+    "description": "physicell data loader (pcdl) provides a platform independent, python3 based, pip installable interface to transform output, generated with the PhysiCell agent based modeling framework, into standard formats.",
+    "distributions": {
+      "binaries": [],
+      "binary_packages": [
+        "https://anaconda.org/bioconda/pcdl/3.3.7/download/noarch/pcdl-3.3.7-pyhdfd78af_0.tar.bz2"
+      ],
+      "containers": [],
+      "source_packages": [],
+      "sourcecode": [
+        "https://pypi.org/packages/source/p/pcdl/pcdl-3.3.7.tar.gz"
+      ],
+      "vm_images": [],
+      "vre": []
+    },
+    "languages": [],
+    "license": "BSD-3-Clause",
+    "name": "pcdl",
+    "os": [],
+    "publications": [],
+    "repositories": [],
+    "tags": [],
+    "web": {
+      "homepage": "https://github.com/elmbeech/physicelldataloader"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/bioconda:pcdl:3.3.7/cmd/github.com",
+    "@nmsp": "bioconda",
+    "@type": "cmd",
+    "@label": "pcdl",
+    "@version": "3.3.7",
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-27T01:22:34.359127801Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [],
+    "ctime": 1747613942863,
+    "description": "physicell data loader (pcdl) provides a platform independent, python3 based, pip installable interface to transform output, generated with the PhysiCell agent based modeling framework, into standard formats.",
+    "distributions": {
+      "binaries": [],
+      "binary_packages": [
+        "https://anaconda.org/bioconda/pcdl/3.3.6/download/noarch/pcdl-3.3.6-pyhdfd78af_0.tar.bz2"
+      ],
+      "containers": [],
+      "source_packages": [],
+      "sourcecode": [
+        "https://pypi.org/packages/source/p/pcdl/pcdl-3.3.6.tar.gz"
+      ],
+      "vm_images": [],
+      "vre": []
+    },
+    "languages": [],
+    "license": "BSD-3-Clause",
+    "name": "pcdl",
+    "os": [],
+    "publications": [],
+    "repositories": [],
+    "tags": [],
+    "web": {
+      "homepage": "https://github.com/elmbeech/physicelldataloader"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/bioconda:pcdl:3.3.6/cmd/github.com",
+    "@nmsp": "bioconda",
+    "@type": "cmd",
+    "@label": "pcdl",
+    "@version": "3.3.6",
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-27T01:22:45.104558243Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [],
+    "ctime": 1753305851613,
+    "description": "physicell data loader (pcdl) provides a platform independent, python3 based, pip installable interface to transform output, generated with the PhysiCell agent based modeling framework, into standard formats.",
+    "distributions": {
+      "binaries": [],
+      "binary_packages": [
+        "https://anaconda.org/bioconda/pcdl/3.3.8/download/noarch/pcdl-3.3.8-pyhdfd78af_0.tar.bz2"
+      ],
+      "containers": [],
+      "source_packages": [],
+      "sourcecode": [
+        "https://pypi.org/packages/source/p/pcdl/pcdl-3.3.8.tar.gz"
+      ],
+      "vm_images": [],
+      "vre": []
+    },
+    "languages": [],
+    "license": "BSD-3-Clause",
+    "name": "pcdl",
+    "os": [],
+    "publications": [],
+    "repositories": [],
+    "tags": [],
+    "web": {
+      "homepage": "https://github.com/elmbeech/physicelldataloader"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/bioconda:pcdl:3.3.8/cmd/github.com",
+    "@nmsp": "bioconda",
+    "@type": "cmd",
+    "@label": "pcdl",
+    "@version": "3.3.8",
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]

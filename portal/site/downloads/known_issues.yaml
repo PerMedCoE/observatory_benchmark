@@ -1,0 +1,176 @@
+# Known issues shown on the portal. Status at the commit recorded by collect.py.
+#
+#   id        stable identifier, referenced from results_long.csv (column known_issue_ids)
+#   test      test_id, or "all"
+#   tools     tools concerned ([] = none in particular)
+#   affects   value (a number in results_long.csv), figure (a manuscript or supplementary
+#             figure produced by a notebook), documentation, provenance (link between a stored
+#             result and its source or settings)
+#   state     open, fixed (kept for transparency, with the fixing commit), to confirm
+#   evidence  file:line or notebook cell (cells counted from 0)
+#   text      neutral description, British English
+#
+# Rows of results_long.csv get status "known issue" only for open or to-confirm issues whose
+# "affects" includes "value". Other issues are listed on the test page but leave the numbers
+# marked "ok".
+
+issues:
+  - id: KI-01
+    test: mechanics_common_extended_hertz
+    tools: []
+    affects: [figure]
+    state: fixed
+    evidence: "ResultAnalysis/mechanics_pushing_extended_hertz.ipynb cell 8 (R1 = R2 = 5e-6, factor 2); commits 3cbee7c21 and 5f1020f29"
+    text: >-
+      The reference curve of Figure 3E used a cell radius of 1 um and omitted the factor 2 for
+      two moving cells. Fixed in the notebook cell that produces the manuscript figure.
+  - id: KI-02
+    test: mechanics_common_extended_hertz
+    tools: []
+    affects: [figure]
+    state: open
+    evidence: "ResultAnalysis/mechanics_pushing_extended_hertz.ipynb cell 9: args=(drag/2,)"
+    text: >-
+      A supplementary plot (SuppMat/SuppMatPlots/mechanics_pushing_extended_hertz/
+      mechanics_pushing_extended_hertz_drag_1.png) still halves the drag although the ODE
+      already contains the factor 2, so its reference curve uses an effective factor of 4.
+      The manuscript figure (cell 13) and the portal are not affected.
+  - id: KI-03
+    test: diffusion_uptake
+    tools: [CompuTiX]
+    affects: [figure]
+    state: open
+    evidence: "ResultAnalysis/diffusion_uptake_tools_comparison.ipynb cell 7 (pattern fixed in dbb91bd60), cell 10 (exact-time merge), cell 23 (coverage)"
+    text: >-
+      CompuTiX was missing from Figure 2C because of a file-name pattern; the pattern is fixed.
+      The notebook still matches tool and analytical times by exact equality, which keeps 77 of
+      the 100 CompuTiX samples, so its mean relative errors (0.047184 % average, 3.840559 %
+      centre) differ from those of the summary script (nearest analytical sample, all samples).
+      The portal uses the summary script.
+  - id: KI-04
+    test: cell_cycle
+    tools: [CompuTiX]
+    affects: [figure]
+    state: fixed
+    evidence: "ResultAnalysis/fixed_cell_cycle_comparison.ipynb cells 4 and 8; commit 6aa51a389"
+    text: >-
+      The CompuTiX curve of Figure 4B plotted the reference data instead of
+      CompuTiX/fixed_cell_cycle/results/cell_volume.yaml. Fixed; the comment in
+      meta_test/table1_summary.py (lines 552 and 575) still describes the old behaviour.
+  - id: KI-05
+    test: monolayer
+    tools: [BioDynaMo]
+    affects: [figure]
+    state: fixed
+    evidence: "ResultAnalysis/monolayer_comparison.ipynb cell 10; commits d2093f516 and 3cbee7c21"
+    text: >-
+      The BioDynaMo series of Figure 5 used the extent of the uniform grid (env_dims) instead of
+      the extent of the cell centres (tumor_diameter). Fixed. The experimental series is still
+      typed into the notebook (cell 6); the values equal those of the Brú et al. data file.
+  - id: KI-06
+    test: all
+    tools: []
+    affects: [documentation]
+    state: open
+    evidence: "saved outputs of all seven ResultAnalysis notebooks; monolayer_comparison.ipynb cells 2, 4 and 12"
+    text: >-
+      No notebook code uses an absolute path, but the saved outputs of all seven notebooks
+      contain paths to personal folders, and one saved output shows figures exported outside
+      the repository. Clearing the outputs before release would remove them.
+  - id: KI-07
+    test: mechanics_external_impulse
+    tools: [Chaste]
+    affects: [value, documentation]
+    state: to confirm
+    evidence: "Chaste/MechanicsWithFriction/code_scripts/test/TestCellMovementWithFriction.hpp:67 and :91; meta_test/table1_summary.py:83"
+    text: >-
+      The Chaste output files have no header and the folder has no README. The source states
+      1 length unit = 1 um and time in seconds (line 67), but line 91 refers to units per hour.
+      The summary script reads um and s, citing confirmation by the Chaste team.
+  - id: KI-08
+    test: mechanics_builtin_pushing
+    tools: [Chaste]
+    affects: [value, provenance]
+    state: to confirm
+    evidence: "Chaste/mechanics_pushing/results/results.viznodelocations; meta_test/table1_summary.py:464"
+    text: >-
+      The length and time units of the Chaste built-in contact run are not declared and no
+      source code is stored. The summary script assumes 10 um per length unit and time in
+      hours, as in other Chaste tests.
+  - id: KI-09
+    test: mechanics_common_extended_hertz
+    tools: [PhysiCell]
+    affects: [value, provenance]
+    state: open
+    evidence: "PhysiCell/results/mechanics_pushing_extended_hertz/drag_*/; settings diff in commit 3a26f3bdf versus a97e4bbfe"
+    text: >-
+      The PhysiCell export CSVs combine two runs: outputs 0 to 1000 (to 100 min) with
+      adhesion_density 1e5 /m2 and outputs 1001 to 3000 (100 to 300 min) with 10e5 /m2. Values
+      computed over the whole series span both settings.
+  - id: KI-10
+    test: mechanics_common_extended_hertz
+    tools: [BioDynaMo, CompuTiX, TiSim]
+    affects: [value]
+    state: to confirm
+    evidence: "CompuTiX/overlap_relaxation/src/main.cpp:370; Biodynamo/mechanics_hertz_relaxation/code_scripts/src/sim_param.h:41-51; Tisim/README.md:22; meta_test/table1_summary.py:371"
+    text: >-
+      The adhesion energy density is not the same in every tool: the reference ODE uses
+      8.56e-15 J/m2 (as Chaste and PhysiCell), CompuTiX uses 4.28e-15 J/m2, BioDynaMo uses a
+      value equivalent to 8.28e-15 J/m2 (300 K instead of 310 K), and TiSim does not declare it.
+      The CompuTiX runs also end at about 5940 to 5990 s instead of 3 h.
+  - id: KI-11
+    test: mechanics_common_extended_hertz
+    tools: [Chaste]
+    affects: [provenance]
+    state: to confirm
+    evidence: "Chaste/HertzCellRelaxation/results/node_locations.dat; Chaste/CellRelaxation/code_scripts/test/TestCellsRelaxation.hpp:76-79; meta_test/table1_summary.py:412"
+    text: >-
+      The Chaste Hertz and linear-spring test sources are stored in each other's folders. The
+      stored result (to 18000 s, every 300 s, one file) does not match the source (to 10800 s,
+      every 30 s, three drags); reading it as the 1 N s/m run is an assumption.
+  - id: KI-12
+    test: diffusion_decay
+    tools: [Chaste]
+    affects: [provenance]
+    state: to confirm
+    evidence: "Chaste/DiffusionNoCells/code_scripts/test/TestDiffusionSimple3d.hpp:74"
+    text: >-
+      The stored Chaste decay source sets hasCells = true, so as stored it would run the case
+      with cells. The stored results follow the decay solution.
+  - id: KI-13
+    test: monolayer
+    tools: [Chaste]
+    affects: [provenance]
+    state: to confirm
+    evidence: "Chaste/MonolayerUseCase/code_scripts/test/Test2DMonolayerWithoutDiffusion.hpp:134,155; Chaste/MonolayerUseCase/monolayer_readme.txt:1"
+    text: >-
+      The stored Chaste monolayer run (336 to 648 h, starting from 9124 cells) does not match
+      the stored source (one cell, to 552 h); the readme describes it as chosen to match the data.
+  - id: KI-14
+    test: diffusion_decay
+    tools: [BioDynaMo]
+    affects: [documentation]
+    state: open
+    evidence: "Biodynamo/diffusion_decay_test/README_new_diffusion.txt:7; ResultAnalysis/README.md:56; meta_test/table1_summary.py:38-40"
+    text: >-
+      The BioDynaMo diffusion time column is in minutes, as the tool README states. Three other
+      documents (ResultAnalysis/README.md, the uptake notebook text and the header of the
+      summary script) say seconds. The values are read correctly as minutes.
+  - id: KI-15
+    test: mechanics_builtin_pushing
+    tools: [BioDynaMo]
+    affects: [provenance]
+    state: open
+    evidence: "Biodynamo/mechanics_pushing/code_scripts/src/unit-test-mechanics-two-cells.h:57-59; meta_test/table1_summary.py:455"
+    text: >-
+      The source places the cells at -15 and 15 um (30 um apart), but the archived run starts at
+      28 um. The last stored sample is step 99 at a time step of 0.1 min.
+  - id: KI-16
+    test: diffusion_uptake
+    tools: [PhysiCell]
+    affects: [provenance]
+    state: open
+    evidence: "PhysiCell/results/diffusion_uptake/size_20_uptake/PhysiCell_settings_20_uptake.xml:234; size_40_uptake/PhysiCell_settings_40_uptake.xml:233"
+    text: >-
+      The PhysiCell uptake settings for dx = 20 and 40 um name sink files (cells_20.csv,
+      cells_40.csv) that are not in the repository.

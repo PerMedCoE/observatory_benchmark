@@ -1,0 +1,15 @@
+{
+ "_id": "PerMedCoE:CBM2026",
+ "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/BenchmarkingEvent",
+ "name": "Benchmark of off-lattice centre-based models (CBMs): unit tests and monolayer growth use case",
+ "community_id": "OEBC009",
+ "bench_contact_ids": [
+  "Thaleia.Ntiniakou"
+ ],
+ "is_automated": false,
+ "dates": {
+  "creation": "2026-11-30T11:52:42Z",
+  "modification": "2026-11-30T11:52:42Z"
+ },
+ "url": "https://github.com/PerMedCoE/observatory_benchmark"
+}

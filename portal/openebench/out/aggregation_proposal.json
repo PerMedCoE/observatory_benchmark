@@ -1,0 +1,4996 @@
+[
+ {
+  "_id": "PerMedCoE:CBM2026_diffusion_decay_agg_average_conc_end+average_conc_end_dev+centre_conc_end+centre_conc_end_dev+average_mean_rel_error+average_max_rel_error+centre_mean_rel_error+t_steady_average+t_steady_average_dev+t_steady_centre+t_steady_centre_dev",
+  "community_id": "OEBC009",
+  "challenge_ids": [
+   "diffusion_decay"
+  ],
+  "type": "aggregation",
+  "datalink": {
+   "inline_data": {
+    "series_type": "aggregation-data-series",
+    "challenge_participants": [
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "average_conc_end",
+      "values": [
+       8.88126
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "average_conc_end",
+      "values": [
+       7.93993
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "average_conc_end",
+      "values": [
+       7.40287
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "average_conc_end",
+      "values": [
+       7.12957
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "average_conc_end",
+      "values": [
+       8.265294
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "average_conc_end",
+      "values": [
+       7.61261431
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "average_conc_end",
+      "values": [
+       7.24484987
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "average_conc_end",
+      "values": [
+       7.0536501
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "values": [
+       5.21054263637893
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "values": [
+       6.030726772280093
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "values": [
+       6.445018492551624
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "values": [
+       6.648327912694115
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "average_conc_end",
+      "values": [
+       8.866966328810115
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "average_conc_end",
+      "values": [
+       7.882971170809431
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "average_conc_end",
+      "values": [
+       7.249020643758324
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "average_conc_end",
+      "values": [
+       6.783674079266081
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "average_conc_end",
+      "values": [
+       8.146018
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "average_conc_end",
+      "values": [
+       7.51186
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "average_conc_end",
+      "values": [
+       7.184208
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       29.501381361497785
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       15.775453360626447
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       7.944355986665988
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       3.959253926092751
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       20.519722468655264
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       11.002725844006692
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       5.640198117510778
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       2.8522339850224703
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       -24.02288988590886
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       -12.063440600891719
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       -6.02247906443626
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       -3.0579390386908996
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       29.292959341447016
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       14.944912756202378
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       5.7010139210179105
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       -1.0843997381147534
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       18.780509025495324
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       9.53358494030548
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       4.7559535450370625
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       4.62227
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       3.46146
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       3.06242
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       2.90369
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       2.67218491
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       2.74850728
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       2.76562136
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       2.77090279
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "values": [
+       2.19985
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "values": [
+       2.44275
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "values": [
+       2.59477
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "values": [
+       2.67767
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       4.592151134516035
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       3.415306730096388
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       2.972596572886283
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       2.727698161098376
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       3.653843
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       3.133252
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       2.9334
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       66.87642373557217
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       24.968049400777897
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       10.561628297403201
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       4.8310468423295045
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       -3.5269118002167934
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       -0.771468228526799
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       -0.15360374500266763
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       0.03707013400333079
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       -20.579477112832954
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       -11.810131471406091
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       -6.3217991354254
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       -3.328885369784041
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       65.78905141220186
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       23.301791791759662
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       7.318760122192176
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       -1.5227335903075239
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       31.913594984214765
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       13.11885467204827
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       5.903658018884647
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       27.83294950656958
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       14.833485423046477
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       7.462603955667026
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       3.7131812931627186
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       19.394529769327427
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       10.404993762418698
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       5.3349937398243314
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       2.6966806618554684
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       22.111705403139737
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       11.180004225663925
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       5.597772934281579
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       2.84596892410777
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       27.649613952203662
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       14.077762628472826
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       5.374034435378471
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.9840491665884203
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       17.620837547335846
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       8.91716298192697
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       4.41843259907918
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       29.501455516208853
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       15.775453360626447
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       7.94443364285796
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       3.959307612810841
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       20.519722468655264
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       11.002725844006692
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       5.640198117510778
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       2.8522339850224703
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       24.022890712939937
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       12.063440713658059
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       6.022479150234489
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       3.0579390386908996
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       29.292959341447016
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       14.944912756202378
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       5.7010139210179105
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       1.0843997381147534
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       18.780509025495324
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       9.53358494030548
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       4.7559535450370625
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       58.47221686016619
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       21.473910997893675
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       9.037578727251976
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       4.111128503621531
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       3.647711907971138
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       0.82391270384097
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       0.19371469326317145
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       0.05080057217127696
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       16.90979765289604
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       9.842297460784042
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       5.302980790853422
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       2.801123489770187
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       57.60445181460383
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       20.153280518494856
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       6.318979773269277
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       1.2472231904422724
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       27.61324211066008
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       11.320534578847838
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       5.028934803032402
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "t_steady_average",
+      "values": [
+       1.84
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "t_steady_average",
+      "values": [
+       1.99
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.093
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.136
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.09
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.16
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.18
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.18
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.6
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.4
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.3
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.3
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "t_steady_average",
+      "values": [
+       1.88
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.05
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.15
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.23
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.016
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.16
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "t_steady_average",
+      "values": [
+       2.16
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.34299999999999975
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.19299999999999984
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.08999999999999986
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.04699999999999971
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.09299999999999997
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.022999999999999687
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.0029999999999996696
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.0029999999999996696
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       0.41700000000000026
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       0.21700000000000008
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       0.11699999999999999
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       0.11699999999999999
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.30299999999999994
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.133
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.03299999999999992
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       0.04700000000000015
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.16699999999999982
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.022999999999999687
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.022999999999999687
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       1.96
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.2
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.327
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.383
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.3
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.4
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.43
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.42
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.8
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.7
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.6
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.5
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.0
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.25
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.39
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.48
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.208
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.352
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.4
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.48
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.23999999999999977
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.11299999999999999
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.05699999999999994
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.14000000000000012
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.040000000000000036
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.009999999999999787
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.020000000000000018
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       0.3599999999999999
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       0.26000000000000023
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       0.16000000000000014
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       0.06000000000000005
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.43999999999999995
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.18999999999999995
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.04999999999999982
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       0.040000000000000036
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.23199999999999976
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.08800000000000008
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.040000000000000036
+      ]
+     }
+    ],
+    "visualization": {
+     "available_metrics": [
+      "average_conc_end",
+      "average_conc_end_dev",
+      "centre_conc_end",
+      "centre_conc_end_dev",
+      "average_mean_rel_error",
+      "average_max_rel_error",
+      "centre_mean_rel_error",
+      "t_steady_average",
+      "t_steady_average_dev",
+      "t_steady_centre",
+      "t_steady_centre_dev"
+     ],
+     "representations": [
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "average_conc_end",
+         "axis": "y",
+         "title": "Average concentration at the last sample"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Average concentration at the last sample",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "average_conc_end_dev",
+         "axis": "y",
+         "title": "Average concentration at the last sample (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Average concentration at the last sample (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "centre_conc_end",
+         "axis": "y",
+         "title": "Centre concentration at the last sample"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Centre concentration at the last sample",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "centre_conc_end_dev",
+         "axis": "y",
+         "title": "Centre concentration at the last sample (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Centre concentration at the last sample (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "average_mean_rel_error",
+         "axis": "y",
+         "title": "Mean relative error of the average concentration over the run"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Mean relative error of the average concentration over the run",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "average_max_rel_error",
+         "axis": "y",
+         "title": "Maximum relative error of the average concentration over the run"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Maximum relative error of the average concentration over the run",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "centre_mean_rel_error",
+         "axis": "y",
+         "title": "Mean relative error of the centre concentration over the run"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Mean relative error of the centre concentration over the run",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_steady_average",
+         "axis": "y",
+         "title": "Time to steady state, average concentration"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time to steady state, average concentration",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_steady_average_dev",
+         "axis": "y",
+         "title": "Time to steady state, average concentration (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time to steady state, average concentration (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_steady_centre",
+         "axis": "y",
+         "title": "Time to steady state, centre concentration"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time to steady state, centre concentration",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_steady_centre_dev",
+         "axis": "y",
+         "title": "Time to steady state, centre concentration (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time to steady state, centre concentration (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_diffusion_uptake_agg_average_conc_end+average_conc_end_dev+centre_conc_end+centre_conc_end_dev+average_mean_rel_error+average_max_rel_error+centre_mean_rel_error+t_steady_average+t_steady_average_dev+t_steady_centre+t_steady_centre_dev",
+  "community_id": "OEBC009",
+  "challenge_ids": [
+   "diffusion_uptake"
+  ],
+  "type": "aggregation",
+  "datalink": {
+   "inline_data": {
+    "series_type": "aggregation-data-series",
+    "challenge_participants": [
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.8655
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.82299
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.80353
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.79338
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.8779287
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.8349247
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.8114357
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.7985802
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.722289737666042
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.757511147280093
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.769129299759445
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.7771327038182
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.863607898859106
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.819356921831304
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.796240047104408
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.778799304063698
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.8399
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.8082
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "average_conc_end",
+      "values": [
+       9.7966
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.835591083889314
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.40109501405239356
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.20219458642793606
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.09845111085819873
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.9626261807442926
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.5230809169404843
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.282999094284742
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.15160261630989935
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       -0.6281745018069721
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       -0.2681753797474722
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       -0.1494258822585465
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       -0.06762284069345889
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.8162528127934964
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.3639621567786647
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.12768383847913872
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       -0.05057855573450478
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.5739336178753521
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.2499269007657553
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "average_conc_end_dev",
+      "values": [
+       0.13136292857423762
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.8294
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       6.93405
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.18446
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.15738
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.95237
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.22833
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.29948
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.16983
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "values": [
+       6.52852
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.98221
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "values": [
+       6.64438
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.40838
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       9.220539405875153
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       8.314487028169367
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.500193186138383
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.23079327870377
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.5111
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.2018
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "centre_conc_end",
+      "values": [
+       7.4969
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       9.84501360959439
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       -2.7165789690642943
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       0.796630941939839
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       0.41670360350275276
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       11.57026527051975
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       1.4121193509426722
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       2.41034055719911
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       0.5913752811464535
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       -8.406132520261808
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       11.988855810419665
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       -6.780639225272678
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       3.9381323729639814
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       29.362445088793823
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       16.650699517395655
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       5.226309057250117
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       1.446678690914886
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       5.379329617887606
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       1.0399084078368046
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "centre_conc_end_dev",
+      "values": [
+       5.18010627103109
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.6937059906673296
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.3227072116670491
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.16083911787805524
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.07746138077394267
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.8326453816651272
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.45417934478253785
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.24525714205378285
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.12878556428867613
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.4554551531761915
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.19971845541001482
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.1142366206861704
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.051602612520957616
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.6780707871885826
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.29367624358009403
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.10203781791340934
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.03828860479835884
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.47003803225161167
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.19916694083235664
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "average_mean_rel_error",
+      "values": [
+       0.10413897436298772
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.835591083889314
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.40109501405239356
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.20220805837078645
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.09845200093192748
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.9626261807442926
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.5230809169404843
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.282999094284742
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.15160261630989935
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.6281745018069721
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.2681753797474722
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.1494258822585465
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.06762284069345889
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.8162528127934964
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.3639621567786647
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.12768383847913872
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.05057855573450478
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.5739336178753521
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.2499269007657553
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "average_max_rel_error",
+      "values": [
+       0.1318932488404204
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       9.226325569612195
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       2.8687350195675325
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       0.6948367919250156
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       0.3626995251038971
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       10.926926745898726
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       1.2707757686565566
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       2.293981485413918
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       0.540882443912348
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       7.682254924567413
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       11.796668609692672
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       6.525491474652274
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       3.863825167291633
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       28.090732758995035
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       16.08679747864393
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       5.050695668289807
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       1.4705312560692363
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       4.951639620199693
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       0.900332820256883
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "centre_mean_rel_error",
+      "values": [
+       4.973333738406817
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "t_steady_average",
+      "values": [
+       3.3
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "t_steady_average",
+      "values": [
+       3.92
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "t_steady_average",
+      "values": [
+       4.283
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "t_steady_average",
+      "values": [
+       4.468
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "t_steady_average",
+      "values": [
+       4.0
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "t_steady_average",
+      "values": [
+       4.3
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "t_steady_average",
+      "values": [
+       4.4
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "t_steady_average",
+      "values": [
+       4.3
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "values": [
+       6.2001
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "values": [
+       5.400099999999999
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "values": [
+       5.0001
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "values": [
+       4.900099999999999
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "t_steady_average",
+      "values": [
+       3.36
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "t_steady_average",
+      "values": [
+       4.02
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "t_steady_average",
+      "values": [
+       4.45
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "t_steady_average",
+      "values": [
+       4.79
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "t_steady_average",
+      "values": [
+       3.801
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "t_steady_average",
+      "values": [
+       4.201
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "t_steady_average",
+      "values": [
+       4.501
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -1.3607000000000005
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.7407000000000004
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.3776999999999999
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.19270000000000032
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.6607000000000003
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.36070000000000046
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.26069999999999993
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.36070000000000046
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       1.5393999999999997
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       0.739399999999999
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       0.3393999999999995
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       0.23939999999999895
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -1.3007000000000004
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.6407000000000007
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.2107000000000001
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       0.12929999999999975
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.8597000000000001
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.45970000000000066
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "t_steady_average_dev",
+      "values": [
+       -0.15969999999999995
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.66
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       2.9
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.227
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.347
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.3
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.4
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.5
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.4
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "values": [
+       4.2
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "values": [
+       4.3
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.6
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.7
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.43
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.48
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.46
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.59
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.001
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.201
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "t_steady_centre",
+      "values": [
+       3.501
+      ]
+     },
+     {
+      "label": "BioDynaMo_N6_dx40um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.8055999999999996
+      ]
+     },
+     {
+      "label": "BioDynaMo_N12_dx20um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.5655999999999999
+      ]
+     },
+     {
+      "label": "BioDynaMo_N24_dx10um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.23859999999999992
+      ]
+     },
+     {
+      "label": "BioDynaMo_N48_dx5um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.11859999999999982
+      ]
+     },
+     {
+      "label": "Chaste_N6_dx40um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.16559999999999997
+      ]
+     },
+     {
+      "label": "Chaste_N12_dx20um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.06559999999999988
+      ]
+     },
+     {
+      "label": "Chaste_N24_dx10um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       0.03440000000000021
+      ]
+     },
+     {
+      "label": "Chaste_N48_dx5um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.06559999999999988
+      ]
+     },
+     {
+      "label": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       0.7344000000000004
+      ]
+     },
+     {
+      "label": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       0.8344
+      ]
+     },
+     {
+      "label": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       0.1344000000000003
+      ]
+     },
+     {
+      "label": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       0.23440000000000039
+      ]
+     },
+     {
+      "label": "PhysiCell_dx40um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.03559999999999963
+      ]
+     },
+     {
+      "label": "PhysiCell_dx20um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       0.01440000000000019
+      ]
+     },
+     {
+      "label": "PhysiCell_dx10um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.005599999999999827
+      ]
+     },
+     {
+      "label": "PhysiCell_dx5um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       0.12440000000000007
+      ]
+     },
+     {
+      "label": "TiSim_N10_dx24um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.4645999999999999
+      ]
+     },
+     {
+      "label": "TiSim_N20_dx12um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       -0.2645999999999997
+      ]
+     },
+     {
+      "label": "TiSim_N40_dx6um",
+      "metric_id": "t_steady_centre_dev",
+      "values": [
+       0.0354000000000001
+      ]
+     }
+    ],
+    "visualization": {
+     "available_metrics": [
+      "average_conc_end",
+      "average_conc_end_dev",
+      "centre_conc_end",
+      "centre_conc_end_dev",
+      "average_mean_rel_error",
+      "average_max_rel_error",
+      "centre_mean_rel_error",
+      "t_steady_average",
+      "t_steady_average_dev",
+      "t_steady_centre",
+      "t_steady_centre_dev"
+     ],
+     "representations": [
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "average_conc_end",
+         "axis": "y",
+         "title": "Average concentration at the last sample"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Average concentration at the last sample",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "average_conc_end_dev",
+         "axis": "y",
+         "title": "Average concentration at the last sample (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Average concentration at the last sample (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "centre_conc_end",
+         "axis": "y",
+         "title": "Centre concentration at the last sample"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Centre concentration at the last sample",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "centre_conc_end_dev",
+         "axis": "y",
+         "title": "Centre concentration at the last sample (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Centre concentration at the last sample (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "average_mean_rel_error",
+         "axis": "y",
+         "title": "Mean relative error of the average concentration over the run"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Mean relative error of the average concentration over the run",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "average_max_rel_error",
+         "axis": "y",
+         "title": "Maximum relative error of the average concentration over the run"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Maximum relative error of the average concentration over the run",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "centre_mean_rel_error",
+         "axis": "y",
+         "title": "Mean relative error of the centre concentration over the run"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Mean relative error of the centre concentration over the run",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_steady_average",
+         "axis": "y",
+         "title": "Time to steady state, average concentration"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time to steady state, average concentration",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_steady_average_dev",
+         "axis": "y",
+         "title": "Time to steady state, average concentration (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time to steady state, average concentration (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_steady_centre",
+         "axis": "y",
+         "title": "Time to steady state, centre concentration"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time to steady state, centre concentration",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_steady_centre_dev",
+         "axis": "y",
+         "title": "Time to steady state, centre concentration (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time to steady state, centre concentration (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_external_impulse_agg_plateau_velocity+plateau_velocity_dev+displacement+displacement_dev+active_from+active_to",
+  "community_id": "OEBC009",
+  "challenge_ids": [
+   "external_impulse"
+  ],
+  "type": "aggregation",
+  "datalink": {
+   "inline_data": {
+    "series_type": "aggregation-data-series",
+    "challenge_participants": [
+     {
+      "label": "BioDynaMo",
+      "metric_id": "plateau_velocity",
+      "values": [
+       0.00016666699999999995
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "plateau_velocity",
+      "values": [
+       0.00016666699999999993
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "plateau_velocity",
+      "values": [
+       0.0001666666666667
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "plateau_velocity",
+      "values": [
+       0.00017
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "plateau_velocity_dev",
+      "values": [
+       0.0002000000399669211
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "plateau_velocity_dev",
+      "values": [
+       0.00020000003995065808
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "plateau_velocity_dev",
+      "values": [
+       5.999432721450938e-11
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "plateau_velocity_dev",
+      "values": [
+       2.000000000040801
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "displacement",
+      "values": [
+       0.0005
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "displacement",
+      "values": [
+       0.0005166670000000001
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "displacement",
+      "values": [
+       0.0005000000000001
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "displacement",
+      "values": [
+       0.0005
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "displacement_dev",
+      "values": [
+       1.99926880606367e-11
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "displacement_dev",
+      "values": [
+       3.333400000020669
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "displacement_dev",
+      "values": [
+       3.99853761212734e-11
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "displacement_dev",
+      "values": [
+       1.99926880606367e-11
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "active_from",
+      "values": [
+       3.0
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "active_from",
+      "values": [
+       3.1
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "active_from",
+      "values": [
+       3.0
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "active_from",
+      "values": [
+       3.0
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "active_to",
+      "values": [
+       5.8
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "active_to",
+      "values": [
+       6.1
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "active_to",
+      "values": [
+       5.94
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "active_to",
+      "values": [
+       5.8
+      ]
+     }
+    ],
+    "visualization": {
+     "available_metrics": [
+      "plateau_velocity",
+      "plateau_velocity_dev",
+      "displacement",
+      "displacement_dev",
+      "active_from",
+      "active_to"
+     ],
+     "representations": [
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "plateau_velocity",
+         "axis": "y",
+         "title": "Velocity while the force is applied"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Velocity while the force is applied",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "plateau_velocity_dev",
+         "axis": "y",
+         "title": "Velocity while the force is applied (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Velocity while the force is applied (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "displacement",
+         "axis": "y",
+         "title": "Displacement at the last sample"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Displacement at the last sample",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "displacement_dev",
+         "axis": "y",
+         "title": "Displacement at the last sample (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Displacement at the last sample (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "active_from",
+         "axis": "y",
+         "title": "First sample with non-zero velocity"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "First sample with non-zero velocity",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "active_to",
+         "axis": "y",
+         "title": "Last sample with non-zero velocity"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Last sample with non-zero velocity",
+         "scale": "linear"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_extended_hertz_drag_1_agg_overlap_end+overlap_end_dev+t_half_overlap+t_half_overlap_dev+t_overlap_0p1+t_overlap_0p1_dev+mean_abs_dev_ode+distance_end",
+  "community_id": "OEBC009",
+  "challenge_ids": [
+   "extended_hertz_drag_1"
+  ],
+  "type": "aggregation",
+  "datalink": {
+   "inline_data": {
+    "series_type": "aggregation-data-series",
+    "challenge_participants": [
+     {
+      "label": "Chaste",
+      "metric_id": "overlap_end",
+      "values": [
+       0.00792400000000093
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "overlap_end_dev",
+      "values": [
+       -9.876900216292638e-05
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "t_half_overlap",
+      "values": [
+       730.5837853389421
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "t_half_overlap_dev",
+      "values": [
+       -2.9368599246618032
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "t_overlap_0p1",
+      "values": [
+       3780.858236151612
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "t_overlap_0p1_dev",
+      "values": [
+       -48.26627937230205
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "mean_abs_dev_ode",
+      "values": [
+       0.0018916964287771622
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "distance_end",
+      "values": [
+       9.992075999999999
+      ]
+     }
+    ],
+    "visualization": {
+     "available_metrics": [
+      "overlap_end",
+      "overlap_end_dev",
+      "t_half_overlap",
+      "t_half_overlap_dev",
+      "t_overlap_0p1",
+      "t_overlap_0p1_dev",
+      "mean_abs_dev_ode",
+      "distance_end"
+     ],
+     "representations": [
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "overlap_end",
+         "axis": "y",
+         "title": "Overlap at the last sample"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Overlap at the last sample",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "overlap_end_dev",
+         "axis": "y",
+         "title": "Overlap at the last sample (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Overlap at the last sample (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_half_overlap",
+         "axis": "y",
+         "title": "Time to halve the overlap"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time to halve the overlap",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_half_overlap_dev",
+         "axis": "y",
+         "title": "Time to halve the overlap (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time to halve the overlap (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_overlap_0p1",
+         "axis": "y",
+         "title": "Time for the overlap to fall to 0.1 um"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time for the overlap to fall to 0.1 um",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_overlap_0p1_dev",
+         "axis": "y",
+         "title": "Time for the overlap to fall to 0.1 um (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time for the overlap to fall to 0.1 um (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "mean_abs_dev_ode",
+         "axis": "y",
+         "title": "Mean absolute deviation from the reference ODE, first 3 h"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Mean absolute deviation from the reference ODE, first 3 h",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "distance_end",
+         "axis": "y",
+         "title": "Centre-to-centre distance at the last sample"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Centre-to-centre distance at the last sample",
+         "scale": "linear"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_builtin_pushing_agg_start_distance+min_distance+final_distance+residual_overlap",
+  "community_id": "OEBC009",
+  "challenge_ids": [
+   "builtin_pushing"
+  ],
+  "type": "aggregation",
+  "datalink": {
+   "inline_data": {
+    "series_type": "aggregation-data-series",
+    "challenge_participants": [
+     {
+      "label": "BioDynaMo",
+      "metric_id": "start_distance",
+      "values": [
+       28.0
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "start_distance",
+      "values": [
+       30.0
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "start_distance",
+      "values": [
+       30.0
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "start_distance",
+      "values": [
+       30.0
+      ]
+     },
+     {
+      "label": "TiSim_older_run",
+      "metric_id": "start_distance",
+      "values": [
+       30.0
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "min_distance",
+      "values": [
+       8.394960000000001
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "min_distance",
+      "values": [
+       7.922
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "min_distance",
+      "values": [
+       8.998271980244875
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "min_distance",
+      "values": [
+       8.97035
+      ]
+     },
+     {
+      "label": "TiSim_older_run",
+      "metric_id": "min_distance",
+      "values": [
+       3.216800000000001
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "final_distance",
+      "values": [
+       9.375
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "final_distance",
+      "values": [
+       9.0954
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "final_distance",
+      "values": [
+       9.73732707788752
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "final_distance",
+      "values": [
+       9.87875
+      ]
+     },
+     {
+      "label": "TiSim_older_run",
+      "metric_id": "final_distance",
+      "values": [
+       3.216800000000001
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "residual_overlap",
+      "values": [
+       0.625
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "residual_overlap",
+      "values": [
+       0.9046000000000003
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "residual_overlap",
+      "values": [
+       0.26267292211248083
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "residual_overlap",
+      "values": [
+       0.12124999999999986
+      ]
+     },
+     {
+      "label": "TiSim_older_run",
+      "metric_id": "residual_overlap",
+      "values": [
+       6.783199999999999
+      ]
+     }
+    ],
+    "visualization": {
+     "available_metrics": [
+      "start_distance",
+      "min_distance",
+      "final_distance",
+      "residual_overlap"
+     ],
+     "representations": [
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "start_distance",
+         "axis": "y",
+         "title": "Initial centre-to-centre distance"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Initial centre-to-centre distance",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "min_distance",
+         "axis": "y",
+         "title": "Minimum centre-to-centre distance"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Minimum centre-to-centre distance",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "final_distance",
+         "axis": "y",
+         "title": "Centre-to-centre distance at the last sample"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Centre-to-centre distance at the last sample",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "residual_overlap",
+         "axis": "y",
+         "title": "Residual overlap at the last sample"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Residual overlap at the last sample",
+         "scale": "linear"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_cell_cycle_agg_v0+vmax_pct+vmax_pct_dev+t_vmax+t_vmax_dev+division_count",
+  "community_id": "OEBC009",
+  "challenge_ids": [
+   "cell_cycle"
+  ],
+  "type": "aggregation",
+  "datalink": {
+   "inline_data": {
+    "series_type": "aggregation-data-series",
+    "challenge_participants": [
+     {
+      "label": "BioDynaMo",
+      "metric_id": "v0",
+      "values": [
+       523.599
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "v0",
+      "values": [
+       0.523599
+      ]
+     },
+     {
+      "label": "CompuTiX_volume_per_child_cell",
+      "metric_id": "v0",
+      "values": [
+       523.5989999999999
+      ]
+     },
+     {
+      "label": "CompuTiX_volume_per_parent_cell",
+      "metric_id": "v0",
+      "values": [
+       523.5989999999999
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "v0",
+      "values": [
+       523.6
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "v0",
+      "values": [
+       1.0
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "vmax_pct",
+      "values": [
+       199.73300178189797
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "vmax_pct",
+      "values": [
+       200.9591309379888
+      ]
+     },
+     {
+      "label": "CompuTiX_volume_per_child_cell",
+      "metric_id": "vmax_pct",
+      "values": [
+       200.0022918301983
+      ]
+     },
+     {
+      "label": "CompuTiX_volume_per_parent_cell",
+      "metric_id": "vmax_pct",
+      "values": [
+       200.0022918301983
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "vmax_pct",
+      "values": [
+       198.41898902333966
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "vmax_pct",
+      "values": [
+       200.0
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "vmax_pct_dev",
+      "values": [
+       -0.6022448099224107
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "vmax_pct_dev",
+      "values": [
+       0.6238843461684098
+      ]
+     },
+     {
+      "label": "CompuTiX_volume_per_child_cell",
+      "metric_id": "vmax_pct_dev",
+      "values": [
+       -0.3329547616220907
+      ]
+     },
+     {
+      "label": "CompuTiX_volume_per_parent_cell",
+      "metric_id": "vmax_pct_dev",
+      "values": [
+       -0.3329547616220907
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "vmax_pct_dev",
+      "values": [
+       -1.9162575684807166
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "vmax_pct_dev",
+      "values": [
+       -0.3352465918203791
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "t_vmax",
+      "values": [
+       17.36
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "t_vmax",
+      "values": [
+       18.0
+      ]
+     },
+     {
+      "label": "CompuTiX_volume_per_child_cell",
+      "metric_id": "t_vmax",
+      "values": [
+       16.0
+      ]
+     },
+     {
+      "label": "CompuTiX_volume_per_parent_cell",
+      "metric_id": "t_vmax",
+      "values": [
+       16.0
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "t_vmax",
+      "values": [
+       17.5
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "t_vmax",
+      "values": [
+       17.7689
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "t_vmax_dev",
+      "values": [
+       -0.14000000000000057
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "t_vmax_dev",
+      "values": [
+       0.5
+      ]
+     },
+     {
+      "label": "CompuTiX_volume_per_child_cell",
+      "metric_id": "t_vmax_dev",
+      "values": [
+       -1.5
+      ]
+     },
+     {
+      "label": "CompuTiX_volume_per_parent_cell",
+      "metric_id": "t_vmax_dev",
+      "values": [
+       -1.5
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "t_vmax_dev",
+      "values": [
+       0.0
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "t_vmax_dev",
+      "values": [
+       0.2688999999999986
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "division_count",
+      "values": [
+       2.0
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "division_count",
+      "values": [
+       2.0
+      ]
+     },
+     {
+      "label": "CompuTiX_volume_per_child_cell",
+      "metric_id": "division_count",
+      "values": [
+       0.0
+      ]
+     },
+     {
+      "label": "CompuTiX_volume_per_parent_cell",
+      "metric_id": "division_count",
+      "values": [
+       2.0
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "division_count",
+      "values": [
+       2.0
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "division_count",
+      "values": [
+       2.0
+      ]
+     }
+    ],
+    "visualization": {
+     "available_metrics": [
+      "v0",
+      "vmax_pct",
+      "vmax_pct_dev",
+      "t_vmax",
+      "t_vmax_dev",
+      "division_count"
+     ],
+     "representations": [
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "v0",
+         "axis": "y",
+         "title": "Initial volume"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Initial volume",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "vmax_pct",
+         "axis": "y",
+         "title": "Maximum volume, as a percentage of the initial volume"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Maximum volume, as a percentage of the initial volume",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "vmax_pct_dev",
+         "axis": "y",
+         "title": "Maximum volume, as a percentage of the initial volume (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Maximum volume, as a percentage of the initial volume (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_vmax",
+         "axis": "y",
+         "title": "Time of the maximum volume"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time of the maximum volume",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "t_vmax_dev",
+         "axis": "y",
+         "title": "Time of the maximum volume (deviation from reference)"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Time of the maximum volume (deviation from reference)",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "division_count",
+         "axis": "y",
+         "title": "Number of division events detected"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Number of division events detected",
+         "scale": "linear"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_monolayer_agg_d_day14+d_last+dev_mean_abs+dev_max_abs+dev_max_abs_pct+dev_min+dev_max+cells_first+cells_last",
+  "community_id": "OEBC009",
+  "challenge_ids": [
+   "monolayer"
+  ],
+  "type": "aggregation",
+  "datalink": {
+   "inline_data": {
+    "series_type": "aggregation-data-series",
+    "challenge_participants": [
+     {
+      "label": "BioDynaMo",
+      "metric_id": "d_day14",
+      "values": [
+       1120.0
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "d_day14",
+      "values": [
+       1115.4
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "d_day14",
+      "values": [
+       1170.099785109976
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "d_day14",
+      "values": [
+       1200.6116855873909
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "d_day14",
+      "values": [
+       1089.386
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "d_last",
+      "values": [
+       2901.6229615397
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "d_last",
+      "values": [
+       3114.13
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "d_last",
+      "values": [
+       3004.219581660651
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "d_last",
+      "values": [
+       3200.7916332515306
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "d_last",
+      "values": [
+       2941.24
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "dev_mean_abs",
+      "values": [
+       79.98506529048872
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "dev_mean_abs",
+      "values": [
+       20.859386184591656
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "dev_mean_abs",
+      "values": [
+       41.21210841673936
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "dev_mean_abs",
+      "values": [
+       34.40378713154062
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "dev_mean_abs",
+      "values": [
+       29.412997426318004
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "dev_max_abs",
+      "values": [
+       130.98912650628472
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "dev_max_abs",
+      "values": [
+       58.488571428571504
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "dev_max_abs",
+      "values": [
+       83.87661686009233
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "dev_max_abs",
+      "values": [
+       95.81142701549015
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "dev_max_abs",
+      "values": [
+       66.8771428571431
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "dev_max_abs_pct",
+      "values": [
+       5.679305577850751
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "dev_max_abs_pct",
+      "values": [
+       1.9603543212832202
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "dev_max_abs_pct",
+      "values": [
+       3.6816825083595934
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "dev_max_abs_pct",
+      "values": [
+       7.026358684480761
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "dev_max_abs_pct",
+      "values": [
+       2.969338695150272
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "dev_min",
+      "values": [
+       -130.98912650628472
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "dev_min",
+      "values": [
+       -48.30000000000018
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "dev_min",
+      "values": [
+       -83.87661686009233
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "dev_min",
+      "values": [
+       -33.914344747103314
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "dev_min",
+      "values": [
+       -66.8771428571431
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "dev_max",
+      "values": [
+       -20.0
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "dev_max",
+      "values": [
+       58.488571428571504
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "dev_max",
+      "values": [
+       61.70777853848335
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "dev_max",
+      "values": [
+       95.81142701549015
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "dev_max",
+      "values": [
+       38.92571428571455
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "cells_first",
+      "values": [
+       3249.0
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "cells_first",
+      "values": [
+       9124.0
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "cells_first",
+      "values": [
+       1.0
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "cells_first",
+      "values": [
+       1.0
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "cells_first",
+      "values": [
+       1.0
+      ]
+     },
+     {
+      "label": "BioDynaMo",
+      "metric_id": "cells_last",
+      "values": [
+       92960.0
+      ]
+     },
+     {
+      "label": "Chaste",
+      "metric_id": "cells_last",
+      "values": [
+       75835.0
+      ]
+     },
+     {
+      "label": "CompuTiX",
+      "metric_id": "cells_last",
+      "values": [
+       99252.0
+      ]
+     },
+     {
+      "label": "PhysiCell",
+      "metric_id": "cells_last",
+      "values": [
+       128518.0
+      ]
+     },
+     {
+      "label": "TiSim",
+      "metric_id": "cells_last",
+      "values": [
+       146919.0
+      ]
+     }
+    ],
+    "visualization": {
+     "available_metrics": [
+      "d_day14",
+      "d_last",
+      "dev_mean_abs",
+      "dev_max_abs",
+      "dev_max_abs_pct",
+      "dev_min",
+      "dev_max",
+      "cells_first",
+      "cells_last"
+     ],
+     "representations": [
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "d_day14",
+         "axis": "y",
+         "title": "Colony diameter at day 14"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Colony diameter at day 14",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "d_last",
+         "axis": "y",
+         "title": "Colony diameter at the last sample"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Colony diameter at the last sample",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "dev_mean_abs",
+         "axis": "y",
+         "title": "Mean absolute deviation from the experimental diameter, days 14.0 to 26.92"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Mean absolute deviation from the experimental diameter, days 14.0 to 26.92",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "dev_max_abs",
+         "axis": "y",
+         "title": "Maximum absolute deviation from the experimental diameter"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Maximum absolute deviation from the experimental diameter",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "dev_max_abs_pct",
+         "axis": "y",
+         "title": "Maximum absolute deviation, as a percentage of the experimental diameter"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Maximum absolute deviation, as a percentage of the experimental diameter",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "dev_min",
+         "axis": "y",
+         "title": "Most negative deviation from the experimental diameter"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Most negative deviation from the experimental diameter",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "dev_max",
+         "axis": "y",
+         "title": "Most positive deviation from the experimental diameter"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Most positive deviation from the experimental diameter",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "cells_first",
+         "axis": "y",
+         "title": "Number of cells at the first sample"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Number of cells at the first sample",
+         "scale": "linear"
+        }
+       ]
+      },
+      {
+       "type": "bar-plot",
+       "metrics_series": [
+        {
+         "metric_id": "cells_last",
+         "axis": "y",
+         "title": "Number of cells at the last sample"
+        }
+       ],
+       "axes_clues": [
+        {
+         "axis": "y",
+         "title": "Number of cells at the last sample",
+         "scale": "linear"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+]

@@ -1,0 +1,11 @@
+challenge,participant,metric_id,value,status,reason
+extended_hertz_drag_0p01,Chaste,overlap_end,,not submitted,not submitted
+extended_hertz_drag_0p1,Chaste,overlap_end,,not submitted,not submitted
+extended_hertz_drag_0p01,Chaste,t_half_overlap,,not submitted,not submitted
+extended_hertz_drag_0p1,Chaste,t_half_overlap,,not submitted,not submitted
+extended_hertz_drag_0p01,Chaste,t_overlap_0p1,,not submitted,not submitted
+extended_hertz_drag_0p1,Chaste,t_overlap_0p1,,not submitted,not submitted
+extended_hertz_drag_0p01,Chaste,mean_abs_dev_ode,,not submitted,not submitted
+extended_hertz_drag_0p1,Chaste,mean_abs_dev_ode,,not submitted,not submitted
+extended_hertz_drag_0p01,Chaste,distance_end,,not submitted,not submitted
+extended_hertz_drag_0p1,Chaste,distance_end,,not submitted,not submitted

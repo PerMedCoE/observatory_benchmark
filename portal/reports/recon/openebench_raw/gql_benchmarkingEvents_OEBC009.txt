@@ -1,0 +1,4 @@
+POST https://openebench.bsc.es/api/scientific/graphql
+Content-Type: application/json
+
+{getBenchmarkingEvents(benchmarkingEventFilters:{community_id:"OEBC009"}){_id name orig_id community_id is_automated url references bench_contact_ids dates{creation modification benchmark_start benchmark_stop public} _schema _metadata}}

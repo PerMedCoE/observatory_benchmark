@@ -1,0 +1,4 @@
+POST https://openebench.bsc.es/api/scientific/graphql
+Content-Type: application/json
+
+{getCommunities(communityFilters:{id:"OEBC009"}){_id name acronym status keywords community_contact_ids references reference_tools{tool_id description} links{label uri comment} _schema _metadata description}}

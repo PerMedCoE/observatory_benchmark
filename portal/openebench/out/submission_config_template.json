@@ -1,0 +1,171 @@
+{
+ "consolidated_oeb_data": "consolidated_minimal.json",
+ "data_visibility": "public",
+ "benchmarking_event_id": "",
+ "community_id": "OEBC009",
+ "tool_mapping": [
+  {
+   "participant_id": "BioDynaMo_N6_dx40um",
+   "tool_id": "OEBT0090000002",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "BioDynaMo_N12_dx20um",
+   "tool_id": "OEBT0090000002",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "BioDynaMo_N24_dx10um",
+   "tool_id": "OEBT0090000002",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "BioDynaMo_N48_dx5um",
+   "tool_id": "OEBT0090000002",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "Chaste_N6_dx40um",
+   "tool_id": "OEBT0090000001",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "Chaste_N12_dx20um",
+   "tool_id": "OEBT0090000001",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "Chaste_N24_dx10um",
+   "tool_id": "OEBT0090000001",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "Chaste_N48_dx5um",
+   "tool_id": "OEBT0090000001",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "CompuTiX_N7_dx34.29um_dt0.006s",
+   "tool_id": "OEBT0090000006",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "CompuTiX_N15_dx16.00um_dt0.006s",
+   "tool_id": "OEBT0090000006",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "CompuTiX_N31_dx7.74um_dt0.006s",
+   "tool_id": "OEBT0090000006",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "CompuTiX_N63_dx3.81um_dt0.006s",
+   "tool_id": "OEBT0090000006",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "PhysiCell_dx40um",
+   "tool_id": "OEBT0090000000",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "PhysiCell_dx20um",
+   "tool_id": "OEBT0090000000",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "PhysiCell_dx10um",
+   "tool_id": "OEBT0090000000",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "PhysiCell_dx5um",
+   "tool_id": "OEBT0090000000",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "TiSim_N10_dx24um",
+   "tool_id": "OEBT0090000005",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "TiSim_N20_dx12um",
+   "tool_id": "OEBT0090000005",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "TiSim_N40_dx6um",
+   "tool_id": "OEBT0090000005",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "BioDynaMo",
+   "tool_id": "OEBT0090000002",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "CompuTiX",
+   "tool_id": "OEBT0090000006",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "PhysiCell",
+   "tool_id": "OEBT0090000000",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "TiSim",
+   "tool_id": "OEBT0090000005",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "Chaste",
+   "tool_id": "OEBT0090000001",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "TiSim_older_run",
+   "tool_id": "OEBT0090000005",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "CompuTiX_volume_per_child_cell",
+   "tool_id": "OEBT0090000006",
+   "data_version": "12259596b",
+   "data_contacts": []
+  },
+  {
+   "participant_id": "CompuTiX_volume_per_parent_cell",
+   "tool_id": "OEBT0090000006",
+   "data_version": "12259596b",
+   "data_contacts": []
+  }
+ ],
+ "data_model_tag": "1.0.7"
+}

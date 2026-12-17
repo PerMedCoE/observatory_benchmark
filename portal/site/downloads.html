@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Downloads | CBM benchmark results</title>
+<meta name="description" content="Downloads">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">CBM benchmark <span>results portal</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Colour theme">Theme: auto</button>
+  </div>
+  <nav class="wrap" aria-label="Main"><ul><li><a href="index.html">Overview</a></li><li><a href="tests.html">Tests</a></li><li><a href="tools.html">Tools</a></li><li><a href="methods.html">Metrics and methods</a></li><li><a href="contribute.html">Add a tool or a test</a></li><li><a href="downloads.html" aria-current="page">Downloads</a></li></ul></nav>
+</header>
+<div class="prov-strip"><div class="wrap">Data from repository commit
+  <a href="https://github.com/PerMedCoE/observatory_benchmark/tree/12259596b7552bab66fd74cf1121a4eed18ac229"><code>12259596b</code></a> (27 November 2026).
+  Tools are listed in alphabetical order. <span class="no-ranking">This portal does not rank tools.</span></div></div>
+<main id="main" class="wrap">
+<h1>Downloads</h1>
+<p>All files are generated from repository commit <code>12259596b</code>.
+Columns are described in <a href="methods.html">Metrics and methods</a>.</p>
+<div class="tablewrap"><table class="plain"><caption>Files</caption><thead><tr><th scope="col">File</th><th scope="col">Size</th><th scope="col">Content</th></tr></thead><tbody><tr><th scope="row"><a href="downloads/results_long.csv">results_long.csv</a></th><td>286 kB</td><td>All values: one row per test, run, tool and metric, with unit, reference, deviation, settings, source file and row, status and known issues.</td></tr><tr><th scope="row"><a href="downloads/results_long.json">results_long.json</a></th><td>533 kB</td><td>The same table as JSON.</td></tr><tr><th scope="row"><a href="downloads/provenance.json">provenance.json</a></th><td>5 kB</td><td>Commit, date, software versions and the list of source files read.</td></tr><tr><th scope="row"><a href="downloads/series.zip">series.zip</a></th><td>1.7 MB</td><td>The plotted series (one CSV per tool, run and test) and index.json with column units and source files.</td></tr><tr><th scope="row"><a href="downloads/summary_script_tables.zip">summary_script_tables.zip</a></th><td>11 kB</td><td>The output tables of meta_test/table1_summary.py at this commit.</td></tr><tr><th scope="row"><a href="downloads/metrics.yaml">metrics.yaml</a></th><td>23 kB</td><td>Metric definitions.</td></tr><tr><th scope="row"><a href="downloads/settings.yaml">settings.yaml</a></th><td>13 kB</td><td>Settings declared by each tool, with file and line.</td></tr><tr><th scope="row"><a href="downloads/known_issues.yaml">known_issues.yaml</a></th><td>9 kB</td><td>Known issues and their state.</td></tr><tr><th scope="row"><a href="downloads/test_definitions.yaml">test_definitions.yaml</a></th><td>16 kB</td><td>Test definitions, parameters, colours and plot layout.</td></tr></tbody></table></div>
+<h2 id="per-test">Results per test</h2><ul><li><a href="downloads/results_diffusion_decay.csv">results_diffusion_decay.csv</a> (85 kB), Reaction-diffusion, constant decay without cells</li><li><a href="downloads/results_diffusion_uptake.csv">results_diffusion_uptake.csv</a> (86 kB), Reaction-diffusion, uptake by 12 point sinks</li><li><a href="downloads/results_mechanics_external_impulse.csv">results_mechanics_external_impulse.csv</a> (11 kB), Mechanics, external impulse with friction</li><li><a href="downloads/results_mechanics_common_extended_hertz.csv">results_mechanics_common_extended_hertz.csv</a> (54 kB), Mechanics, relaxation of two overlapping cells under a common extended Hertz law</li><li><a href="downloads/results_mechanics_builtin_pushing.csv">results_mechanics_builtin_pushing.csv</a> (14 kB), Mechanics, pushing with each tool&#x27;s built-in contact model</li><li><a href="downloads/results_cell_cycle.csv">results_cell_cycle.csv</a> (13 kB), Cell cycle and volume growth</li><li><a href="downloads/results_monolayer.csv">results_monolayer.csv</a> (25 kB), Monolayer growth use case</li></ul>
+</main>
+<footer class="site"><div class="wrap">
+  <p>PerMedCoE benchmark of off-lattice centre-based models (CBMs). Built 2026-11-27T12:21:54Z from
+  <code>portal/data</code> (collected 2026-11-27T10:50:41Z) by <code>portal/build/build_site.py</code>.
+  Plots drawn with plotly.js 3.3.0 (MIT licence), bundled with the site.</p>
+  <p>Concept DOI of the archived repository: <a href="https://doi.org/10.5281/zenodo.15911390">10.5281/zenodo.15911390</a>.</p>
+</div></footer>
+
+</body>
+</html>

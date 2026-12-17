@@ -1,0 +1,4 @@
+POST https://openebench.bsc.es/api/scientific/graphql
+Content-Type: application/json
+
+{getMetrics(metricsFilters:{id:"OEBM0090000006"}){_id orig_id title description execution_type formal_definition representation_hints data_schemas metrics_contact_ids references links{label uri} _schema _metadata}}

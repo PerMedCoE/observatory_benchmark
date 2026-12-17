@@ -1,0 +1,4 @@
+POST https://test-oeb1.openebench.bsc.es/api/scientific/graphql
+Content-Type: application/json
+
+{getDatasets(datasetFilters:{community_id:"OEBC009"}){_id type challenge_ids}}

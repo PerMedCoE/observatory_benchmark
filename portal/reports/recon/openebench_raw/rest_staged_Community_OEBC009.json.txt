@@ -1,0 +1,1 @@
+GET https://openebench.bsc.es/api/scientific/staged/Community/OEBC009 -H Accept: application/json

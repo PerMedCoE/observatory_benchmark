@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tests | CBM benchmark results</title>
+<meta name="description" content="Tests">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">CBM benchmark <span>results portal</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Colour theme">Theme: auto</button>
+  </div>
+  <nav class="wrap" aria-label="Main"><ul><li><a href="index.html">Overview</a></li><li><a href="tests.html" aria-current="page">Tests</a></li><li><a href="tools.html">Tools</a></li><li><a href="methods.html">Metrics and methods</a></li><li><a href="contribute.html">Add a tool or a test</a></li><li><a href="downloads.html">Downloads</a></li></ul></nav>
+</header>
+<div class="prov-strip"><div class="wrap">Data from repository commit
+  <a href="https://github.com/PerMedCoE/observatory_benchmark/tree/12259596b7552bab66fd74cf1121a4eed18ac229"><code>12259596b</code></a> (27 November 2026).
+  Tools are listed in alphabetical order. <span class="no-ranking">This portal does not rank tools.</span></div></div>
+<main id="main" class="wrap">
+<h1>Tests</h1>
+<p>Six unit tests and one use case, in the order of the manuscript.</p>
+<div class="tablewrap"><table class="plain"><caption>Benchmark tests</caption>
+<thead><tr><th scope="col">No.</th><th scope="col">Test</th><th scope="col">Type</th><th scope="col">Reference</th><th scope="col">Summary</th></tr></thead>
+<tbody><tr><td>1</td><th scope="row"><a href="tests/diffusion_decay.html">Reaction-diffusion, constant decay without cells</a></th><td>unit test</td><td>analytical</td><td>Decay of a substance in a closed box, no cells.</td></tr><tr><td>2</td><th scope="row"><a href="tests/diffusion_uptake.html">Reaction-diffusion, uptake by 12 point sinks</a></th><td>unit test</td><td>analytical</td><td>Diffusion with uptake by 12 point sinks at fixed positions.</td></tr><tr><td>3</td><th scope="row"><a href="tests/mechanics_external_impulse.html">Mechanics, external impulse with friction</a></th><td>unit test</td><td>analytical</td><td>A single cell pushed by a constant force for 3 s, with friction.</td></tr><tr><td>4</td><th scope="row"><a href="tests/mechanics_common_extended_hertz.html">Mechanics, relaxation of two overlapping cells under a common extended Hertz law</a></th><td>unit test</td><td>analytical</td><td>Two overlapping cells relax under the same extended Hertz contact law.</td></tr><tr><td>5</td><th scope="row"><a href="tests/mechanics_builtin_pushing.html">Mechanics, pushing with each tool&#x27;s built-in contact model</a></th><td>unit test</td><td>cross-tool</td><td>Two cells pushed together, each tool with its own built-in contact model.</td></tr><tr><td>6</td><th scope="row"><a href="tests/cell_cycle.html">Cell cycle and volume growth</a></th><td>unit test</td><td>experimental</td><td>A single cell grows and divides with a fixed cell-cycle duration.</td></tr><tr><td>7</td><th scope="row"><a href="tests/monolayer.html">Monolayer growth use case</a></th><td>use case</td><td>experimental</td><td>Growth of a two-dimensional colony compared with Brú et al. (1998).</td></tr></tbody></table></div>
+</main>
+<footer class="site"><div class="wrap">
+  <p>PerMedCoE benchmark of off-lattice centre-based models (CBMs). Built 2026-11-27T12:21:54Z from
+  <code>portal/data</code> (collected 2026-11-27T10:50:41Z) by <code>portal/build/build_site.py</code>.
+  Plots drawn with plotly.js 3.3.0 (MIT licence), bundled with the site.</p>
+  <p>Concept DOI of the archived repository: <a href="https://doi.org/10.5281/zenodo.15911390">10.5281/zenodo.15911390</a>.</p>
+</div></footer>
+
+</body>
+</html>

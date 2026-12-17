@@ -1,0 +1,4 @@
+POST https://openebench.bsc.es/api/scientific/graphql
+Content-Type: application/json
+
+{getTestActions(testActionFilters:{tool_id:"OEBT0090000001"}){_id orig_id action_type challenge_id tool_id status test_contact_ids dates{creation modification public} involved_datasets{dataset_id role received} _schema _metadata}}

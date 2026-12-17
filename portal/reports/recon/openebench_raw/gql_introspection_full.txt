@@ -1,0 +1,4 @@
+POST https://openebench.bsc.es/api/scientific/graphql
+Content-Type: application/json
+
+query{__schema{types{name kind fields{name type{name kind ofType{name kind ofType{name kind}}}} inputFields{name type{name kind ofType{name}}}}}}

@@ -1,0 +1,403 @@
+# Metric definitions for the CBM benchmark results portal.
+#
+# Every metric is computed by meta_test/table1_summary.py (cited as t1s:<line>); collect.py
+# only copies the values and, where the script gives a reference but no deviation, computes
+# deviation = value - reference_value (stated in deviation.definition). Nothing else is
+# derived here.
+#
+# The manuscript Methods are not in the repository, so the definitions below are taken from
+# the summary script and the analysis notebooks. Where a notebook defines the same quantity
+# differently, the field notebook_difference says so. [TO CONFIRM against the Methods]
+#
+# Fields
+#   id, name, tests        identifier, display name, tests where it applies
+#   column                 column of the script output table (or of the reference dict, ref.<key>)
+#   unit                   unit of the value (unit_by_tool where tools differ)
+#   definition, formula    in words and as a formula
+#   reference              where reference_value comes from (column, ref.<key>, or none)
+#   deviation              column of the script, or "difference", or "none"; with a definition
+#   higher_or_lower        always "not applicable": no metric is a score
+
+tests:
+  diffusion_decay:
+    name: "Reaction-diffusion, constant decay without cells"
+    order: 1
+    reference_type: analytical
+    reference_source: "ResultAnalysis/analytical_solutions/diffusion/Decay/analytical_values.csv"
+    script_function: "analyse_diffusion (t1s:257-288)"
+    tables: [diffusion_decay_all_runs.csv, diffusion_decay_finest.csv]
+  diffusion_uptake:
+    name: "Reaction-diffusion, uptake by 12 point sinks"
+    order: 2
+    reference_type: analytical
+    reference_source: "ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/analytical_values.csv"
+    script_function: "analyse_diffusion (t1s:257-288)"
+    tables: [diffusion_uptake_all_runs.csv, diffusion_uptake_finest.csv]
+  mechanics_external_impulse:
+    name: "Mechanics, external impulse with friction"
+    order: 3
+    reference_type: analytical
+    reference_source: "ResultAnalysis/analytical_solutions/mechanics/analytical_values.csv"
+    script_function: "analyse_impulse (t1s:294-362)"
+    tables: [mechanics_external_impulse.csv]
+  mechanics_common_extended_hertz:
+    name: "Mechanics, relaxation of two overlapping cells under a common extended Hertz law"
+    order: 4
+    reference_type: analytical
+    reference_source: "overdamped ODE solved by meta_test/table1_summary.py (t1s:368-382)"
+    script_function: "analyse_hertz (t1s:419-444)"
+    tables: [mechanics_common_extended_hertz.csv]
+  mechanics_builtin_pushing:
+    name: "Mechanics, pushing with each tool's built-in contact model"
+    order: 5
+    reference_type: cross-tool
+    reference_source: "none (comparison across tools only)"
+    script_function: "analyse_builtin (t1s:450-515)"
+    tables: [mechanics_builtin_pushing.csv]
+  cell_cycle:
+    name: "Cell cycle and volume growth"
+    order: 6
+    reference_type: experimental
+    reference_source: "ResultAnalysis/analytical_solutions/experimental_data/Cell cycle volume dynamics.txt"
+    script_function: "analyse_cell_cycle (t1s:533-578)"
+    tables: [cell_cycle.csv]
+  monolayer:
+    name: "Monolayer growth use case"
+    order: 7
+    reference_type: experimental
+    reference_source: "ResultAnalysis/analytical_solutions/experimental_data/2D monolayer data from Bru et al 1998.txt (Brú et al. 1998)"
+    script_function: "analyse_monolayer (t1s:584-638)"
+    tables: [monolayer.csv]
+
+conventions:
+  units: >-
+    um, uM, s, or min where the test is defined in minutes. Unit conversions as in t1s:37-42:
+    CompuTiX seconds / 60 and mol/m3 x 1000; BioDynaMo diffusion time read as minutes;
+    BioDynaMo impulse files in nm and nm/s; TiSim relaxation distance in units of 10 um.
+  time_matching: >-
+    Each tool sample is compared with the analytical sample nearest in time, without tolerance
+    and without interpolation (t1s:136-142).
+  run_selection: >-
+    For reaction-diffusion every resolution is reported. The "finest run" of each tool is fixed
+    by the script (t1s:48-49, 254): BioDynaMo N = 48, Chaste N = 48, CompuTiX N = 63 with
+    dt = 0.006 s, PhysiCell dx = 5 um, TiSim N = 40. It is not selected by error.
+  no_ranking: >-
+    No metric has a preferred direction for the portal. Values are shown with their reference
+    and the settings that explain differences.
+
+metrics:
+  # ---------------------------------------------------------------- reaction-diffusion
+  - id: average_conc_end
+    name: "Average concentration at the last sample"
+    tests: [diffusion_decay, diffusion_uptake]
+    column: average_uM
+    unit: uM
+    definition: "Concentration averaged over the whole domain, at the last sample of the run."
+    formula: "c_avg(t_end)"
+    reference: {column: analytical_average_uM, text: "analytical average at the analytical sample nearest to t_end"}
+    deviation: {column: average_rel_error_pct, unit: "%", definition: "100 (c_avg(t_end) - c_avg,ref(t_end)) / c_avg,ref(t_end), signed"}
+  - id: centre_conc_end
+    name: "Centre concentration at the last sample"
+    tests: [diffusion_decay, diffusion_uptake]
+    column: centre_uM
+    unit: uM
+    definition: "Concentration at the centre of the domain, at the last sample. The centre is the value each tool exports (central voxel, mean over central voxels, or interpolated; see settings)."
+    formula: "c_centre(t_end)"
+    reference: {column: analytical_centre_uM, text: "analytical centre value at the analytical sample nearest to t_end"}
+    deviation: {column: centre_rel_error_pct, unit: "%", definition: "100 (c_centre(t_end) - c_centre,ref(t_end)) / c_centre,ref(t_end), signed"}
+  - id: average_mean_rel_error
+    name: "Mean relative error of the average concentration over the run"
+    tests: [diffusion_decay, diffusion_uptake]
+    column: average_mean_rel_error_pct
+    unit: "%"
+    definition: "Mean over all samples of the absolute relative error of the average concentration."
+    formula: "mean_i 100 |c_avg(t_i) - c_avg,ref(t_i*)| / |c_avg,ref(t_i*)|, t_i* the analytical sample nearest to t_i"
+    reference: {text: "none; the metric is itself a deviation from the analytical solution"}
+    deviation: {column: none, definition: "the value is the deviation"}
+    notebook_difference: "diffusion_uptake_tools_comparison.ipynb matches times by exact equality (CompuTiX keeps 77 of 100 samples); diffusion_decay_tools_comparison.ipynb uses the nearest sample within 0.0005 min."
+  - id: average_max_rel_error
+    name: "Maximum relative error of the average concentration over the run"
+    tests: [diffusion_decay, diffusion_uptake]
+    column: average_max_rel_error_pct
+    unit: "%"
+    definition: "Maximum over all samples of the absolute relative error of the average concentration."
+    formula: "max_i 100 |c_avg(t_i) - c_avg,ref(t_i*)| / |c_avg,ref(t_i*)|"
+    reference: {text: "none; the metric is itself a deviation from the analytical solution"}
+    deviation: {column: none, definition: "the value is the deviation"}
+  - id: centre_mean_rel_error
+    name: "Mean relative error of the centre concentration over the run"
+    tests: [diffusion_decay, diffusion_uptake]
+    column: centre_mean_rel_error_pct
+    unit: "%"
+    definition: "Mean over all samples of the absolute relative error of the centre concentration."
+    formula: "mean_i 100 |c_centre(t_i) - c_centre,ref(t_i*)| / |c_centre,ref(t_i*)|"
+    reference: {text: "none; the metric is itself a deviation from the analytical solution"}
+    deviation: {column: none, definition: "the value is the deviation"}
+    notebook_difference: "as for average_mean_rel_error"
+  - id: t_steady_average
+    name: "Time to steady state, average concentration"
+    tests: [diffusion_decay, diffusion_uptake]
+    column: t_ss_average_min
+    unit: min
+    definition: "First time after which the average concentration stays within 1 % of its final value, the 1 % being relative to the total change over the run (t1s:44-45, 122-133)."
+    formula: "min t such that |c(s) - c(t_end)| <= 0.01 |c(0) - c(t_end)| for all s >= t"
+    reference: {column: ref.t_ss_average_min, text: "same criterion applied to the analytical series"}
+    deviation: {column: difference, unit: min, definition: "value - reference_value (computed by collect.py)"}
+  - id: t_steady_centre
+    name: "Time to steady state, centre concentration"
+    tests: [diffusion_decay, diffusion_uptake]
+    column: t_ss_centre_min
+    unit: min
+    definition: "As t_steady_average, for the centre concentration."
+    formula: "as t_steady_average"
+    reference: {column: ref.t_ss_centre_min, text: "same criterion applied to the analytical series"}
+    deviation: {column: difference, unit: min, definition: "value - reference_value (computed by collect.py)"}
+  # ---------------------------------------------------------------- external impulse
+  - id: plateau_velocity
+    name: "Velocity while the force is applied"
+    tests: [mechanics_external_impulse]
+    column: plateau_um_per_s
+    unit: um/s
+    definition: "Mean of the non-zero velocity samples (the plateau while the external force acts)."
+    formula: "mean of v(t_i) over samples with v(t_i) != 0"
+    reference: {column: ref.plateau_um_per_s, text: "analytical velocity between 3 s and 6 s"}
+    deviation: {column: plateau_rel_error_pct, unit: "%", definition: "100 (v_tool - v_ref) / v_ref, signed"}
+    notebook_difference: "mechanics_external_impulse_comparison.ipynb computes a velocity error over time by interpolating the tool traces at the analytical times, and leaves Chaste out of it; the script includes Chaste."
+  - id: displacement
+    name: "Displacement at the last sample"
+    tests: [mechanics_external_impulse]
+    column: displacement_um
+    unit: um
+    definition: "x position at the last sample (the cell starts at x = 0)."
+    formula: "x(t_end)"
+    reference: {column: ref.displacement_um, text: "analytical displacement at the end"}
+    deviation: {column: displacement_rel_error_pct, unit: "%", definition: "100 (x_tool - x_ref) / x_ref, signed"}
+  - id: active_from
+    name: "First sample with non-zero velocity"
+    tests: [mechanics_external_impulse]
+    column: active_from_s
+    unit: s
+    definition: "Time of the first sample with non-zero velocity; depends on the output interval."
+    formula: "min t_i with v(t_i) != 0"
+    reference: {text: "the force acts from 3 s (analytical reference)"}
+    deviation: {column: none, definition: "not computed; resolution-limited"}
+  - id: active_to
+    name: "Last sample with non-zero velocity"
+    tests: [mechanics_external_impulse]
+    column: active_to_s
+    unit: s
+    definition: "Time of the last sample with non-zero velocity; depends on the output interval."
+    formula: "max t_i with v(t_i) != 0"
+    reference: {text: "the force acts until 6 s (analytical reference)"}
+    deviation: {column: none, definition: "not computed; resolution-limited"}
+  # ---------------------------------------------------------------- common extended Hertz
+  - id: overlap_end
+    name: "Overlap at the last sample"
+    tests: [mechanics_common_extended_hertz]
+    column: overlap_end_um
+    unit: um
+    definition: "Overlap of the two cells, delta = 10 um - centre distance (floored at 0), at the last sample of the run."
+    formula: "delta(t_end)"
+    reference: {column: ode_overlap_at_t_end_um, text: "solution of the reference ODE at the same t_end"}
+    deviation: {column: difference, unit: um, definition: "value - reference_value (computed by collect.py)"}
+    notebook_difference: "mechanics_pushing_extended_hertz.ipynb measures the final error against the equilibrium overlap, not against the ODE at t_end."
+  - id: t_half_overlap
+    name: "Time to halve the overlap"
+    tests: [mechanics_common_extended_hertz]
+    column: t_half_overlap_s
+    unit: s
+    definition: "Time at which the overlap first falls to 0.5 um, interpolated linearly between the two samples that bracket it (t1s:150-164)."
+    formula: "t such that delta(t) = 0.5 um"
+    reference: {column: ode_t_half_overlap_s, text: "root of delta(t) = 0.5 um on the dense ODE solution"}
+    deviation: {column: difference, unit: s, definition: "value - reference_value (computed by collect.py)"}
+  - id: t_overlap_0p1
+    name: "Time for the overlap to fall to 0.1 um"
+    tests: [mechanics_common_extended_hertz]
+    column: t_overlap_below_0p1um_s
+    unit: s
+    definition: "Time at which the overlap first falls to 0.1 um, interpolated as t_half_overlap."
+    formula: "t such that delta(t) = 0.1 um"
+    reference: {column: ode_t_overlap_below_0p1um_s, text: "root on the dense ODE solution"}
+    deviation: {column: difference, unit: s, definition: "value - reference_value (computed by collect.py)"}
+  - id: mean_abs_dev_ode
+    name: "Mean absolute deviation from the reference ODE, first 3 h"
+    tests: [mechanics_common_extended_hertz]
+    column: mean_abs_dev_from_ode_um
+    unit: um
+    definition: "Mean over the samples with t <= 10800 s of |delta_tool(t) - delta_ODE(t)|."
+    formula: "mean_{t_i <= 10800 s} |delta(t_i) - delta_ODE(t_i)|"
+    reference: {text: "none; the metric is itself a deviation from the reference ODE"}
+    deviation: {column: none, definition: "the value is the deviation"}
+  - id: distance_end
+    name: "Centre-to-centre distance at the last sample"
+    tests: [mechanics_common_extended_hertz]
+    column: distance_end_um
+    unit: um
+    definition: "10 um minus the overlap at the last sample."
+    formula: "10 um - delta(t_end)"
+    reference: {text: "see overlap_end"}
+    deviation: {column: none, definition: "see overlap_end"}
+  # ---------------------------------------------------------------- built-in contact
+  - id: start_distance
+    name: "Initial centre-to-centre distance"
+    tests: [mechanics_builtin_pushing]
+    column: start_distance_um
+    unit: um
+    definition: "Distance between the two cell centres at the first sample."
+    formula: "d(t_0)"
+    reference: {text: "protocol: 30 um (cross-tool comparison only)"}
+    deviation: {column: none, definition: "not applicable (no reference)"}
+  - id: min_distance
+    name: "Minimum centre-to-centre distance"
+    tests: [mechanics_builtin_pushing]
+    column: min_distance_um
+    unit: um
+    definition: "Smallest distance between the two cell centres over the run; the time at which it occurs is given in the condition column."
+    formula: "min_t d(t)"
+    reference: {text: "none (cross-tool comparison only)"}
+    deviation: {column: none, definition: "not applicable (no reference)"}
+  - id: final_distance
+    name: "Centre-to-centre distance at the last sample"
+    tests: [mechanics_builtin_pushing]
+    column: final_distance_um
+    unit: um
+    definition: "Distance between the two cell centres at the last sample; the time of that sample is given in the condition column."
+    formula: "d(t_end)"
+    reference: {text: "none (cross-tool comparison only)"}
+    deviation: {column: none, definition: "not applicable (no reference)"}
+  - id: residual_overlap
+    name: "Residual overlap at the last sample"
+    tests: [mechanics_builtin_pushing]
+    column: residual_overlap_um
+    unit: um
+    definition: "Cell diameter (10 um) minus the final centre-to-centre distance (t1s:513)."
+    formula: "10 um - d(t_end)"
+    reference: {text: "none (cross-tool comparison only)"}
+    deviation: {column: none, definition: "not applicable (no reference)"}
+  # ---------------------------------------------------------------- cell cycle
+  - id: v0
+    name: "Initial volume"
+    tests: [cell_cycle]
+    column: V0
+    unit_by_tool: {BioDynaMo: um3, Chaste: "dimensionless (as written by Chaste)", CompuTiX: um3, PhysiCell: um3, TiSim: "relative volume (dimensionless)"}
+    definition: "Volume of the tracked cell at the first sample (BioDynaMo mother cell, Chaste first cell record, CompuTiX volume per parent or child cell, PhysiCell cell id 0, TiSim cell 1)."
+    formula: "V(t_0)"
+    reference: {text: "not compared (units differ between tools)"}
+    deviation: {column: none, definition: "not applicable"}
+    notebook_difference: "fixed_cell_cycle_comparison.ipynb averages over all cells and normalises by the mean volume at the first time point; the script follows one cell."
+  - id: vmax_pct
+    name: "Maximum volume, as a percentage of the initial volume"
+    tests: [cell_cycle]
+    column: Vmax_pct_of_V0
+    unit: "%"
+    definition: "Largest volume of the tracked cell over the run, divided by its initial volume."
+    formula: "100 max_t V(t) / V(t_0)"
+    reference: {column: reference_row.Vmax_pct_of_V0, text: "same quantity for the reference volume trajectory (0 to 24 h)"}
+    deviation: {column: difference, unit: "percentage points", definition: "value - reference_value (computed by collect.py)"}
+  - id: t_vmax
+    name: "Time of the maximum volume"
+    tests: [cell_cycle]
+    column: t_Vmax_h
+    unit: h
+    definition: "Time at which the tracked cell reaches its largest volume (first occurrence)."
+    formula: "argmax_t V(t)"
+    reference: {column: reference_row.t_Vmax_h, text: "same quantity for the reference trajectory"}
+    deviation: {column: difference, unit: h, definition: "value - reference_value (computed by collect.py)"}
+  - id: division_count
+    name: "Number of division events detected"
+    tests: [cell_cycle]
+    column: division_events
+    unit: count
+    definition: "Number of drops of the tracked volume by more than 25 % of V0 between consecutive samples (t1s:55-56, 526); the intervals in which they occur are given in the condition column."
+    formula: "#{i : V(t_i+1) - V(t_i) < -0.25 V(t_0)}"
+    reference: {column: reference_row.division_events, text: "same count for the reference trajectory, which covers 0 to 24 h only"}
+    deviation: {column: none, definition: "not computed (the reference covers one cycle)"}
+  # ---------------------------------------------------------------- monolayer
+  - id: d_day14
+    name: "Colony diameter at day 14"
+    tests: [monolayer]
+    column: d_at_day14_um
+    unit: um
+    definition: "Simulated diameter at the sample nearest to day 14 (start of the experimental series). The diameter definition differs between tools (see settings)."
+    formula: "d(t_k), t_k nearest to 14 days"
+    reference: {column: ref.first_diameter_um, text: "first experimental point (day 14.0)"}
+    deviation: {column: none, definition: "not computed (the tool sample nearest to day 14 is not exactly at day 14)"}
+  - id: d_last
+    name: "Colony diameter at the last sample"
+    tests: [monolayer]
+    column: d_last_um
+    unit: um
+    definition: "Simulated diameter at the last sample; its day is given in the condition column."
+    formula: "d(t_end)"
+    reference: {text: "last experimental point: 3040 um at day 26.92 (see reference series)"}
+    deviation: {column: none, definition: "not computed (t_end differs from 26.92 days)"}
+  - id: dev_mean_abs
+    name: "Mean absolute deviation from the experimental diameter, days 14.0 to 26.92"
+    tests: [monolayer]
+    column: deviation_mean_abs_um
+    unit: um
+    definition: "Simulated diameter minus the linear interpolation of the Brú et al. points, absolute value, averaged over the simulated samples between 14.0 and 26.92 days (t1s:57-58, 594-605)."
+    formula: "mean_{t_i in [14, 26.92] d} |d(t_i) - d_exp,interp(t_i)|"
+    reference: {text: "none; the metric is itself a deviation from the experimental data"}
+    deviation: {column: none, definition: "the value is the deviation"}
+    notebook_difference: "monolayer_comparison.ipynb extrapolates the experimental curve as a constant up to 27 days; the script stops at 26.92 days."
+  - id: dev_max_abs
+    name: "Maximum absolute deviation from the experimental diameter"
+    tests: [monolayer]
+    column: deviation_max_abs_um
+    unit: um
+    definition: "Maximum over the same samples of |d(t_i) - d_exp,interp(t_i)|."
+    formula: "max_{t_i in [14, 26.92] d} |d(t_i) - d_exp,interp(t_i)|"
+    reference: {text: "none; the metric is itself a deviation"}
+    deviation: {column: none, definition: "the value is the deviation"}
+  - id: dev_max_abs_pct
+    name: "Maximum absolute deviation, as a percentage of the experimental diameter"
+    tests: [monolayer]
+    column: deviation_max_abs_pct
+    unit: "%"
+    definition: "dev_max_abs divided by the interpolated experimental diameter at the same time."
+    formula: "100 dev_max_abs / d_exp,interp(t*)"
+    reference: {text: "none; the metric is itself a deviation"}
+    deviation: {column: none, definition: "the value is the deviation"}
+  - id: dev_min
+    name: "Most negative deviation from the experimental diameter"
+    tests: [monolayer]
+    column: deviation_min_um
+    unit: um
+    definition: "Minimum of the signed deviation d(t_i) - d_exp,interp(t_i)."
+    formula: "min_i (d(t_i) - d_exp,interp(t_i))"
+    reference: {text: "none; the metric is itself a deviation"}
+    deviation: {column: none, definition: "the value is the deviation"}
+  - id: dev_max
+    name: "Most positive deviation from the experimental diameter"
+    tests: [monolayer]
+    column: deviation_max_um
+    unit: um
+    definition: "Maximum of the signed deviation d(t_i) - d_exp,interp(t_i)."
+    formula: "max_i (d(t_i) - d_exp,interp(t_i))"
+    reference: {text: "none; the metric is itself a deviation"}
+    deviation: {column: none, definition: "the value is the deviation"}
+  - id: cells_first
+    name: "Number of cells at the first sample"
+    tests: [monolayer]
+    column: cells_first
+    unit: count
+    definition: "Number of cells at the first stored sample (tools start from one cell or from a pre-grown colony)."
+    formula: "N(t_0)"
+    reference: {text: "not reported in the experimental data"}
+    deviation: {column: none, definition: "not applicable"}
+  - id: cells_last
+    name: "Number of cells at the last sample"
+    tests: [monolayer]
+    column: cells_last
+    unit: count
+    definition: "Number of cells at the last stored sample."
+    formula: "N(t_end)"
+    reference: {text: "not reported in the experimental data"}
+    deviation: {column: none, definition: "not applicable"}
+
+not_shown:
+  - column: mean_abs_dev_from_notebook_curve_um
+    reason: "deviation from the uncorrected notebook reference curve (known issue KI-01); kept in the script output for comparison only"
+  - column: t_half_first_sample_s, ode_t_half_first_sample_s
+    reason: "first-sample half-times kept by the script for comparison with earlier versions (t1s:76-81)"

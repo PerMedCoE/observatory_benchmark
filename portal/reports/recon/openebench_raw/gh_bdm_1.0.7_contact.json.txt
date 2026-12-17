@@ -1,0 +1,1 @@
+GET https://raw.githubusercontent.com/inab/benchmarking-data-model/1.0.7/json-schemas/1.0.x/contact.json

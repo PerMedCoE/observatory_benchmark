@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tools | CBM benchmark results</title>
+<meta name="description" content="Tools">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">CBM benchmark <span>results portal</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Colour theme">Theme: auto</button>
+  </div>
+  <nav class="wrap" aria-label="Main"><ul><li><a href="index.html">Overview</a></li><li><a href="tests.html">Tests</a></li><li><a href="tools.html" aria-current="page">Tools</a></li><li><a href="methods.html">Metrics and methods</a></li><li><a href="contribute.html">Add a tool or a test</a></li><li><a href="downloads.html">Downloads</a></li></ul></nav>
+</header>
+<div class="prov-strip"><div class="wrap">Data from repository commit
+  <a href="https://github.com/PerMedCoE/observatory_benchmark/tree/12259596b7552bab66fd74cf1121a4eed18ac229"><code>12259596b</code></a> (27 November 2026).
+  Tools are listed in alphabetical order. <span class="no-ranking">This portal does not rank tools.</span></div></div>
+<main id="main" class="wrap">
+<h1>Tools</h1>
+<p>The five tools, in alphabetical order. Versions and settings are those declared in the repository;
+"not declared" means no file states them. Descriptions of the tools' modelling approaches are to be
+written with the tool developers [TO CONFIRM].</p>
+<section class="toolcard" id="BioDynaMo" aria-labelledby="h-BioDynaMo">
+<h2 id="h-BioDynaMo"><span class="sw big" style="background:#E69F00"></span>BioDynaMo</h2>
+<dl class="kv">
+<dt>Colour and marker</dt><dd><code>#E69F00</code>, circle marker, solid line (palette from <a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/ResultAnalysis/figure_style.py#L51-L63"><code>ResultAnalysis/figure_style.py:51-63</code></a>)</dd>
+<dt>Version</dt><dd>v1.05.158-c4704305<br><a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/Biodynamo/diffusion_decay_test/results/metadata#L26"><code>Biodynamo/diffusion_decay_test/results/metadata:26</code></a><span class="d">same version in the metadata of every BioDynaMo run</span></dd>
+<dt>Repository folder</dt><dd><a href="https://github.com/PerMedCoE/observatory_benchmark/tree/12259596b7552bab66fd74cf1121a4eed18ac229/Biodynamo"><code>Biodynamo/</code></a>; README: <a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/Biodynamo/README.md"><code>Biodynamo/README.md</code></a></dd>
+<dt>Home page</dt><dd><a href="https://biodynamo.org/">https://biodynamo.org/</a> (link from <a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/README.md#L13"><code>README.md:13</code></a>)</dd>
+<dt>Known issues naming this tool</dt><dd><a href="tests/monolayer.html#KI-05">KI-05</a> (fixed), <a href="tests/mechanics_common_extended_hertz.html#KI-10">KI-10</a> (to confirm), <a href="tests/diffusion_decay.html#KI-14">KI-14</a> (open), <a href="tests/mechanics_builtin_pushing.html#KI-15">KI-15</a> (open)</dd>
+</dl>
+<div class="tablewrap"><table class="plain"><caption>Participation of BioDynaMo</caption><thead><tr><th scope="col">Test</th><th scope="col">Status</th></tr></thead><tbody><tr><th scope="row"><a href="tests/diffusion_decay.html">Reaction-diffusion, constant decay without cells</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/diffusion_uptake.html">Reaction-diffusion, uptake by 12 point sinks</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/mechanics_external_impulse.html">Mechanics, external impulse with friction</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/mechanics_common_extended_hertz.html">Mechanics, relaxation of two overlapping cells under a common extended Hertz law</a></th><td><span class="badge st-known-issue">known issue</span></td></tr><tr><th scope="row"><a href="tests/mechanics_builtin_pushing.html">Mechanics, pushing with each tool&#x27;s built-in contact model</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/cell_cycle.html">Cell cycle and volume growth</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/monolayer.html">Monolayer growth use case</a></th><td><span class="badge st-submitted">submitted</span></td></tr></tbody></table></div>
+</section><section class="toolcard" id="Chaste" aria-labelledby="h-Chaste">
+<h2 id="h-Chaste"><span class="sw big" style="background:#0072B2"></span>Chaste</h2>
+<dl class="kv">
+<dt>Colour and marker</dt><dd><code>#0072B2</code>, square marker, dash line (palette from <a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/ResultAnalysis/figure_style.py#L51-L63"><code>ResultAnalysis/figure_style.py:51-63</code></a>)</dd>
+<dt>Version</dt><dd>not declared</dd>
+<dt>Repository folder</dt><dd><a href="https://github.com/PerMedCoE/observatory_benchmark/tree/12259596b7552bab66fd74cf1121a4eed18ac229/Chaste"><code>Chaste/</code></a>; README: no README at the top of the folder</dd>
+<dt>Home page</dt><dd><a href="https://www.cs.ox.ac.uk/chaste/">https://www.cs.ox.ac.uk/chaste/</a> (link from <a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/README.md#L14"><code>README.md:14</code></a>)</dd>
+<dt>Known issues naming this tool</dt><dd><a href="tests/mechanics_external_impulse.html#KI-07">KI-07</a> (to confirm), <a href="tests/mechanics_builtin_pushing.html#KI-08">KI-08</a> (to confirm), <a href="tests/mechanics_common_extended_hertz.html#KI-11">KI-11</a> (to confirm), <a href="tests/diffusion_decay.html#KI-12">KI-12</a> (to confirm), <a href="tests/monolayer.html#KI-13">KI-13</a> (to confirm)</dd>
+</dl>
+<div class="tablewrap"><table class="plain"><caption>Participation of Chaste</caption><thead><tr><th scope="col">Test</th><th scope="col">Status</th></tr></thead><tbody><tr><th scope="row"><a href="tests/diffusion_decay.html">Reaction-diffusion, constant decay without cells</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/diffusion_uptake.html">Reaction-diffusion, uptake by 12 point sinks</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/mechanics_external_impulse.html">Mechanics, external impulse with friction</a></th><td><span class="badge st-known-issue">known issue</span></td></tr><tr><th scope="row"><a href="tests/mechanics_common_extended_hertz.html">Mechanics, relaxation of two overlapping cells under a common extended Hertz law</a></th><td><span class="badge st-partly-submitted">partly submitted</span></td></tr><tr><th scope="row"><a href="tests/mechanics_builtin_pushing.html">Mechanics, pushing with each tool&#x27;s built-in contact model</a></th><td><span class="badge st-known-issue">known issue</span></td></tr><tr><th scope="row"><a href="tests/cell_cycle.html">Cell cycle and volume growth</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/monolayer.html">Monolayer growth use case</a></th><td><span class="badge st-submitted">submitted</span></td></tr></tbody></table></div>
+</section><section class="toolcard" id="CompuTiX" aria-labelledby="h-CompuTiX">
+<h2 id="h-CompuTiX"><span class="sw big" style="background:#D55E00"></span>CompuTiX</h2>
+<dl class="kv">
+<dt>Colour and marker</dt><dd><code>#D55E00</code>, triangle-up marker, dot line (palette from <a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/ResultAnalysis/figure_style.py#L51-L63"><code>ResultAnalysis/figure_style.py:51-63</code></a>)</dd>
+<dt>Version</dt><dd>Docker image release:r26.03<br><a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/CompuTiX/diffusion_single/README.md#L16"><code>CompuTiX/diffusion_single/README.md:16</code></a><span class="d">same image named in every CompuTiX test README</span></dd>
+<dt>Repository folder</dt><dd><a href="https://github.com/PerMedCoE/observatory_benchmark/tree/12259596b7552bab66fd74cf1121a4eed18ac229/CompuTiX"><code>CompuTiX/</code></a>; README: <a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/CompuTiX/README.md"><code>CompuTiX/README.md</code></a></dd>
+<dt>Home page</dt><dd>none given in the repository README (<a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/README.md#L15"><code>README.md:15</code></a>)</dd>
+<dt>Known issues naming this tool</dt><dd><a href="tests/diffusion_uptake.html#KI-03">KI-03</a> (open), <a href="tests/cell_cycle.html#KI-04">KI-04</a> (fixed), <a href="tests/mechanics_common_extended_hertz.html#KI-10">KI-10</a> (to confirm)</dd>
+</dl>
+<div class="tablewrap"><table class="plain"><caption>Participation of CompuTiX</caption><thead><tr><th scope="col">Test</th><th scope="col">Status</th></tr></thead><tbody><tr><th scope="row"><a href="tests/diffusion_decay.html">Reaction-diffusion, constant decay without cells</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/diffusion_uptake.html">Reaction-diffusion, uptake by 12 point sinks</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/mechanics_external_impulse.html">Mechanics, external impulse with friction</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/mechanics_common_extended_hertz.html">Mechanics, relaxation of two overlapping cells under a common extended Hertz law</a></th><td><span class="badge st-known-issue">known issue</span></td></tr><tr><th scope="row"><a href="tests/mechanics_builtin_pushing.html">Mechanics, pushing with each tool&#x27;s built-in contact model</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/cell_cycle.html">Cell cycle and volume growth</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/monolayer.html">Monolayer growth use case</a></th><td><span class="badge st-submitted">submitted</span></td></tr></tbody></table></div>
+</section><section class="toolcard" id="PhysiCell" aria-labelledby="h-PhysiCell">
+<h2 id="h-PhysiCell"><span class="sw big" style="background:#009E73"></span>PhysiCell</h2>
+<dl class="kv">
+<dt>Colour and marker</dt><dd><code>#009E73</code>, diamond marker, dashdot line (palette from <a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/ResultAnalysis/figure_style.py#L51-L63"><code>ResultAnalysis/figure_style.py:51-63</code></a>)</dd>
+<dt>Version</dt><dd>1.14.2<br><a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/PhysiCell/results/diffusion_decay/size_5/final.xml#L6"><code>PhysiCell/results/diffusion_decay/size_5/final.xml:6</code></a><span class="d">same version in final.xml of every PhysiCell run; PhysiCell_settings*.xml say version=&quot;devel-version&quot;</span></dd>
+<dt>Repository folder</dt><dd><a href="https://github.com/PerMedCoE/observatory_benchmark/tree/12259596b7552bab66fd74cf1121a4eed18ac229/PhysiCell"><code>PhysiCell/</code></a>; README: no README at the top of the folder</dd>
+<dt>Home page</dt><dd><a href="http://physicell.org/">http://physicell.org/</a> (link from <a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/README.md#L16"><code>README.md:16</code></a>)</dd>
+<dt>Known issues naming this tool</dt><dd><a href="tests/mechanics_common_extended_hertz.html#KI-09">KI-09</a> (open), <a href="tests/diffusion_uptake.html#KI-16">KI-16</a> (open)</dd>
+</dl>
+<div class="tablewrap"><table class="plain"><caption>Participation of PhysiCell</caption><thead><tr><th scope="col">Test</th><th scope="col">Status</th></tr></thead><tbody><tr><th scope="row"><a href="tests/diffusion_decay.html">Reaction-diffusion, constant decay without cells</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/diffusion_uptake.html">Reaction-diffusion, uptake by 12 point sinks</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/mechanics_external_impulse.html">Mechanics, external impulse with friction</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/mechanics_common_extended_hertz.html">Mechanics, relaxation of two overlapping cells under a common extended Hertz law</a></th><td><span class="badge st-known-issue">known issue</span></td></tr><tr><th scope="row"><a href="tests/mechanics_builtin_pushing.html">Mechanics, pushing with each tool&#x27;s built-in contact model</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/cell_cycle.html">Cell cycle and volume growth</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/monolayer.html">Monolayer growth use case</a></th><td><span class="badge st-submitted">submitted</span></td></tr></tbody></table></div>
+</section><section class="toolcard" id="TiSim" aria-labelledby="h-TiSim">
+<h2 id="h-TiSim"><span class="sw big" style="background:#CC79A7"></span>TiSim</h2>
+<dl class="kv">
+<dt>Colour and marker</dt><dd><code>#CC79A7</code>, triangle-down marker, longdash line (palette from <a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/ResultAnalysis/figure_style.py#L51-L63"><code>ResultAnalysis/figure_style.py:51-63</code></a>)</dd>
+<dt>Version</dt><dd>not declared<br><a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/Tisim/README.md#L3"><code>Tisim/README.md:3</code></a><span class="d">README defers version and parameter tables to the manuscript</span></dd>
+<dt>Repository folder</dt><dd><a href="https://github.com/PerMedCoE/observatory_benchmark/tree/12259596b7552bab66fd74cf1121a4eed18ac229/Tisim"><code>Tisim/</code></a>; README: <a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/Tisim/README.md"><code>Tisim/README.md</code></a></dd>
+<dt>Home page</dt><dd>none given in the repository README (<a class="src" href="https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/README.md#L17"><code>README.md:17</code></a>)</dd>
+<dt>Known issues naming this tool</dt><dd><a href="tests/mechanics_common_extended_hertz.html#KI-10">KI-10</a> (to confirm)</dd>
+</dl>
+<div class="tablewrap"><table class="plain"><caption>Participation of TiSim</caption><thead><tr><th scope="col">Test</th><th scope="col">Status</th></tr></thead><tbody><tr><th scope="row"><a href="tests/diffusion_decay.html">Reaction-diffusion, constant decay without cells</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/diffusion_uptake.html">Reaction-diffusion, uptake by 12 point sinks</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/mechanics_external_impulse.html">Mechanics, external impulse with friction</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/mechanics_common_extended_hertz.html">Mechanics, relaxation of two overlapping cells under a common extended Hertz law</a></th><td><span class="badge st-known-issue">known issue</span></td></tr><tr><th scope="row"><a href="tests/mechanics_builtin_pushing.html">Mechanics, pushing with each tool&#x27;s built-in contact model</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/cell_cycle.html">Cell cycle and volume growth</a></th><td><span class="badge st-submitted">submitted</span></td></tr><tr><th scope="row"><a href="tests/monolayer.html">Monolayer growth use case</a></th><td><span class="badge st-submitted">submitted</span></td></tr></tbody></table></div>
+</section>
+</main>
+<footer class="site"><div class="wrap">
+  <p>PerMedCoE benchmark of off-lattice centre-based models (CBMs). Built 2026-11-27T12:21:54Z from
+  <code>portal/data</code> (collected 2026-11-27T10:50:41Z) by <code>portal/build/build_site.py</code>.
+  Plots drawn with plotly.js 3.3.0 (MIT licence), bundled with the site.</p>
+  <p>Concept DOI of the archived repository: <a href="https://doi.org/10.5281/zenodo.15911390">10.5281/zenodo.15911390</a>.</p>
+</div></footer>
+
+</body>
+</html>

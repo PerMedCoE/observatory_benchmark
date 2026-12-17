@@ -1,0 +1,2258 @@
+[
+ {
+  "_id": "PerMedCoE:CBM2026_diffusion_decay_reference",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_diffusion_decay"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference for diffusion_decay",
+  "description": "ResultAnalysis/analytical_solutions/diffusion/Decay/analytical_values.csv",
+  "version": "12259596b",
+  "type": "public_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/ResultAnalysis/analytical_solutions/diffusion/Decay/analytical_values.csv",
+   "attrs": [
+    "archive"
+   ],
+   "status": "ok",
+   "validation_date": "2026-11-30T11:52:48Z"
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_diffusion_decay_reference_values",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_diffusion_decay"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference values for diffusion_decay",
+  "description": "Reference value of each metric for each participant, as computed by meta_test/table1_summary.py",
+  "version": "12259596b",
+  "type": "metrics_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "inline_data": {
+    "reference_values": [
+     {
+      "participant_id": "BioDynaMo_N6_dx40um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676169088,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N12_dx20um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676169088,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N24_dx10um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676093646,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N48_dx5um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676093646,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N6_dx40um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676085349,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N12_dx20um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676085349,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N24_dx10um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676085349,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N48_dx5um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676085349,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042677004312,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042677004312,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042677004312,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042677004312,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx40um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676085349,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx20um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676085349,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx10um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676085349,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx5um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676085349,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "TiSim_N10_dx24um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676220153,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "TiSim_N20_dx12um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676220153,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "TiSim_N40_dx6um",
+      "metric_id": "average_conc_end",
+      "reference_value": 6.858042676220153,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N6_dx40um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.769875993582127,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N12_dx20um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.769875993582127,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N24_dx10um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759932897334,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N48_dx5um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759932897334,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N6_dx40um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759932575734,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N12_dx20um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759932575734,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N24_dx10um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759932575734,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N48_dx5um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759932575734,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759968192768,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759968192768,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759968192768,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759968192768,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx40um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759932575734,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx20um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759932575734,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx10um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759932575734,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx5um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759932575734,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "TiSim_N10_dx24um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759937800435,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "TiSim_N20_dx12um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759937800435,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "TiSim_N40_dx6um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 2.7698759937800435,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N6_dx40um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N12_dx20um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N24_dx10um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N48_dx5um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N6_dx40um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N12_dx20um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N24_dx10um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N48_dx5um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx40um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx20um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx10um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx5um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "TiSim_N10_dx24um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "TiSim_N20_dx12um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "TiSim_N40_dx6um",
+      "metric_id": "t_steady_average",
+      "reference_value": 2.183,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N6_dx40um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N12_dx20um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N24_dx10um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N48_dx5um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N6_dx40um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N12_dx20um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N24_dx10um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N48_dx5um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx40um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx20um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx10um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx5um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "TiSim_N10_dx24um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "TiSim_N20_dx12um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "TiSim_N40_dx6um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 2.44,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     }
+    ]
+   }
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_diffusion_uptake_reference",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_diffusion_uptake"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference for diffusion_uptake",
+  "description": "ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/analytical_values.csv",
+  "version": "12259596b",
+  "type": "public_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/analytical_values.csv",
+   "attrs": [
+    "archive"
+   ],
+   "status": "ok",
+   "validation_date": "2026-11-30T11:52:48Z"
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_diffusion_uptake_reference_values",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_diffusion_uptake"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference values for diffusion_uptake",
+  "description": "Reference value of each metric for each participant, as computed by meta_test/table1_summary.py",
+  "version": "12259596b",
+  "type": "metrics_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "inline_data": {
+    "reference_values": [
+     {
+      "participant_id": "BioDynaMo_N6_dx40um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783747875085576,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N12_dx20um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783747875085576,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N24_dx10um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.78374779161559,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N48_dx5um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.78374779161559,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N6_dx40um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783747782388737,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N12_dx20um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783747782388737,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N24_dx10um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783747782388737,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N48_dx5um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783747782388737,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783748752651054,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783748752651054,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783748752651054,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783748752651054,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx40um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783747782388737,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx20um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783747782388737,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx10um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783747782388737,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx5um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783747782388737,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "TiSim_N10_dx24um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783747782388737,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "TiSim_N20_dx12um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783747782388737,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "TiSim_N40_dx6um",
+      "metric_id": "average_conc_end",
+      "reference_value": 9.783747782388737,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical average at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N6_dx40um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127679029497742,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N12_dx20um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127679029497742,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N24_dx10um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127678705986058,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N48_dx5um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127678705986058,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N6_dx40um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127678670224743,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N12_dx20um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127678670224743,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N24_dx10um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127678670224743,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "Chaste_N48_dx5um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127678670224743,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127682430752471,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127682430752471,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127682430752471,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127682430752471,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx40um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127678670224743,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx20um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127678670224743,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx10um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127678670224743,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "PhysiCell_dx5um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127678670224743,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "TiSim_N10_dx24um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127678670224743,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "TiSim_N20_dx12um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127678670224743,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "TiSim_N40_dx6um",
+      "metric_id": "centre_conc_end",
+      "reference_value": 7.127678670224743,
+      "unit": "uM",
+      "reference_type": "analytical",
+      "note": "analytical centre value at the analytical sample nearest to t_end"
+     },
+     {
+      "participant_id": "BioDynaMo_N6_dx40um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N12_dx20um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N24_dx10um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N48_dx5um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N6_dx40um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N12_dx20um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N24_dx10um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N48_dx5um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx40um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx20um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx10um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx5um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "TiSim_N10_dx24um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "TiSim_N20_dx12um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "TiSim_N40_dx6um",
+      "metric_id": "t_steady_average",
+      "reference_value": 4.6607,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N6_dx40um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N12_dx20um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N24_dx10um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "BioDynaMo_N48_dx5um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N6_dx40um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N12_dx20um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N24_dx10um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "Chaste_N48_dx5um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N7_dx34.29um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N15_dx16.00um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N31_dx7.74um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "CompuTiX_N63_dx3.81um_dt0.006s",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx40um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx20um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx10um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "PhysiCell_dx5um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "TiSim_N10_dx24um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "TiSim_N20_dx12um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     },
+     {
+      "participant_id": "TiSim_N40_dx6um",
+      "metric_id": "t_steady_centre",
+      "reference_value": 3.4656,
+      "unit": "min",
+      "reference_type": "analytical",
+      "note": "same criterion applied to the analytical series"
+     }
+    ]
+   }
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_external_impulse_reference",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_external_impulse"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference for external_impulse",
+  "description": "ResultAnalysis/analytical_solutions/mechanics/analytical_values.csv",
+  "version": "12259596b",
+  "type": "public_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/ResultAnalysis/analytical_solutions/mechanics/analytical_values.csv",
+   "attrs": [
+    "archive"
+   ],
+   "status": "ok",
+   "validation_date": "2026-11-30T11:52:48Z"
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_external_impulse_reference_values",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_external_impulse"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference values for external_impulse",
+  "description": "Reference value of each metric for each participant, as computed by meta_test/table1_summary.py",
+  "version": "12259596b",
+  "type": "metrics_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "inline_data": {
+    "reference_values": [
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "plateau_velocity",
+      "reference_value": 0.0001666666666666,
+      "unit": "um/s",
+      "reference_type": "analytical",
+      "note": "analytical velocity between 3 s and 6 s"
+     },
+     {
+      "participant_id": "Chaste",
+      "metric_id": "plateau_velocity",
+      "reference_value": 0.0001666666666666,
+      "unit": "um/s",
+      "reference_type": "analytical",
+      "note": "analytical velocity between 3 s and 6 s"
+     },
+     {
+      "participant_id": "CompuTiX",
+      "metric_id": "plateau_velocity",
+      "reference_value": 0.0001666666666666,
+      "unit": "um/s",
+      "reference_type": "analytical",
+      "note": "analytical velocity between 3 s and 6 s"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "plateau_velocity",
+      "reference_value": 0.0001666666666666,
+      "unit": "um/s",
+      "reference_type": "analytical",
+      "note": "analytical velocity between 3 s and 6 s"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "plateau_velocity",
+      "reference_value": 0.0001666666666666,
+      "unit": "um/s",
+      "reference_type": "analytical",
+      "note": "analytical velocity between 3 s and 6 s"
+     },
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "displacement",
+      "reference_value": 0.0004999999999999,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "analytical displacement at the end"
+     },
+     {
+      "participant_id": "Chaste",
+      "metric_id": "displacement",
+      "reference_value": 0.0004999999999999,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "analytical displacement at the end"
+     },
+     {
+      "participant_id": "CompuTiX",
+      "metric_id": "displacement",
+      "reference_value": 0.0004999999999999,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "analytical displacement at the end"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "displacement",
+      "reference_value": 0.0004999999999999,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "analytical displacement at the end"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "displacement",
+      "reference_value": 0.0004999999999999,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "analytical displacement at the end"
+     }
+    ]
+   }
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_extended_hertz_drag_0p01_reference",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_extended_hertz_drag_0p01"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference for extended_hertz_drag_0p01",
+  "description": "overdamped ODE solved by meta_test/table1_summary.py (t1s:368-382)",
+  "version": "12259596b",
+  "type": "public_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py#L368-L382",
+   "attrs": [
+    "archive"
+   ],
+   "status": "ok",
+   "validation_date": "2026-11-30T11:52:48Z"
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_extended_hertz_drag_0p01_reference_values",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_extended_hertz_drag_0p01"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference values for extended_hertz_drag_0p01",
+  "description": "Reference value of each metric for each participant, as computed by meta_test/table1_summary.py",
+  "version": "12259596b",
+  "type": "metrics_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "inline_data": {
+    "reference_values": [
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "overlap_end",
+      "reference_value": 2.7161302343920864e-06,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "solution of the reference ODE at the same t_end"
+     },
+     {
+      "participant_id": "CompuTiX",
+      "metric_id": "overlap_end",
+      "reference_value": 8.708960150120145e-06,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "solution of the reference ODE at the same t_end"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "overlap_end",
+      "reference_value": 1.0261659442351594e-06,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "solution of the reference ODE at the same t_end"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "overlap_end",
+      "reference_value": 1.0261659442351594e-06,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "solution of the reference ODE at the same t_end"
+     },
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "t_half_overlap",
+      "reference_value": 7.335206448833296,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root of delta(t) = 0.5 um on the dense ODE solution"
+     },
+     {
+      "participant_id": "CompuTiX",
+      "metric_id": "t_half_overlap",
+      "reference_value": 7.335206448833296,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root of delta(t) = 0.5 um on the dense ODE solution"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "t_half_overlap",
+      "reference_value": 7.335206448833296,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root of delta(t) = 0.5 um on the dense ODE solution"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "t_half_overlap",
+      "reference_value": 7.335206448833296,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root of delta(t) = 0.5 um on the dense ODE solution"
+     },
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "t_overlap_0p1",
+      "reference_value": 38.29124518121692,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root on the dense ODE solution"
+     },
+     {
+      "participant_id": "CompuTiX",
+      "metric_id": "t_overlap_0p1",
+      "reference_value": 38.29124518121692,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root on the dense ODE solution"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "t_overlap_0p1",
+      "reference_value": 38.29124518121692,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root on the dense ODE solution"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "t_overlap_0p1",
+      "reference_value": 38.29124518121692,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root on the dense ODE solution"
+     }
+    ]
+   }
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_extended_hertz_drag_0p1_reference",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_extended_hertz_drag_0p1"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference for extended_hertz_drag_0p1",
+  "description": "overdamped ODE solved by meta_test/table1_summary.py (t1s:368-382)",
+  "version": "12259596b",
+  "type": "public_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py#L368-L382",
+   "attrs": [
+    "archive"
+   ],
+   "status": "ok",
+   "validation_date": "2026-11-30T11:52:48Z"
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_extended_hertz_drag_0p1_reference_values",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_extended_hertz_drag_0p1"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference values for extended_hertz_drag_0p1",
+  "description": "Reference value of each metric for each participant, as computed by meta_test/table1_summary.py",
+  "version": "12259596b",
+  "type": "metrics_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "inline_data": {
+    "reference_values": [
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "overlap_end",
+      "reference_value": 0.0002602603176358618,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "solution of the reference ODE at the same t_end"
+     },
+     {
+      "participant_id": "CompuTiX",
+      "metric_id": "overlap_end",
+      "reference_value": 0.0008380843426025946,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "solution of the reference ODE at the same t_end"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "overlap_end",
+      "reference_value": 9.491949381023769e-05,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "solution of the reference ODE at the same t_end"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "overlap_end",
+      "reference_value": 9.491949381023769e-05,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "solution of the reference ODE at the same t_end"
+     },
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "t_half_overlap",
+      "reference_value": 73.35206452931644,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root of delta(t) = 0.5 um on the dense ODE solution"
+     },
+     {
+      "participant_id": "CompuTiX",
+      "metric_id": "t_half_overlap",
+      "reference_value": 73.35206452931644,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root of delta(t) = 0.5 um on the dense ODE solution"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "t_half_overlap",
+      "reference_value": 73.35206452931644,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root of delta(t) = 0.5 um on the dense ODE solution"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "t_half_overlap",
+      "reference_value": 73.35206452931644,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root of delta(t) = 0.5 um on the dense ODE solution"
+     },
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "t_overlap_0p1",
+      "reference_value": 382.91245165697865,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root on the dense ODE solution"
+     },
+     {
+      "participant_id": "CompuTiX",
+      "metric_id": "t_overlap_0p1",
+      "reference_value": 382.91245165697865,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root on the dense ODE solution"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "t_overlap_0p1",
+      "reference_value": 382.91245165697865,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root on the dense ODE solution"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "t_overlap_0p1",
+      "reference_value": 382.91245165697865,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root on the dense ODE solution"
+     }
+    ]
+   }
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_extended_hertz_drag_1_reference",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_extended_hertz_drag_1"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference for extended_hertz_drag_1",
+  "description": "overdamped ODE solved by meta_test/table1_summary.py (t1s:368-382)",
+  "version": "12259596b",
+  "type": "public_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/meta_test/table1_summary.py#L368-L382",
+   "attrs": [
+    "archive"
+   ],
+   "status": "ok",
+   "validation_date": "2026-11-30T11:52:48Z"
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_extended_hertz_drag_1_reference_values",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_extended_hertz_drag_1"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference values for extended_hertz_drag_1",
+  "description": "Reference value of each metric for each participant, as computed by meta_test/table1_summary.py",
+  "version": "12259596b",
+  "type": "metrics_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "inline_data": {
+    "reference_values": [
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "overlap_end",
+      "reference_value": 0.01984472173310848,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "solution of the reference ODE at the same t_end"
+     },
+     {
+      "participant_id": "Chaste",
+      "metric_id": "overlap_end",
+      "reference_value": 0.008022769002163857,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "solution of the reference ODE at the same t_end"
+     },
+     {
+      "participant_id": "CompuTiX",
+      "metric_id": "overlap_end",
+      "reference_value": 0.05274346714713182,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "solution of the reference ODE at the same t_end"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "overlap_end",
+      "reference_value": 0.008022769002163857,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "solution of the reference ODE at the same t_end"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "overlap_end",
+      "reference_value": 0.008022769002163857,
+      "unit": "um",
+      "reference_type": "analytical",
+      "note": "solution of the reference ODE at the same t_end"
+     },
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "t_half_overlap",
+      "reference_value": 733.5206452636039,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root of delta(t) = 0.5 um on the dense ODE solution"
+     },
+     {
+      "participant_id": "Chaste",
+      "metric_id": "t_half_overlap",
+      "reference_value": 733.5206452636039,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root of delta(t) = 0.5 um on the dense ODE solution"
+     },
+     {
+      "participant_id": "CompuTiX",
+      "metric_id": "t_half_overlap",
+      "reference_value": 733.5206452636039,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root of delta(t) = 0.5 um on the dense ODE solution"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "t_half_overlap",
+      "reference_value": 733.5206452636039,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root of delta(t) = 0.5 um on the dense ODE solution"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "t_half_overlap",
+      "reference_value": 733.5206452636039,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root of delta(t) = 0.5 um on the dense ODE solution"
+     },
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "t_overlap_0p1",
+      "reference_value": 3829.124515523914,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root on the dense ODE solution"
+     },
+     {
+      "participant_id": "Chaste",
+      "metric_id": "t_overlap_0p1",
+      "reference_value": 3829.124515523914,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root on the dense ODE solution"
+     },
+     {
+      "participant_id": "CompuTiX",
+      "metric_id": "t_overlap_0p1",
+      "reference_value": 3829.124515523914,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root on the dense ODE solution"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "t_overlap_0p1",
+      "reference_value": 3829.124515523914,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root on the dense ODE solution"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "t_overlap_0p1",
+      "reference_value": 3829.124515523914,
+      "unit": "s",
+      "reference_type": "analytical",
+      "note": "root on the dense ODE solution"
+     }
+    ]
+   }
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_cell_cycle_reference",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_cell_cycle"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference for cell_cycle",
+  "description": "ResultAnalysis/analytical_solutions/experimental_data/Cell cycle volume dynamics.txt",
+  "version": "12259596b",
+  "type": "public_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/ResultAnalysis/analytical_solutions/experimental_data/Cell%20cycle%20volume%20dynamics.txt",
+   "attrs": [
+    "archive"
+   ],
+   "status": "ok",
+   "validation_date": "2026-11-30T11:52:48Z"
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_cell_cycle_reference_values",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_cell_cycle"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference values for cell_cycle",
+  "description": "Reference value of each metric for each participant, as computed by meta_test/table1_summary.py",
+  "version": "12259596b",
+  "type": "metrics_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "inline_data": {
+    "reference_values": [
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "vmax_pct",
+      "reference_value": 200.33524659182038,
+      "unit": "%",
+      "reference_type": "experimental",
+      "note": "same quantity for the reference volume trajectory (0 to 24 h)"
+     },
+     {
+      "participant_id": "Chaste",
+      "metric_id": "vmax_pct",
+      "reference_value": 200.33524659182038,
+      "unit": "%",
+      "reference_type": "experimental",
+      "note": "same quantity for the reference volume trajectory (0 to 24 h)"
+     },
+     {
+      "participant_id": "CompuTiX_volume_per_child_cell",
+      "metric_id": "vmax_pct",
+      "reference_value": 200.33524659182038,
+      "unit": "%",
+      "reference_type": "experimental",
+      "note": "same quantity for the reference volume trajectory (0 to 24 h)"
+     },
+     {
+      "participant_id": "CompuTiX_volume_per_parent_cell",
+      "metric_id": "vmax_pct",
+      "reference_value": 200.33524659182038,
+      "unit": "%",
+      "reference_type": "experimental",
+      "note": "same quantity for the reference volume trajectory (0 to 24 h)"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "vmax_pct",
+      "reference_value": 200.33524659182038,
+      "unit": "%",
+      "reference_type": "experimental",
+      "note": "same quantity for the reference volume trajectory (0 to 24 h)"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "vmax_pct",
+      "reference_value": 200.33524659182038,
+      "unit": "%",
+      "reference_type": "experimental",
+      "note": "same quantity for the reference volume trajectory (0 to 24 h)"
+     },
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "t_vmax",
+      "reference_value": 17.5,
+      "unit": "h",
+      "reference_type": "experimental",
+      "note": "same quantity for the reference trajectory"
+     },
+     {
+      "participant_id": "Chaste",
+      "metric_id": "t_vmax",
+      "reference_value": 17.5,
+      "unit": "h",
+      "reference_type": "experimental",
+      "note": "same quantity for the reference trajectory"
+     },
+     {
+      "participant_id": "CompuTiX_volume_per_child_cell",
+      "metric_id": "t_vmax",
+      "reference_value": 17.5,
+      "unit": "h",
+      "reference_type": "experimental",
+      "note": "same quantity for the reference trajectory"
+     },
+     {
+      "participant_id": "CompuTiX_volume_per_parent_cell",
+      "metric_id": "t_vmax",
+      "reference_value": 17.5,
+      "unit": "h",
+      "reference_type": "experimental",
+      "note": "same quantity for the reference trajectory"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "t_vmax",
+      "reference_value": 17.5,
+      "unit": "h",
+      "reference_type": "experimental",
+      "note": "same quantity for the reference trajectory"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "t_vmax",
+      "reference_value": 17.5,
+      "unit": "h",
+      "reference_type": "experimental",
+      "note": "same quantity for the reference trajectory"
+     },
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "division_count",
+      "reference_value": 1.0,
+      "unit": "count",
+      "reference_type": "experimental",
+      "note": "same count for the reference trajectory, which covers 0 to 24 h only"
+     },
+     {
+      "participant_id": "Chaste",
+      "metric_id": "division_count",
+      "reference_value": 1.0,
+      "unit": "count",
+      "reference_type": "experimental",
+      "note": "same count for the reference trajectory, which covers 0 to 24 h only"
+     },
+     {
+      "participant_id": "CompuTiX_volume_per_child_cell",
+      "metric_id": "division_count",
+      "reference_value": 1.0,
+      "unit": "count",
+      "reference_type": "experimental",
+      "note": "same count for the reference trajectory, which covers 0 to 24 h only"
+     },
+     {
+      "participant_id": "CompuTiX_volume_per_parent_cell",
+      "metric_id": "division_count",
+      "reference_value": 1.0,
+      "unit": "count",
+      "reference_type": "experimental",
+      "note": "same count for the reference trajectory, which covers 0 to 24 h only"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "division_count",
+      "reference_value": 1.0,
+      "unit": "count",
+      "reference_type": "experimental",
+      "note": "same count for the reference trajectory, which covers 0 to 24 h only"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "division_count",
+      "reference_value": 1.0,
+      "unit": "count",
+      "reference_type": "experimental",
+      "note": "same count for the reference trajectory, which covers 0 to 24 h only"
+     }
+    ]
+   }
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_monolayer_reference",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_monolayer"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference for monolayer",
+  "description": "ResultAnalysis/analytical_solutions/experimental_data/2D monolayer data from Bru et al 1998.txt (Brú et al. 1998)",
+  "version": "12259596b",
+  "type": "public_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "uri": "https://github.com/PerMedCoE/observatory_benchmark/blob/12259596b7552bab66fd74cf1121a4eed18ac229/ResultAnalysis/analytical_solutions/experimental_data/2D%20monolayer%20data%20from%20Bru%20et%20al%201998.txt",
+   "attrs": [
+    "archive"
+   ],
+   "status": "ok",
+   "validation_date": "2026-11-30T11:52:48Z"
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ },
+ {
+  "_id": "PerMedCoE:CBM2026_monolayer_reference_values",
+  "_schema": "https://www.elixir-europe.org/excelerate/WP2/json-schemas/1.0/Dataset",
+  "challenge_ids": [
+   "PerMedCoE:CBM2026_monolayer"
+  ],
+  "community_ids": [
+   "OEBC009"
+  ],
+  "visibility": "public",
+  "name": "Reference values for monolayer",
+  "description": "Reference value of each metric for each participant, as computed by meta_test/table1_summary.py",
+  "version": "12259596b",
+  "type": "metrics_reference",
+  "dates": {
+   "creation": "2026-11-30T11:52:48Z",
+   "modification": "2026-11-30T11:52:48Z"
+  },
+  "datalink": {
+   "inline_data": {
+    "reference_values": [
+     {
+      "participant_id": "BioDynaMo",
+      "metric_id": "d_day14",
+      "reference_value": 1140.0,
+      "unit": "um",
+      "reference_type": "experimental",
+      "note": "first experimental point (day 14.0)"
+     },
+     {
+      "participant_id": "Chaste",
+      "metric_id": "d_day14",
+      "reference_value": 1140.0,
+      "unit": "um",
+      "reference_type": "experimental",
+      "note": "first experimental point (day 14.0)"
+     },
+     {
+      "participant_id": "CompuTiX",
+      "metric_id": "d_day14",
+      "reference_value": 1140.0,
+      "unit": "um",
+      "reference_type": "experimental",
+      "note": "first experimental point (day 14.0)"
+     },
+     {
+      "participant_id": "PhysiCell",
+      "metric_id": "d_day14",
+      "reference_value": 1140.0,
+      "unit": "um",
+      "reference_type": "experimental",
+      "note": "first experimental point (day 14.0)"
+     },
+     {
+      "participant_id": "TiSim",
+      "metric_id": "d_day14",
+      "reference_value": 1140.0,
+      "unit": "um",
+      "reference_type": "experimental",
+      "note": "first experimental point (day 14.0)"
+     }
+    ]
+   }
+  },
+  "dataset_contact_ids": [
+   "Thaleia.Ntiniakou"
+  ]
+ }
+]

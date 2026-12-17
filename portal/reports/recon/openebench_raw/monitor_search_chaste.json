@@ -1,0 +1,366 @@
+[
+  {
+    "@timestamp": "2026-11-27T00:07:38.510916156Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "cost": "Free of charge",
+    "credits": [],
+    "description": "Chaste (Cooper et al., 2020) is an open-source, general-purpose simulation package for modelling soft tissues and discrete cell populations that can be used with MPI. This tool allows using different modelling frameworks on a given problem, enabling users to select the most appropriate one for their research and to better understand the limitations of each one of them. Chaste has been used for a wide range of projects, such as intestinal (Dunn et al., 2013) or colonic crypt (Dunn et al., 2012) studies.",
+    "distributions": {
+      "binaries": [],
+      "binary_packages": [],
+      "containers": [
+        {
+          "type": "unknown",
+          "uri": "https://github.com/Chaste/chaste-docker"
+        }
+      ],
+      "source_packages": [],
+      "sourcecode": [
+        "https://github.com/Chaste/Chaste"
+      ],
+      "vm_images": [],
+      "vre": []
+    },
+    "documentation": {
+      "doc_links": [],
+      "manual": "http://www.cs.ox.ac.uk/chaste/documentation.html"
+    },
+    "languages": [
+      "C++"
+    ],
+    "license": "BSD-3-Clause",
+    "name": "Chaste",
+    "os": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "publications": [
+      {
+        "doi": "10.21105/joss.01848"
+      }
+    ],
+    "repositories": [],
+    "semantics": {
+      "inputs": [],
+      "operations": [],
+      "outputs": [],
+      "topics": [
+        "http://edamontology.org/topic_3316",
+        "http://edamontology.org/topic_0602"
+      ]
+    },
+    "tags": [
+      "PerMedCoE"
+    ],
+    "validated": 0,
+    "web": {
+      "homepage": "http://www.cs.ox.ac.uk/chaste/"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/biotools:chaste:2021.1/undefined/www.cs.ox.ac.uk",
+    "@nmsp": "biotools",
+    "@type": "undefined",
+    "@label": "chaste",
+    "@version": "2021.1",
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-27T00:07:38.439691665Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [],
+    "description": "Chaste (Cooper et al., 2020) is an open-source, general-purpose simulation package for modelling soft tissues and discrete cell populations that can be used with MPI. This tool allows using different modelling frameworks on a given problem, enabling users to select the most appropriate one for their research and to better understand the limitations of each one of them. Chaste has been used for a wide range of projects, such as intestinal (Dunn et al., 2013) or colonic crypt (Dunn et al., 2012) studies.",
+    "languages": [],
+    "name": "Chaste",
+    "os": [],
+    "publications": [],
+    "repositories": [],
+    "tags": [
+      "PerMedCoE"
+    ],
+    "validated": 0,
+    "web": {
+      "homepage": "http://www.cs.ox.ac.uk/chaste/"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/chaste",
+    "@nmsp": "openebench",
+    "@type": null,
+    "@label": "chaste",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-26T23:03:07.762402594Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [],
+    "description": "Simulating spatially inhomogenous biochemical reaction-diffusion systems for modelling cell-environment feedbacks.\n\nInstructions for installation and explanation of the ChemChaste package may be found in ChemChaste_Documentation.pdf.",
+    "languages": [],
+    "name": "ChemChaste",
+    "os": [],
+    "publications": [],
+    "repositories": [],
+    "tags": [],
+    "validated": 1,
+    "web": {
+      "homepage": "https://github.com/OSS-Lab/ChemChaste"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/chemchaste",
+    "@nmsp": "openebench",
+    "@type": null,
+    "@label": "chemchaste",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-26T23:03:07.821432606Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "cost": "Free of charge",
+    "credits": [
+      {
+        "email": "O.Soyer@warwick.ac.uk",
+        "name": "Alexander G. Fletcher",
+        "type": "Person"
+      },
+      {
+        "email": "a.g.fletcher@sheffield.ac.uk",
+        "name": "Orkun S. Soyer",
+        "type": "Person"
+      }
+    ],
+    "description": "Simulating spatially inhomogenous biochemical reaction-diffusion systems for modelling cell-environment feedbacks.\n\nInstructions for installation and explanation of the ChemChaste package may be found in ChemChaste_Documentation.pdf.",
+    "documentation": {
+      "doc_links": [],
+      "general": "https://github.com/OSS-Lab/ChemChaste/blob/main/ChemChaste_Documentation.pdf"
+    },
+    "languages": [
+      "C++"
+    ],
+    "license": "BSD-3-Clause",
+    "name": "ChemChaste",
+    "os": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "publications": [
+      {
+        "doi": "10.1101/2021.10.21.465304"
+      },
+      {
+        "doi": "10.1093/gigascience/giac051"
+      }
+    ],
+    "repositories": [],
+    "semantics": {
+      "inputs": [],
+      "operations": [
+        "http://edamontology.org/operation_2426",
+        "http://edamontology.org/operation_3660",
+        "http://edamontology.org/operation_0334"
+      ],
+      "outputs": [],
+      "topics": [
+        "http://edamontology.org/topic_3292",
+        "http://edamontology.org/topic_0821",
+        "http://edamontology.org/topic_3172",
+        "http://edamontology.org/topic_3407",
+        "http://edamontology.org/topic_3955"
+      ]
+    },
+    "tags": [],
+    "validated": 1,
+    "web": {
+      "homepage": "https://github.com/OSS-Lab/ChemChaste"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/biotools:chemchaste/lib/github.com",
+    "@nmsp": "biotools",
+    "@type": "lib",
+    "@label": "chemchaste",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "alt_ids": [],
+    "contacts": [],
+    "credits": [],
+    "description": "Graphical software environment designed to enable easy and efficient simulation of a range of mathematical models of sexually transmitted infections. The software takes existing models from published literature, simulates them using CHASTE (Cancer, Heart and Soft Tissue Environment), and integrates existing open-source plotting software to visualise the results.",
+    "name": "STI-GMaS",
+    "publications": [],
+    "repositories": [],
+    "web": {
+      "homepage": "http://www.sti-gmas.org/"
+    },
+    "@timestamp": "2026-11-26T23:38:27.777345777Z",
+    "tags": [],
+    "languages": [],
+    "os": [],
+    "confidence": "ultimate",
+    "validated": 1,
+    "@id": "https://openebench.bsc.es/monitor/tool/sti-gmas",
+    "@nmsp": "openebench",
+    "@type": null,
+    "@label": "sti-gmas",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-26T23:38:27.830822384Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [
+      {
+        "name": "Contact form",
+        "url": "http://www.sti-gmas.org/form__map"
+      }
+    ],
+    "credits": [
+      {
+        "name": "Contact form",
+        "type": "Person",
+        "url": "http://www.sti-gmas.org/form__map"
+      }
+    ],
+    "description": "Graphical software environment designed to enable easy and efficient simulation of a range of mathematical models of sexually transmitted infections. The software takes existing models from published literature, simulates them using CHASTE (Cancer, Heart and Soft Tissue Environment), and integrates existing open-source plotting software to visualise the results.",
+    "documentation": {
+      "doc_links": [],
+      "general": "http://www.sti-gmas.org/doc"
+    },
+    "languages": [
+      "Java",
+      "C++"
+    ],
+    "license": "BSD-3-Clause",
+    "name": "STI-GMaS",
+    "os": [
+      "Linux",
+      "Windows",
+      "Mac"
+    ],
+    "publications": [
+      {
+        "doi": "10.1186/1752-0509-8-66",
+        "pmcid": "PMC4074422",
+        "pmid": "24923486"
+      }
+    ],
+    "repositories": [],
+    "semantics": {
+      "inputs": [],
+      "operations": [
+        "http://edamontology.org/operation_3562"
+      ],
+      "outputs": [],
+      "topics": [
+        "http://edamontology.org/topic_2259",
+        "http://edamontology.org/topic_3524",
+        "http://edamontology.org/topic_3324",
+        "http://edamontology.org/topic_0781"
+      ]
+    },
+    "tags": [],
+    "validated": 1,
+    "web": {
+      "homepage": "http://www.sti-gmas.org/"
+    },
+    "xid": "STI-GMaS",
+    "@id": "https://openebench.bsc.es/monitor/tool/biotools:sti-gmas/app/www.sti-gmas.org",
+    "@nmsp": "biotools",
+    "@type": "app",
+    "@label": "sti-gmas",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-27T00:07:56.193991806Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "credits": [],
+    "description": "The chaste_codegen module takes CellML models as input, via cellmlmanip to read and manipulate them, then uses templating to generate C++ code.",
+    "languages": [],
+    "name": "chaste_codegen",
+    "os": [],
+    "publications": [],
+    "repositories": [],
+    "tags": [],
+    "validated": 1,
+    "web": {
+      "homepage": "https://pypi.org/project/chaste-codegen/"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/chaste_codegen",
+    "@nmsp": "openebench",
+    "@type": null,
+    "@label": "chaste_codegen",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "@timestamp": "2026-11-27T00:07:56.266599583Z",
+    "alt_ids": [],
+    "confidence": "ultimate",
+    "contacts": [],
+    "cost": "Free of charge",
+    "credits": [
+      {
+        "email": "maurice.hendrix@nottingham.ac.uk",
+        "name": "Maurice Hendrix",
+        "type": "Person"
+      }
+    ],
+    "description": "The chaste_codegen module takes CellML models as input, via cellmlmanip to read and manipulate them, then uses templating to generate C++ code.",
+    "documentation": {
+      "api": "https://chaste-codegen.readthedocs.io/en/latest/",
+      "doc_links": []
+    },
+    "languages": [
+      "Python",
+      "C++"
+    ],
+    "license": "BSD-3-Clause",
+    "name": "chaste_codegen",
+    "os": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ],
+    "publications": [
+      {
+        "doi": "10.12688/WELLCOMEOPENRES.17206.1"
+      }
+    ],
+    "repositories": [
+      "https://github.com/ModellingWebLab/chaste-codegen"
+    ],
+    "semantics": {
+      "inputs": [],
+      "operations": [
+        "http://edamontology.org/operation_2426",
+        "http://edamontology.org/operation_3435"
+      ],
+      "outputs": [],
+      "topics": [
+        "http://edamontology.org/topic_3300",
+        "http://edamontology.org/topic_3315",
+        "http://edamontology.org/topic_0108"
+      ]
+    },
+    "tags": [],
+    "validated": 1,
+    "web": {
+      "homepage": "https://pypi.org/project/chaste-codegen/"
+    },
+    "@id": "https://openebench.bsc.es/monitor/tool/biotools:chaste_codegen/lib/pypi.org",
+    "@nmsp": "biotools",
+    "@type": "lib",
+    "@label": "chaste_codegen",
+    "@version": null,
+    "@license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]

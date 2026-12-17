@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add a tool or a test | CBM benchmark results</title>
+<meta name="description" content="Add a tool or a test">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">CBM benchmark <span>results portal</span></a>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Colour theme">Theme: auto</button>
+  </div>
+  <nav class="wrap" aria-label="Main"><ul><li><a href="index.html">Overview</a></li><li><a href="tests.html">Tests</a></li><li><a href="tools.html">Tools</a></li><li><a href="methods.html">Metrics and methods</a></li><li><a href="contribute.html" aria-current="page">Add a tool or a test</a></li><li><a href="downloads.html">Downloads</a></li></ul></nav>
+</header>
+<div class="prov-strip"><div class="wrap">Data from repository commit
+  <a href="https://github.com/PerMedCoE/observatory_benchmark/tree/12259596b7552bab66fd74cf1121a4eed18ac229"><code>12259596b</code></a> (27 November 2026).
+  Tools are listed in alphabetical order. <span class="no-ranking">This portal does not rank tools.</span></div></div>
+<main id="main" class="wrap">
+<h1>How to add a tool or a test</h1>
+<p>The benchmark is open to further off-lattice centre-based models (CBMs) and to further unit tests and use cases.
+The steps below describe how the current results were assembled. Steps marked <span class="tba">to be agreed</span> have not yet been decided by the
+benchmark partners.</p>
+<h2 id="add-tool">Add a tool</h2>
+<ol class="steps">
+<li>Contact the benchmark coordinators (see the repository README) to announce the tool. <span class="tba">to be agreed</span>: the contact route and whether new tools join through OpenEBench community OEBC009.</li>
+<li>Implement each test from its definition and parameters (test pages and Supplementary Table S1). Run every resolution or drag value that the test lists.</li>
+<li>Add a folder named after the tool at the top of the repository with the simulation code or settings, the results,
+and a README that states the tool version, the units of every output column, the time step and output interval, and how
+each reported quantity is measured (for example the centre value or the colony diameter).</li>
+<li>Output format. <span class="tba">to be agreed</span>: a common output format per test. Today each tool writes its own format and
+<code>meta_test/table1_summary.py</code> has one reader per tool and test.</li>
+<li>Add the readers for the new tool to <code>meta_test/table1_summary.py</code>, then run, from the repository root:
+<pre><code>python meta_test/table1_summary.py --repo . --out /tmp/t1
+python portal/build/collect.py
+python portal/build/check.py
+python portal/build/build_site.py
+python portal/build/check_site.py</code></pre>
+Add the tool, its colour and its settings (with file and line) to <code>portal/build/test_definitions.yaml</code> and <code>portal/build/settings.yaml</code>.
+<span class="tba">to be agreed</span>: the colour of a sixth tool (the Okabe-Ito palette has eight colours, one of which is black, used for references).</li>
+<li>Open a pull request. <span class="tba">to be agreed</span>: who reviews it, and whether the tool developers of the existing tools are asked to confirm.</li>
+<li>Update the frozen Table 1 baseline. <span class="tba">to be agreed</span>: the procedure and versioning of the baseline when a tool is added.</li>
+</ol>
+<h2 id="add-test">Add a test</h2>
+<ol class="steps">
+<li>Write the definition: the quantity to compare, the parameters, the reference (analytical solution with its code and
+sampled values, or experimental data with its citation) and the metrics. <span class="tba">to be agreed</span>: who approves a new test.</li>
+<li>Store the reference code and values under <code>ResultAnalysis/analytical_solutions/</code>.</li>
+<li>Add an analysis function to <code>meta_test/table1_summary.py</code> and the metrics to <code>portal/build/metrics.yaml</code>
+(definition, formula, unit, reference, deviation).</li>
+<li>Add the test, its parameters (with file and line) and its plots to <code>portal/build/test_definitions.yaml</code>, and
+its row building to <code>portal/build/collect.py</code>.</li>
+<li><span class="tba">to be agreed</span>: the minimum number of tools before a test is shown, and how a test is versioned when its definition changes.</li>
+</ol>
+<h2 id="rules">Rules that apply to every contribution</h2>
+<ul>
+<li>Every number shown comes from a file in the repository or from a script; nothing is typed in by hand.</li>
+<li>Missing results are shown as "not submitted" and known issues are shown, not hidden.</li>
+<li class="no-ranking">Tools are listed alphabetically and are not ranked.</li>
+</ul>
+</main>
+<footer class="site"><div class="wrap">
+  <p>PerMedCoE benchmark of off-lattice centre-based models (CBMs). Built 2026-11-27T12:21:54Z from
+  <code>portal/data</code> (collected 2026-11-27T10:50:41Z) by <code>portal/build/build_site.py</code>.
+  Plots drawn with plotly.js 3.3.0 (MIT licence), bundled with the site.</p>
+  <p>Concept DOI of the archived repository: <a href="https://doi.org/10.5281/zenodo.15911390">10.5281/zenodo.15911390</a>.</p>
+</div></footer>
+
+</body>
+</html>

@@ -1,0 +1,4 @@
+POST https://openebench.bsc.es/api/scientific/graphql
+Content-Type: application/json
+
+{getDatasets(datasetFilters:{community_id:"OEBC009"}){_id name orig_id type version visibility description challenge_ids community_ids dataset_contact_ids references dates{creation modification public} depends_on{tool_id metrics_id rel_dataset_ids{dataset_id role}} datalink{uri status schema_url schema_uri attrs validation_date inline_data} _schema _metadata}}

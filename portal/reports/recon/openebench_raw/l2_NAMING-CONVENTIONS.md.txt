@@ -1,0 +1,1 @@
+GET https://raw.githubusercontent.com/inab/OEB_level2_data_migration/77c8ba525ada78834704752cc88b7bfb3ace96cb/NAMING-CONVENTIONS.md
