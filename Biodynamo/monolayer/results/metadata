@@ -7,32 +7,32 @@
 [1mGeneral[0m
 Command				: ./build/sphere  
 Simulation name			: sphere
-Total simulation runtime	: 33103 ms
-Peak memory usage (MB)		: 332.047
-Number of iterations executed	: 3100
-Number of agents		: 96667
+Total simulation runtime	: 53719 ms
+Peak memory usage (MB)		: 315.016
+Number of iterations executed	: 6480
+Number of agents		: 16029
 Output directory		: output/sphere
-  size				: 36K
+  size				: 68K
 BioDynaMo version:		: v1.05.158-c4704305
 BioDynaMo real type:		: double
 
 ***********************************************
 
 [1mTotal execution time per operation[0m
-agent ops: 28825
-behavior: 1
-bound space: 0
-continuum: 6
-discretization: 0
-load balancing: 7
-mechanical forces: 0
-move_cells_plane: 1
-set up iteration: 229
-tear down iteration: 436
-update environment: 3375
-update staticness: 6
-update time series: 18
-visualize: 1
+agent ops: 15779
+behavior: 0
+bound space: 3
+continuum: 3
+discretization: 1
+load balancing: 0
+mechanical forces: 2
+move_cells_plane: 667
+set up iteration: 483
+tear down iteration: 732
+update environment: 1327
+update staticness: 5
+update time series: 29313
+visualize: 5
 
 ***********************************************
 
@@ -46,7 +46,7 @@ num threads per numa	: 20
 ***********************************************
 
 [1mAgents per numa node[0m
-numa node 0 -> size: 96667
+numa node 0 -> size: 16029
 
 ***********************************************
 
@@ -97,7 +97,7 @@ numa node 0 -> size: 96667
         "root_visualization": false,
         "scheduling_batch_size": 1000,
         "show_simulation_step": 0,
-        "simulation_max_displacement": 100,
+        "simulation_max_displacement": 3,
         "simulation_time_step": 0.1,
         "statistics": true,
         "thread_safety_mechanism": 1,
@@ -117,15 +117,12 @@ numa node 0 -> size: 96667
     },
     "bdm::SimParam": {
         "_typename": "bdm::SimParam",
-        "attraction_coeff": 0.001,
+        "attraction_coeff": 1,
         "cell_diam": 20,
-        "neighbours_threshold": 20,
-        "nn": 1140,
-        "pos0": -560,
-        "posN": 570,
-        "repulsion_coeff": 300,
-        "t0": 14,
-        "total_time": 310,
+        "neighbours_threshold": 4,
+        "repulsion_coeff": 2,
+        "t0": 0,
+        "total_time": 648,
         "ts_freq": 200
     }
 }

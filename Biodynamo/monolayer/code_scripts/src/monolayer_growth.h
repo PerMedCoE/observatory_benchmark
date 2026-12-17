@@ -41,8 +41,8 @@ inline int Simulate(int argc, const char** argv) {
     param->visualization_interval = 500;
     param->visualize_agents["CyclingCell"] = {};
     param->statistics = true;
-    param->simulation_time_step = 0.1;
-    param->simulation_max_displacement = 100;  // 3 is the default value
+    param->simulation_time_step = 0.1;  // Hours
+    param->simulation_max_displacement = 3;  // 3 is the default value
   };
 
   // Before we create a simulation we have to tell BioDynaMo about
@@ -57,26 +57,15 @@ inline int Simulate(int argc, const char** argv) {
   auto* param = simulation.GetParam();          // Get the parameters
   const auto* sparam = param->Get<SimParam>();  // Get the simulation parameters
 
-  real_t x_coord = sparam->pos0;
-  real_t y_coord;
-
-  while (x_coord < sparam->posN) {
-    y_coord = sparam->pos0;
-    while (y_coord < sparam->posN) {
-      CyclingCell* cell = new CyclingCell({x_coord, y_coord, 0});
-
-      cell->SetDiameter(sparam->cell_diam);
-      cell->SetVinit(cell->GetVolume());
-      cell->SetVmax(cell->GetVolume() * 2.0);
-      cell->SetDeltaT(0.0);
-      cell->SetCycle(CellState::kG1);
-      cell->SetCanDivide(true);
-      cell->AddBehavior(new GrowthAndCellCycle());
-      rm->AddAgent(cell);  // put the created cell in our cells structure
-      y_coord += sparam->cell_diam;
-    }
-    x_coord += sparam->cell_diam;
-  }
+  auto* cell = new CyclingCell({0, 0, 0});
+  cell->SetDiameter(sparam->cell_diam);
+  cell->SetMass(1); // In BioDynaMo, the mass is used as the friction coefficient. We set it to 1.0 so that force is only scaled by dt
+  cell->SetVinit(cell->GetVolume());
+  cell->SetVmax(cell->GetVolume() * 2.0);
+  cell->SetCycle(CellState::kG1);
+  cell->SetCycleTime(0.0);
+  cell->AddBehavior(new GrowthAndCellCycle());
+  rm->AddAgent(cell);
 
   // Set the box length
   auto* env =
@@ -86,7 +75,7 @@ inline int Simulate(int argc, const char** argv) {
   // Check if the cells have moved along the z direction and, if so, move them
   // back
   auto* move_cells_back = NewOperation("move_cells_plane");
-  simulation.GetScheduler()->ScheduleOp(move_cells_back);
+  simulation.GetScheduler()->ScheduleOp(move_cells_back, OpType::kPreSchedule);
 
   // Set time series freq (will measure the size of the uniform grid
   // environment)
@@ -98,13 +87,14 @@ inline int Simulate(int argc, const char** argv) {
   auto* mech_op = scheduler->GetOps("mechanical forces")[0];
   auto* force_implementation = mech_op->GetImplementation<MechanicalForcesOp>();
   force_implementation->SetInteractionForce(custom_force);
-  mech_op->frequency_ = static_cast<size_t>(param->simulation_time_step / 0.01);
+  mech_op->frequency_ = 1;
 
   // Run simulation
   size_t time_steps =
       static_cast<size_t>(sparam->total_time / param->simulation_time_step);
 
   simulation.GetScheduler()->Simulate(time_steps);
+  simulation.GetTimeSeries()->Update();
   std::cout << "Simulation completed successfully!" << std::endl;
 
   // Export results (images and data)

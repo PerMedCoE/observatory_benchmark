@@ -1,0 +1,73 @@
+# Supplementary File 1: machine-readable definition of one benchmark test.
+# Version 2, 2 December 2026. Draft for review by the co-authors (question 8.19).
+# Replaces the draft of 30 September 2026. Checked against repository commit c7e3535
+# (30 November 2026). Keys named "verify" still need an answer; everything else is meant
+# to be final. Conventions and the list of open items are in README.md in this folder.
+#
+# Changes since 30 September 2026:
+#   - reference.file: path updated to ResultAnalysis/analytical_solutions/ (folder layout of
+#     24 October 2026).
+#   - Added team_choices and minimum_runs (from Supplementary Table S4), the reference columns,
+#     sampling and values at t_end, and the steady-state times of the reference.
+#   - Metric wording made exact: the 1 % steady-state band is taken relative to the total
+#     change of the quantity, as in meta_test/table1_summary.py.
+
+id: diffusion_decay
+title: Reaction-diffusion with first-order decay and no cells
+family: reaction-diffusion
+kind: unit test
+version: 2
+date: "2026-12-02"
+status: draft for co-author review
+
+equation: "dc/dt = D lap(c) - k c"
+domain:
+  shape: cube
+  side: {value: 240, unit: um}
+  centre_um: [0, 0, 0]
+boundary_condition:
+  type: Dirichlet
+  faces: all
+  value: {value: 10, unit: uM}
+initial_condition: {value: 10, unit: uM}
+parameters:
+  diffusion_coefficient: {value: 2000, unit: um^2/min}
+  decay_rate: {value: 1, unit: 1/min}
+cells: []
+duration: {value: 10, unit: min}
+
+# Chosen by each team and reported in the metadata file of the test folder.
+team_choices:
+  - numerical scheme and time integration
+  - grid spacings
+  - time step
+  - definition of the centre value (central voxel, centre node, mean of the central voxels or interpolation)
+  - handling of negative concentrations (none, clamping, or a Heaviside factor on uptake)
+
+minimum_runs:
+  grid_spacings: at least three, the finest no coarser than 6 um
+  output_interval: {max: 0.1, unit: min}
+  run_compared: finest grid
+
+reference:
+  type: analytical series solution
+  file: ResultAnalysis/analytical_solutions/diffusion/Decay/analytical_values.csv
+  columns: [time_min, center_concentration_uM, average_concentration_uM]
+  sampling: {value: 0.001, unit: min}
+  truncation: "30 symmetric modes per dimension (odd sine modes up to 59); truncation error below 0.01 % at 10 min"
+  values_at_t_end:
+    domain_average: {value: 6.858, unit: uM}
+    centre: {value: 2.770, unit: uM}
+  steady_state_time:
+    domain_average: {value: 2.18, unit: min}
+    centre: {value: 2.44, unit: min}
+
+outputs:
+  - {name: time, unit: min}
+  - {name: domain_average_concentration, unit: uM}
+  - {name: centre_concentration, unit: uM}
+
+metrics:
+  - "signed relative error of the domain average at t_end, 100 (tool - reference) / reference"
+  - "signed relative error of the centre value at t_end"
+  - "time to steady state: the first time after which the quantity stays within 1 % of its final value, the 1 % being taken relative to the total change |c(0) - c(t_end)|"

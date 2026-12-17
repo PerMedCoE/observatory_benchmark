@@ -1,0 +1,83 @@
+# Supplementary File 1: machine-readable definition of one benchmark test.
+# Version 2, 2 December 2026. Draft for review by the co-authors (question 8.19).
+# Replaces the draft of 30 September 2026. Checked against repository commit c7e3535
+# (30 November 2026). See README.md in this folder for conventions and open items.
+#
+# Changes since 30 September 2026:
+#   - The per-tool release criteria are moved to present_tools (documentation, not part of
+#     the definition) and updated:
+#       PhysiCell was rerun on 26 November 2026 with the shared protocol: cells start at
+#       -15 and +15 um and motility is switched off once the centres are closer than 10 um
+#       (it no longer starts from 10 % overlap);
+#       CompuTiX: adhesion energy 1.0e-4 J/m^2 per cell (not 1e-8), equilibrium overlap
+#       0.905 um, where the run settles (Arnau's email, confirmed by the CompuTiX team);
+#       TiSim: parameters and the friction of this run (0.01 N s/m) from Jieling Zhao;
+#       Chaste: law documented (logarithmic repulsion, exponential attraction);
+#       BioDynaMo: the archived run starts 28 um apart (question 8.6 (a)).
+#   - The release is stated as part of the definition ("at or near contact, criterion chosen
+#     and reported"), and the analytical equilibrium distance of each law, where known, is
+#     added to the reported quantities (Supplementary Table S4).
+
+id: mechanics_builtin_contact
+title: Approach and relaxation of two cells under each tool's built-in contact law
+family: mechanics
+kind: unit test
+version: 2
+date: "2026-12-02"
+status: draft for co-author review
+
+random_motility: "off (the approach is directed, not random)"
+cells:
+  count: 2
+  diameter: {value: 10, unit: um}
+  initial_centre_distance: {value: 30, unit: um}
+approach:
+  speed_per_cell: {value: 10, unit: um/min}
+  direction: "towards each other along x"
+release: "at or near contact; the release criterion is chosen by the team and reported"
+contact_law: "each tool's built-in law, reported with its equation and parameters"
+duration: {value: 10, unit: min}
+
+# Chosen by each team and reported in the metadata file of the test folder.
+team_choices:
+  - contact law and its parameters
+  - release criterion
+  - analytical equilibrium distance of the law, if known
+  - time step
+
+minimum_runs:
+  runs: 1
+
+reference:
+  type: none
+  comparison: across tools
+
+outputs:
+  - {name: time, unit: min}
+  - {name: centre_distance, unit: um}
+
+metrics:
+  - "final centre-to-centre distance"
+  - "analytical equilibrium distance of the law, where known, for comparison with the final distance"
+
+# Documentation of the five present runs; not part of the definition.
+present_tools:
+  BioDynaMo:
+    contact_law: "phenomenological repulsion-adhesion force f = k delta - gamma sqrt(r delta) (Zubler & Douglas, 2009); analytical equilibrium overlap 0.625 um"
+    release: "imposed displacements of 1 um per cell per step until an overlap of 2 um"
+    verify: "the archived run (results_timestep0.1/positions.csv) starts 28 um apart, not 30 um, question 8.6 (a)"
+  Chaste:
+    contact_law: "logarithmic repulsion and exponential attraction (Osborne et al., 2017)"
+    release: "at a centre distance of one diameter"
+    duration: {value: 5, unit: min}
+    verify: "parameters, length and time units of the run, question 8.12"
+  CompuTiX:
+    contact_law: "damped Johnson-Kendall-Roberts (JKR) law, adhesion energy 1.0e-4 J/m^2 per cell, interfacial tension 1.0e-4 N/m; equilibrium overlap 0.905 um (centre distance 9.095 um)"
+    release: "driving force removed once the overlap exceeds 1 um"
+  PhysiCell:
+    contact_law: "adhesion-repulsion potentials of the core library"
+    start: "cells at -15 and +15 um (config/cells.csv)"
+    release: "motility switched off once the centres are closer than 10 um"
+  TiSim:
+    contact_law: "extended Hertz with adhesion, E = 450 Pa, nu = 0.4, adhesion density 1.0e+5 m^-2; cell-medium friction 0.01 N s/m in this run"
+    release: "approach stopped at a centre distance of 9.0 um (t = 1.05 min)"

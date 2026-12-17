@@ -21,18 +21,21 @@
 namespace bdm {
 
 // Brings cells back to the xy plane (i.e. z = 0)
-struct MoveCellsPlane : public AgentOperationImpl {
+struct MoveCellsPlane : public StandaloneOperationImpl {
   BDM_OP_HEADER(MoveCellsPlane);
 
-  void operator()(Agent* agent) override {
-    Real3 cell_position = agent->GetPosition();
-    if (cell_position[2] != 0.0) {
-      cell_position[2] = 0.0;
-      agent->SetPosition(cell_position);
-    }
+  void operator()() override {
+    auto* rm = Simulation::GetActive()->GetResourceManager();
+
+    rm->ForEachAgent([&](Agent* agent) {
+      Real3 cell_position = agent->GetPosition();
+      if (cell_position[2] != 0.0) {
+        cell_position[2] = 0.0;
+        agent->SetPosition(cell_position);
+      }
+    });
   }
 };
-
 }  // namespace bdm
 
 #endif

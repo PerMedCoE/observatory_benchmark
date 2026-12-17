@@ -27,6 +27,44 @@ using namespace bdm::experimental;
 
 namespace bdm {
 
+inline real_t GetTumorDiameter(Simulation* sim) {
+  auto* rm = sim->GetResourceManager();
+  std::vector<const Agent*> cells;
+  rm->ForEachAgent([&](Agent* agent) { cells.push_back(agent); });
+
+  real_t diameter = 0;
+  for (size_t i = 0; i < cells.size(); ++i) {
+    const Agent* lhs = cells[i];
+    diameter = std::max(diameter, lhs->GetDiameter());
+    for (size_t j = i + 1; j < cells.size(); ++j) {
+      const Agent* rhs = cells[j];
+      const auto& lhs_pos = lhs->GetPosition();
+      const auto& rhs_pos = rhs->GetPosition();
+      const real_t dx = lhs_pos[0] - rhs_pos[0];
+      const real_t dy = lhs_pos[1] - rhs_pos[1];
+      const real_t center_distance = std::hypot(dx, dy);
+      const real_t radii = 0.5 * (lhs->GetDiameter() + rhs->GetDiameter());
+      diameter = std::max(diameter, center_distance + radii);
+    }
+  }
+  return diameter;
+}
+
+inline real_t GetCellDensityMm2(Simulation* sim) {
+  auto* rm = sim->GetResourceManager();
+  const real_t num_cells = static_cast<real_t>(rm->GetNumAgents());
+  if (num_cells == 0) {
+    return 0;
+  }
+
+  const auto* sparam = sim->GetParam()->Get<SimParam>();
+  const real_t diameter_um =
+      std::max(GetTumorDiameter(sim), sparam->cell_diam);
+  const real_t radius_mm = diameter_um / 2000.0;
+  const real_t area_mm2 = Math::kPi * radius_mm * radius_mm;
+  return num_cells / area_mm2;
+}
+
 inline void SetupResultCollection(Simulation* sim) {
   auto* ts = sim->GetTimeSeries();
 
@@ -53,46 +91,25 @@ inline void SetupResultCollection(Simulation* sim) {
     return (real_t)(sparam->t0 + scheduler->GetSimulatedTime() / 24.);
   };
 
-  auto get_tumor_diameter = [](Simulation* sim) {
-    auto* rm = sim->GetResourceManager();
-    real_t max_x = std::numeric_limits<real_t>::lowest();
-    real_t min_x = std::numeric_limits<real_t>::max();
-    real_t max_y = std::numeric_limits<real_t>::lowest();
-    real_t min_y = std::numeric_limits<real_t>::max();
-
-    rm->ForEachAgent([&](Agent* agent) {
-      const auto& pos = agent->GetPosition();
-      max_x = std::max(max_x, pos[0]);
-      min_x = std::min(min_x, pos[0]);
-      max_y = std::max(max_y, pos[1]);
-      min_y = std::min(min_y, pos[1]);
-    });
-
-    real_t dx = max_x - min_x;
-    real_t dy = max_y - min_y;
-    return std::max(dx, dy); // diameter in same units as pos (e.g., µm)
-};
-
-
   // Add collectors
   ts->AddCollector("total_cells", get_num_cells, get_time);
   ts->AddCollector("env_dims", get_env_dims, get_time);
-  ts->AddCollector("tumor_diameter", get_tumor_diameter, get_time);
+  ts->AddCollector("tumor_diameter", GetTumorDiameter, get_time);
+  ts->AddCollector("cell_density_mm2", GetCellDensityMm2, get_time);
 }
 
 inline void ExportResults(const bool plot_legend = true,
                           const std::string& filename = "result") {
+  constexpr real_t kPlotStartDay = 0;
+  constexpr real_t kPlotEndDay = 27;
+
   // Prerequisites
   const std::string folder = Simulation::GetActive()->GetOutputDir();
   auto* ts = Simulation::GetActive()->GetTimeSeries();
   TimeSeries allts;
-  std::vector<real_t> times, sizes, tumor_diameter;
 
   // Add simulated data
   allts.Add(*ts, Concat("i", 0));
-  times = ts->GetXValues("env_dims");
-  sizes = ts->GetYValues("env_dims");
-  tumor_diameter = ts->GetYValues("tumor_diameter");
 
   // Add experimental data from Figure 1 from Drasdo and Hoehme (2005)
   allts.Add("experimental_data",
@@ -121,7 +138,24 @@ inline void ExportResults(const bool plot_legend = true,
   }
 
   // Save plot
+  lg.Draw();
+  lg.GetTMultiGraph()->GetXaxis()->SetLimits(kPlotStartDay, kPlotEndDay);
   lg.SaveAs(Concat(folder, "/", filename), {".pdf", ".png"});
+
+  // Plot cell density separately because it has different units and scale.
+  LineGraph density_lg(&allts, "", "Time [days]",
+                       "Cell density [cells/mm^2]", plot_legend, nullptr, 350,
+                       250);
+  density_lg.Add(Concat("cell_density_mm2-i", 0), "Cell density", "LP", kRed,
+                 0.2, kSolid, 2, kRed, 0.7, kFullCircle, 0.5);
+  if (plot_legend) {
+    density_lg.SetLegendPosNDC(0.1, 0.7, 0.3, 0.9);
+  }
+  density_lg.Draw();
+  density_lg.GetTMultiGraph()->GetXaxis()->SetLimits(kPlotStartDay,
+                                                     kPlotEndDay);
+  density_lg.SaveAs(Concat(folder, "/", filename, "-cell-density"),
+                    {".pdf", ".png"});
 
   // Save data
   ts->SaveJson(Concat(folder, "/monolayer_growth.json"));

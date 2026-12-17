@@ -12,7 +12,7 @@ This example simulates the growth of a cell monolayer. The analysis extracts the
 ## Build and run
 
 ```
-docker run -it -v "$(pwd):/monolayer" registry.gitlab.inria.fr/computix/computix/release:r26.03
+docker run -it -v "$(pwd):/monolayer" registry.gitlab.inria.fr/computix/computix/release:latest
 ```
 
 Inside the container, from /monolayer:

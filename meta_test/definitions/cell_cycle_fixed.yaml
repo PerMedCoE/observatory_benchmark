@@ -1,0 +1,69 @@
+# Supplementary File 1: machine-readable definition of one benchmark test.
+# Version 2, 2 December 2026. Draft for review by the co-authors (question 8.19).
+# Replaces the draft of 30 September 2026. Checked against repository commit c7e3535
+# (30 November 2026). See README.md in this folder for conventions and open items.
+#
+# Changes since 30 September 2026:
+#   - reference.file: path updated to ResultAnalysis/analytical_solutions/experimental_data/;
+#     the columns, sampling and main features of the trajectory are now given.
+#   - Phase durations are deterministic (standard deviation 0). Jieling Zhao confirmed this for
+#     TiSim, whose parameter table in v8 had said 2 h.
+#   - The "verify" on the source of the reference (question 8.10) now records the lead from
+#     Jieling Zhao: TiSim's growth law follows the volume curve on page 21 of the shared
+#     "Use cases for the benchmarks" document.
+#   - Added team_choices and minimum_runs (Supplementary Table S4); motion settings are a team
+#     choice (no tool disabled motion, contrary to v6_1).
+
+id: cell_cycle_fixed
+title: Growth and division of a single cell with a fixed four-phase cycle
+family: cell cycle and volume growth
+kind: unit test
+version: 2
+date: "2026-12-02"
+status: draft for co-author review
+
+cell:
+  count: 1
+  initial_volume: {value: 523.6, unit: um^3}
+  initial_diameter: {value: 10, unit: um}
+phases:
+  G0/G1: {value: 7, unit: h}
+  S: {value: 6, unit: h}
+  G2: {value: 3, unit: h}
+  M: {value: 2, unit: h}
+cycle_duration: {value: 18, unit: h}
+phase_variability: "none (deterministic durations, standard deviation 0)"
+phase_scheme: "MultiCellDS flow cytometry separated (Friedman et al., 2016)"
+duration: {value: 48, unit: h}
+
+# Chosen by each team and reported in the metadata file of the test folder.
+team_choices:
+  - growth law and how the doubling of volume is distributed over the phases
+  - "division geometry (instantaneous split or transient dumbbell)"
+  - motion and mechanics settings of the single cell
+  - time step
+
+minimum_runs:
+  runs: 1
+  output_interval: {max: 30, unit: min}
+  recommended: record the cycle phase alongside the volume
+
+reference:
+  type: "volume trajectory over one cycle, compared as volume relative to the initial volume"
+  file: "ResultAnalysis/analytical_solutions/experimental_data/Cell cycle volume dynamics.txt"
+  columns: ["Time (minutes)", "total_volume (um^3)", relative_volume, Hours, Phase]
+  sampling: {value: 30, unit: min}
+  span: {value: 24, unit: h}
+  features: "49 samples; 2,494 um^3 at t = 0; maximum 4,996 um^3 (200.3 %) at 17.5 h; division between 17.5 and 18.0 h"
+  verify: "source of the trajectory, question 8.10; lead: the volume curve on page 21 of the shared 'Use cases for the benchmarks' document, which TiSim follows. Label it 'Reference', not 'Experimental', unless the source is an experiment"
+
+outputs:
+  - {name: time, unit: h}
+  - name: volume
+    unit: um^3
+    note: "two present tools wrote dimensionless volumes (Chaste 0.5236, TiSim 1 at t = 0); new tools write um^3"
+  - {name: phase, unit: "1", required: false, values: [G0/G1, S, G2, M]}
+
+metrics:
+  - "maximum volume relative to the initial volume, and its time"
+  - "division times: drops of more than 25 % of the initial volume between consecutive samples, each bounded by the two samples"

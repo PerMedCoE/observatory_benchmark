@@ -41,8 +41,8 @@ struct SimParam : public ParamGroup {
   real_t density_adhesion_molecules = 1e-7; // 1e5 1/m^2 -> 1e-7 1/um^2
 
   real_t binding_energy_single_bond =
-      8.28e-14; // 20 k_b T = 20 * 1.380649 × 10-23 m2 kg s-2 K-1 * 300 K
-                // = 8.28e-20 J = 8.28e-20 N*m = 8.28e-14 N*um
+      8.56e-14; // 20 k_b T = 20 * 1.380649 × 10-23 m2 kg s-2 K-1 * 310 K
+                // = 8.56e-20 J = 8.56e-20 N*m = 8.56e-14 N*um
 
   real_t composite_young_modulus =
       1 / (((1 - poisson_ratio * poisson_ratio) / young_modulus) *

@@ -23,10 +23,10 @@ namespace bdm {
 Real4 CellCellForce::Calculate(const Agent* lhs, const Agent* rhs) const {
   const Real3& ref_mass_location = lhs->GetPosition();
   real_t ref_diameter = lhs->GetDiameter();
-  real_t ref_iof_coefficient = 0.15;
+  real_t ref_iof_coefficient = 0.165;
   const Real3& nb_mass_location = rhs->GetPosition();
   real_t nb_diameter = rhs->GetDiameter();
-  real_t nb_iof_coefficient = 0.15;
+  real_t nb_iof_coefficient = 0.165;
 
   auto c1 = ref_mass_location;
   real_t r1 = 0.5 * ref_diameter;
@@ -38,12 +38,10 @@ Real4 CellCellForce::Calculate(const Agent* lhs, const Agent* rhs) const {
       10.0 * std::min(ref_iof_coefficient, nb_iof_coefficient);
   r1 += additional_radius;
   r2 += additional_radius;
-  // the 3 components of the vector c2 -> c1
+  // The x and y components of the vector c2 -> c1.
   real_t comp1 = c1[0] - c2[0];
   real_t comp2 = c1[1] - c2[1];
-  real_t comp3 = c1[2] - c2[2];
-  real_t center_distance =
-      std::sqrt(comp1 * comp1 + comp2 * comp2 + comp3 * comp3);
+  real_t center_distance = std::sqrt(comp1 * comp1 + comp2 * comp2);
   // the overlap distance (how much one penetrates in the other)
   real_t delta = r1 + r2 - center_distance;
   // if no overlap : no force
@@ -54,8 +52,9 @@ Real4 CellCellForce::Calculate(const Agent* lhs, const Agent* rhs) const {
   //  location
   if (center_distance < 0.00000001) {
     auto* random = Simulation::GetActive()->GetRandom();
-    auto force2on1 = random->template UniformArray<3>(-3.0, 3.0);
-    return {force2on1[0], force2on1[1], force2on1[2], 0};
+    real_t force_x = random->Uniform(-3.0, 3.0);
+    real_t force_y = random->Uniform(-3.0, 3.0);
+    return {force_x, force_y, 0.0, 0.0};
   }
   // the force itself
   const auto* sparam =
@@ -68,8 +67,7 @@ Real4 CellCellForce::Calculate(const Agent* lhs, const Agent* rhs) const {
   real_t f = k * delta - gamma * std::sqrt(r * delta);
 
   real_t module = f / center_distance;
-  Real3 force2on1({module * comp1, module * comp2, module * comp3});
-  return {force2on1[0], force2on1[1], force2on1[2], 0};
+  return {module * comp1, module * comp2, 0.0, 0.0};
 }
 
 }  // namespace bdm

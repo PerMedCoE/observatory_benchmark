@@ -1,3 +1,24 @@
+// CompuTiX - computational library for tissue simulations.
+// Source: https://gitlab.inria.fr/computix/computix
+// Copyright (C) 2025 INRIA
+//
+// This file is part of CompuTiX.
+//
+// CompuTiX is free software: you can redistribute it and/or modify
+// it under the terms of the GNU Affero General Public License as published
+// by the Free Software Foundation, version 3 of the License only.
+//
+// CompuTiX is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+// GNU Affero General Public License for more details.
+//
+// You should have received a copy of the GNU Affero General Public License
+// along with this program. If not, see <https://www.gnu.org/licenses/>.
+//
+// SPDX-FileCopyrightText: 2025 Inria
+// SPDX-License-Identifier: AGPL-3.0-only
+
 //! \example Diffusion/BoxInitiallyFull/CellsAtCenter/main.cpp
 //! \section diffusion_box_initially_full_cells_at_center Diffusion on a box initially full with single point sink
 //!
@@ -65,6 +86,8 @@
 //!
 //! Dirichlet boundary conditions are set by introducing ghost voxels (see figure below) with same volumes than internal ones and surrounding the box.
 //! Those ghost voxels have constant concentration \f$c_\text{BC}\f$.
+//! They are coupled to the boundary voxels with the usual \f$D/\Delta x^2\f$ term, so \f$c_\text{BC}\f$ is imposed
+//! at the ghost voxel centres, i.e. half a voxel outside the box, and not on the box surface itself.
 //!
 //! \image html Example_Diffusion_BoxInitiallyFull_ghost_voxels.png Figure: 2D slice with ghost voxels representation. width=50%
 
@@ -84,6 +107,7 @@
 #include <CompuTiX/Particles/ParticlesView.h>
 #include <CompuTiX/Types/Public/Count.h>
 #include <CompuTiX/Types/Public/Logical.h>
+#include <CompuTiX/Types/Public/PairIndex.h>
 #include <CompuTiX/Types/Public/ParticleIndex.h>
 #include <CompuTiX/Types/Public/Position.h>
 #include <CompuTiX/Types/Public/Scalar.h>
@@ -93,6 +117,7 @@
 #include <cxxopts.hpp>
 #include <random>
 #include <stdexcept>
+#include <vector>
 
 int main(int argc, char** argv)
 {
@@ -122,9 +147,9 @@ int main(int argc, char** argv)
     }
 
     // Parse arguments
-    const auto result = options.parse(argc, argv);
+    const auto args = options.parse(argc, argv);
 
-    if (result["h"].as<bool>()) {
+    if (args["h"].as<bool>()) {
         std::cout << options.help();
 
         return 0;
@@ -162,11 +187,9 @@ int main(int argc, char** argv)
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("next_output", SIUnits::second));
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Count>::create("current_frame", SIUnits::dimensionless));
 
-    // - CG iterations counter
+    // - CG: iterations counter and tolerance
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Count>::create("CG_iterations", SIUnits::dimensionless));
-
-    // - for float comparison: relative tolerance
-    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("relative_tolerance", SIUnits::dimensionless));
+    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("CG_tolerance", SIUnits::dimensionless));
 
     // - for voxels-cells contacts: epsilon buffer (epsilon)
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("epsilon", SIUnits::meter));
@@ -179,14 +202,12 @@ int main(int argc, char** argv)
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("n_0", SIUnits::mole));
 
     // - Geometry: domain's length (L),
-    //             number of voxels in one coodinate (N),
+    //             number of voxels in one coordinate (N),
     //             voxel's length (dx),
-    //             voxel's length plus extra buffer (dx_plus_epsilon),
     //             voxel's length squared (dx_squared),
     //             center of domain (x)
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("L", SIUnits::meter));
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("dx", SIUnits::meter));
-    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("dx_plus_epsilon", SIUnits::meter));
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("dx_squared", SIUnits::meter ^ 2));
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Count>::create("N", SIUnits::dimensionless));
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Position>::create("x", SIUnits::meter));
@@ -196,6 +217,9 @@ int main(int argc, char** argv)
 
     // - For diagonal part of matrix: 1 (one)
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("one", SIUnits::dimensionless));
+
+    // - For sanity checks: lower bound for concentration (c_min)
+    universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("c_min", SIUnits::mole / (SIUnits::meter ^ 3)));
 
     // - Courant number and -Courant
     universes->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("Courant", SIUnits::dimensionless));
@@ -215,11 +239,8 @@ int main(int argc, char** argv)
     voxels->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("V", SIUnits::meter ^ 3));
 
     // - Contacts detection: bounding box for voxels-cells contacts (AABB_min and AABB_max)
-    //                       and voxels-voxels contact (AABB_min_faces and AABB_max_faces)
     voxels->add(DegreesOfFreedom::DegreeOfFreedom<Types::Position>::create("AABB_min", SIUnits::meter));
     voxels->add(DegreesOfFreedom::DegreeOfFreedom<Types::Position>::create("AABB_max", SIUnits::meter));
-    voxels->add(DegreesOfFreedom::DegreeOfFreedom<Types::Position>::create("AABB_min_faces", SIUnits::meter));
-    voxels->add(DegreesOfFreedom::DegreeOfFreedom<Types::Position>::create("AABB_max_faces", SIUnits::meter));
 
     // - Chemokinetics - concentration (c), amount (n), right hand side of reaction-diffusion equation (rhs)
     voxels->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("c", SIUnits::mole / (SIUnits::meter ^ 3)));
@@ -237,28 +258,22 @@ int main(int argc, char** argv)
     voxels->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("diagonal", SIUnits::dimensionless));
 
     // Prepare DoFs for Faces
-    //  - To build matrix system:
+    // - To build matrix system: -Courant (minus_Courant)
     faces->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("minus_Courant", SIUnits::dimensionless));
-    // - For voxels-voxels contact detection: if the contact is for two voxels in corners (is_corner)
-    //                                        distance between two voxels' centers (l)
-    //                                        unit vector between two voxels' centers (t)
-    faces->add(DegreesOfFreedom::DegreeOfFreedom<Types::Logical>::create("is_corner", SIUnits::no_unit));
-    faces->add(DegreesOfFreedom::DegreeOfFreedom<Types::Scalar>::create("l", SIUnits::meter));
-    faces->add(DegreesOfFreedom::DegreeOfFreedom<Types::Vector>::create("t", SIUnits::dimensionless));
 
     // ---------------------------------------
     // Set particles' data
     // ---------------------------------------
     // - verbosity, without_io and maximal runtime
-    const auto verbose = result["v"].as<bool>();
-    const auto without_io = result["without-io"].as<bool>();
-    const auto maximal_run_time = result["t"].as<Types::Scalar>(); //[s]
+    const auto verbose = args["v"].as<bool>();
+    const auto without_io = args["without-io"].as<bool>();
+    const auto maximal_run_time = args["t"].as<Types::Scalar>(); //[s]
 
     // - Global parameters:
     // Final simulation time
-    const auto t_end = result["T"].as<Types::Scalar>(); //[s]
+    const auto t_end = args["T"].as<Types::Scalar>(); //[s]
     // Time step
-    const auto dt = result["dt"].as<Types::Scalar>(); //[s]
+    const auto dt = args["dt"].as<Types::Scalar>(); //[s]
     // Diffusion coefficient (2000µm^2/min)
     constexpr auto D = 2000. * 1e-12 / 60.; //[m^2/s]
 
@@ -270,7 +285,7 @@ int main(int argc, char** argv)
     // Total volume
     constexpr Types::Scalar V = Math::pow<3>(L); //[m]
     // Number of voxels in one dimension (same for all three dimensions)
-    const Types::Count N = result["N"].as<Types::Count>(); //[1]
+    const Types::Count N = args["N"].as<Types::Count>(); //[1]
     // Expect that N is odd so that there is one voxel located exactly at the center of the domain
     if (N % 2 != 1) {
         throw std::invalid_argument("Number of voxels in one dimension should be an odd number. Got N = " + Types::to_string(N));
@@ -282,7 +297,7 @@ int main(int argc, char** argv)
     const Types::Scalar V_voxel = Math::pow<3>(dx); //[m^3]
 
     // - Cell uptake - set as dirac
-    const auto lambda = result["lambda"].as<Types::Scalar>(); //[mol/s]
+    const auto lambda = args["lambda"].as<Types::Scalar>(); //[mol/s]
 
     // - Cell boundary condition
     // Concentration on boundary voxel
@@ -292,11 +307,11 @@ int main(int argc, char** argv)
 
     // - Math
     // Relative tolerance
-    constexpr auto relative_tolerance = 1e-6; //[1]
+    constexpr auto relative_tolerance = 1e-12; //[1]
 
     // - IO
     constexpr auto output_interval = 6.; //[1]
-    const std::string output_dir = result["output-dir"].as<std::string>();
+    const std::string output_dir = args["output-dir"].as<std::string>();
 
     // - Numerics
     // Courant condition
@@ -351,8 +366,8 @@ int main(int argc, char** argv)
         // - write out interval
         u.set<Types::Scalar>(Access::Modes::read_write, "output_interval", SIUnits::second, output_interval);
 
-        // - set relative tolerance for float comparison
-        u.set<Types::Scalar>(Access::Modes::read_write, "relative_tolerance", SIUnits::dimensionless, relative_tolerance);
+        // - set CG relative tolerance
+        u.set<Types::Scalar>(Access::Modes::read_write, "CG_tolerance", SIUnits::dimensionless, relative_tolerance);
 
         // - diffusion coefficient
         u.set<Types::Scalar>(Access::Modes::read_write, "D", (SIUnits::meter ^ 2) / SIUnits::second, D);
@@ -375,7 +390,7 @@ int main(int argc, char** argv)
         // - Center of domain
         u.set<Types::Position>(Access::Modes::read_write, "x", SIUnits::meter, x_center);
 
-        // - Number of voxels in one coordintae
+        // - Number of voxels in one coordinate
         u.set<Types::Count>(Access::Modes::read_write, "N", SIUnits::dimensionless, N);
 
         // - Voxel's length squared
@@ -387,48 +402,56 @@ int main(int argc, char** argv)
         // - One
         u.set<Types::Scalar>(Access::Modes::read_write, "one", SIUnits::dimensionless, 1.);
 
+        // - Lower bound for concentration
+        u.set<Types::Scalar>(Access::Modes::read_write, "c_min", SIUnits::mole / (SIUnits::meter ^ 3), 0.);
+
         // - Courant
         u.set<Types::Scalar>(Access::Modes::read_write, "Courant", SIUnits::dimensionless, Courant);
         u.set<Types::Scalar>(Access::Modes::read_write, "minus_Courant", SIUnits::dimensionless, -Courant);
 
         // - Buffer for cells-voxels contacts
         u.set<Types::Scalar>(Access::Modes::read_write, "epsilon", SIUnits::meter, epsilon);
-        u.set<Types::Scalar>(Access::Modes::read_write, "dx_plus_epsilon", SIUnits::meter, dx + epsilon);
 
         return u;
     }();
 
-    // Create voxels
+    // Create voxels and faces between them
     {
-        // Prepare view
+        // Prepare views
         auto view = Particles::make_particles_view(Access::Modes::read_write, voxels);
+        auto faces_view = Particles::make_particles_view(Access::Modes::read_write, faces);
 
         // Set up regular grid around center
-        // Position of bottom-down-left corner - first voxel
         // Note: N is the number of voxels in one dimension but there is actually 2 more ghost voxels
+        const Types::Count N_total = N + 2;
+
+        // Position of bottom-down-left corner - first voxel
         const Types::Position x_first = x_center + (-0.5 * (N + 1.) * dx) * Types::Vector::Ones();
 
+        // Indices of created voxels, voxel (i, j, k) is stored at i * N_total^2 + j * N_total + k
+        std::vector<Types::ParticleIndex> voxel_indices(N_total * N_total * N_total);
+        const auto linear_index = [N_total](Types::Count i, Types::Count j, Types::Count k) {
+            return (i * N_total + j) * N_total + k;
+        };
+
         // Create all voxels and set ghosts
-        for (Types::Count i = 0; i < N + 2; ++i) {
-            for (Types::Count j = 0; j < N + 2; ++j) {
-                for (Types::Count k = 0; k < N + 2; ++k) {
+        for (Types::Count i = 0; i < N_total; ++i) {
+            for (Types::Count j = 0; j < N_total; ++j) {
+                for (Types::Count k = 0; k < N_total; ++k) {
                     // Add voxel and set up dofs
                     auto v = view.add(universe);
+                    voxel_indices[linear_index(i, j, k)] = v.index();
 
                     // Position
                     const Types::Position x = x_first + dx * Types::Vector { static_cast<Types::Scalar>(i), static_cast<Types::Scalar>(j), static_cast<Types::Scalar>(k) };
 
-                    // Bounding boxes
+                    // Bounding boxes for voxels-cells contacts
                     const Types::Position AABB_min = x + (-0.5 * dx) * Types::Vector::Ones();
                     const Types::Position AABB_max = x + 0.5 * dx * Types::Vector::Ones();
-                    const Types::Position AABB_min_faces = x + (-(0.5 * dx + epsilon)) * Types::Vector::Ones();
-                    const Types::Position AABB_max_faces = x + (0.5 * dx + epsilon) * Types::Vector::Ones();
 
                     // Set up dofs
                     v.set<Types::Position>(Access::Modes::read_write, "AABB_min", SIUnits::meter, AABB_min);
                     v.set<Types::Position>(Access::Modes::read_write, "AABB_max", SIUnits::meter, AABB_max);
-                    v.set<Types::Position>(Access::Modes::read_write, "AABB_min_faces", SIUnits::meter, AABB_min_faces);
-                    v.set<Types::Position>(Access::Modes::read_write, "AABB_max_faces", SIUnits::meter, AABB_max_faces);
                     v.set<Types::Position>(Access::Modes::read_write, "x", SIUnits::meter, x);
                     v.set<Types::Scalar>(Access::Modes::read_write, "V", SIUnits::meter ^ 3, V_voxel);
                     v.set<Types::Scalar>(Access::Modes::read_write, "c", SIUnits::mole / (SIUnits::meter ^ 3), c_0);
@@ -437,6 +460,24 @@ int main(int argc, char** argv)
                     // Set ghost voxels
                     const bool condition = (i == 0) || (i == N + 1) || (j == 0) || (j == N + 1) || (k == 0) || (k == N + 1);
                     v.set<Types::Logical>(Access::Modes::read_write, "is_ghost", SIUnits::no_unit, condition);
+                }
+            }
+        }
+
+        // Create faces: each voxel is connected with its neighbour in +x, +y and +z direction (if it exists)
+        for (Types::Count i = 0; i < N_total; ++i) {
+            for (Types::Count j = 0; j < N_total; ++j) {
+                for (Types::Count k = 0; k < N_total; ++k) {
+                    const auto current = voxel_indices[linear_index(i, j, k)];
+                    if (i + 1 < N_total) {
+                        faces_view.add(Types::PairIndex { current, voxel_indices[linear_index(i + 1, j, k)] }, universe);
+                    }
+                    if (j + 1 < N_total) {
+                        faces_view.add(Types::PairIndex { current, voxel_indices[linear_index(i, j + 1, k)] }, universe);
+                    }
+                    if (k + 1 < N_total) {
+                        faces_view.add(Types::PairIndex { current, voxel_indices[linear_index(i, j, k + 1)] }, universe);
+                    }
                 }
             }
         }
@@ -495,47 +536,6 @@ int main(int argc, char** argv)
         action->set_parameter_value("contacts", path_from_root("Universes/Voxels-Cells contacts"));
     }
 
-    // - contact detection - faces
-    {
-        auto contact_detection = simulation->add(create_executable("OnActions::And", "Generate faces"));
-
-        // - AABBTree
-        {
-            auto action = contact_detection->add(create_executable("Contact::Detectors::AABBTree", "Generate contacts between voxels"));
-            action->set_parameter_value("contacts", path_from_root("Universes/Faces"));
-            action->set_parameter_value("AABB_min_1", path_from_root("Universes/Voxels/AABB_min_faces"));
-            action->set_parameter_value("AABB_max_1", path_from_root("Universes/Voxels/AABB_max_faces"));
-        }
-
-        // - Prune contacts between corners
-        {
-            auto prune = contact_detection->add(create_executable("OnActions::And", "Prune contacts between corners"));
-
-            // - Compute distance between centers of voxels
-            {
-                auto action = prune->add(create_executable("Contact::Models::Geometry::EdgeLengthAndTangent", "Distances between centers"));
-                action->set_parameter_value("collection", path_from_root("Universes/Faces"));
-                action->set_parameter_value("l", path_from_root("Universes/Faces/l"));
-            }
-
-            // - Mark corners
-            {
-                auto action = prune->add(create_executable("Elementary::Comparisons::Less", "Mark contacts at boundary"));
-                action->set_parameter_value("collection", path_from_root("Universes/Faces"));
-                action->set_parameter_value("result", path_from_root("Universes/Faces/is_corner"));
-                action->set_parameter_value("a", path_from_root("Universes/dx_plus_epsilon"));
-                action->set_parameter_value("b", path_from_root("Universes/Faces/l"));
-            }
-
-            // - Prune
-            {
-                auto action = prune->add(create_executable("OnParticles::Prune", "Prune corners"));
-                action->set_parameter_value("collection", path_from_root("Universes/Faces"));
-                action->set_parameter_value("mask", path_from_root("Universes/Faces/is_corner"));
-            }
-        }
-    }
-
     // - set minus Courant number
     {
         auto action = simulation->add(create_executable("Elementary::Set", "Set minus Courant"));
@@ -549,7 +549,7 @@ int main(int argc, char** argv)
         auto action = simulation->add(create_executable("OnParticles::GenerateFromIndexSource", "Copy ghost voxels"));
         action->set_parameter_value("index_source", path_from_root("Universes/Voxels"));
         action->set_parameter_value("working_collection", path_from_root("Universes/Voxels/Ghost"));
-        action->set_parameter_value("is_new", path_from_root("Universes/Voxels/is_ghost"));
+        action->set_parameter_value("mask", path_from_root("Universes/Voxels/is_ghost"));
     }
 
     // - Diagonal part
@@ -683,6 +683,7 @@ int main(int argc, char** argv)
             // - write the whole data to XML file
             {
                 auto action = io_pipeline->add(create_executable("IO::Save", "Write VTK files for faces"));
+                action->set_parameter_value("root", std::make_unique<ComponentList>(path_from_root("Universes")));
                 action->set_parameter_value("file_index", path_from_root("Universes/current_frame"));
                 action->set_parameter_value("filename", std::make_unique<String>(output_dir + "/Universes_{:04}.xml"));
             }
@@ -732,6 +733,14 @@ int main(int argc, char** argv)
             action->set_parameter_value("b", path_from_root("Universes/Voxels/V"));
         }
 
+        // - condition for termination (negative concentration)
+        {
+            auto action = loop->add(create_executable("OnActions::Triggers::ExecuteWhileLessOrEqual", "Is concentration non-negative?"));
+            action->set_parameter_value("collection", path_from_root("Universes/Voxels"));
+            action->set_parameter_value("a", path_from_root("Universes/c_min"));
+            action->set_parameter_value("b", path_from_root("Universes/Voxels/c"));
+        }
+
         // - time advance
         {
             auto action = loop->add(create_executable("Elementary::Algebraic::Add", "Advance time"));
@@ -747,18 +756,30 @@ int main(int argc, char** argv)
         }
     }
 
+    // - save final state
+    if (!without_io) {
+        auto action = simulation->add(create_executable("IO::Save", "Save final state"));
+        action->set_parameter_value("filename", std::make_unique<String>("final.xml.gz"));
+    }
+
+    // - pass through if concentration is negative
+    {
+        auto action = simulation->add(create_executable("OnActions::Triggers::ExecuteWhileLessOrEqual", "Is concentration non-negative?"));
+        action->set_parameter_value("collection", path_from_root("Universes/Voxels"));
+        action->set_parameter_value("a", path_from_root("Universes/c_min"));
+        action->set_parameter_value("b", path_from_root("Universes/Voxels/c"));
+    }
+
     // If we are verbose print the initial tree
     if (verbose) {
         std::cout << "  Initial tree:\n"
                   << "    " << tree_to_yaml(simulation, verbose, "    ") << "\n";
     }
 
-    // Execute simulation:
-    if (!simulation->execute()) {
-        throw std::runtime_error("Simulation failed.");
-    }
+    // Execute simulation
+    const bool result = simulation->execute();
 
-    // Print the tree after execution
+    // Print tree again:
     std::cout << "  Final tree:\n"
               << "    " << tree_to_yaml(simulation, verbose, "    ") << "\n";
 
@@ -769,6 +790,11 @@ int main(int argc, char** argv)
               << "    Final simulation time: " << t << "\n"
               << "    Target elapsed time: " << maximal_run_time << "\n"
               << "    Actual elapsed time: " << t_elapsed << "\n";
+
+    // Throw on failure
+    if (!result) {
+        throw std::runtime_error("Simulation failed. Check 'final.xml.gz' for more details unless run without IO.");
+    }
 
     return 0;
 }

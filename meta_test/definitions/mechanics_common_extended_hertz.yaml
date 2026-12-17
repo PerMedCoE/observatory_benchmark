@@ -1,0 +1,89 @@
+# Supplementary File 1: machine-readable definition of one benchmark test.
+# Version 2, 2 December 2026. Draft for review by the co-authors (question 8.19).
+# Replaces the draft of 30 September 2026. Checked against repository commit c7e3535
+# (30 November 2026). See README.md in this folder for conventions and open items.
+#
+# Changes since 30 September 2026:
+#   - Adhesion energy density is now fixed at 8.56e-15 J/m^2 (adhesion molecule density
+#     1.0e+5 m^-2 times 20 k_B T at 310 K). All five tools are known: Chaste, CompuTiX,
+#     PhysiCell and TiSim use this value; BioDynaMo uses 8.28e-15 J/m^2 (k_B T at 300 K).
+#     PhysiCell's earlier 8.56e-14 came from a typo in the adhesion density (10e5 for 1e5) and
+#     was rerun on 25 November 2026. The "verify" of question 8.9 on this value is closed.
+#   - The reference is the corrected overdamped solution (R~ = 2.5 um, both cells moving),
+#     now implemented in ResultAnalysis/mechanics_pushing_extended_hertz.ipynb and
+#     meta_test/table1_summary.py; the "verify" of question 8.13 is closed. Reference
+#     half-times interpolated from the dense solution are given for the three friction
+#     coefficients (733.5 s at 1 N s/m, previously 741 s from the first solver step).
+#   - Added team_choices, minimum_runs and present_tools (TiSim parameters from Jieling Zhao;
+#     BioDynaMo rerun with the prefactor 4.0/3.0; Chaste result at 1 N s/m only).
+#   - Note on the standalone notebook ResultAnalysis/analytical_solutions/ExtendedHertz/,
+#     which uses a different adhesion value (see reference.verify).
+
+id: mechanics_common_extended_hertz
+title: Relaxation of two overlapping cells under a common extended Hertz law
+family: mechanics
+kind: unit test
+version: 2
+date: "2026-12-02"
+status: draft for co-author review
+
+regime: "overdamped: each cell moves at F / zeta, with cell-medium friction only"
+random_motility: "off"
+cells:
+  count: 2
+  radius: {value: 5, unit: um}
+  initial_centre_distance: {value: 9, unit: um}
+  initial_overlap: {value: 1, unit: um}
+contact_law: "F(delta) = (4/3) E* sqrt(R~) delta^(3/2) - pi gamma R~, with E* = E / (2 (1 - nu^2)) and R~ = R / 2 (Van Liedekerke et al., 2015)"
+parameters:
+  young_modulus: {value: 450, unit: Pa}
+  poisson_ratio: {value: 0.4, unit: "1"}
+  composite_modulus: {value: 267.857, unit: Pa}
+  effective_radius: {value: 2.5, unit: um}
+  adhesion_energy_density:
+    value: 8.56e-15
+    unit: J/m^2
+    derivation: "adhesion molecule density 1.0e+5 m^-2 times a single-bond work of 20 k_B T at 310 K"
+    value_by_tool: {BioDynaMo: 8.28e-15, Chaste: 8.56e-15, CompuTiX: 8.56e-15, PhysiCell: 8.56e-15, TiSim: 8.56e-15}
+    note: "the adhesion term is negligible here: the equilibrium overlap is 2.4e-7 um for 8.56e-15 J/m^2, and it stays below 0.01 um (1 % of the initial overlap) for any adhesion energy density below 7.2e-8 J/m^2"
+  friction_coefficients: {values: [0.01, 0.1, 1], unit: N s/m}
+external_force: none
+duration: {minimum: {value: 100, unit: min}}
+
+# Chosen by each team and reported in the metadata file of the test folder.
+team_choices:
+  - time step
+  - integration scheme
+
+minimum_runs:
+  runs: "one at each of the three friction coefficients"
+  duration: {min: 100, unit: min}
+  output_interval: {recommended_max: 60, unit: s}
+
+reference:
+  type: overdamped ODE
+  equation: "d(delta)/dt = -2 F(delta) / zeta, delta(0) = 1 um; the factor 2 accounts for both cells moving at F / zeta"
+  solver: "dense ODE solution, relative tolerance 1e-9 or tighter; threshold times found as roots of the dense solution"
+  computed_by: [meta_test/table1_summary.py, ResultAnalysis/mechanics_pushing_extended_hertz.ipynb]
+  time_to_halve_overlap_s: {"0.01": 7.335, "0.1": 73.35, "1": 733.5}
+  time_to_overlap_below_0.1_um_s: {"0.01": 38.29, "0.1": 382.9, "1": 3829.1}
+  verify: "the standalone notebook ResultAnalysis/analytical_solutions/ExtendedHertz/two_cell_relaxation_extended_hertz_reference.ipynb uses 8.56e-5 J/m^2 (adhesion density 1e15 m^-2), which makes adhesion dominant (equilibrium overlap 1.12 um, attractive force at the start); correct it to 8.56e-15 J/m^2 or remove it (Thaleia Ntiniakou)"
+
+outputs:
+  - {name: time, unit: s}
+  - {name: centre_distance, unit: um}
+
+metrics:
+  - "time to halve the initial overlap, interpolated between the two samples that bracket 0.5 um"
+  - "time for the overlap to fall below 0.1 um"
+  - "mean absolute deviation of the overlap from the reference over the common window (t <= 3 h)"
+
+# Documentation of the five present runs; not part of the definition.
+present_tools:
+  BioDynaMo: "common law, rerun with the prefactor 4.0/3.0 into results_drag_{0.01,0.1,1}; default velocity update v(n+1) = v(n) - f_c dt in the two-cell tests (Nicolò Cogno)"
+  Chaste: {note: "committed result at 1 N s/m only, output every 300 s", verify: "test settings against the committed result, question 8.12 (a)"}
+  CompuTiX: "Hertz repulsion with constant adhesion; 8.56e-15 J/m^2 (4.28e-15 J/m^2 per cell)"
+  PhysiCell: "replacement of the core force routine; adhesion density 1.0e+5 m^-2 since the rerun of 25 November 2026"
+  TiSim:
+    note: "E = 450 Pa, nu = 0.4, cell-medium friction 0.01, 0.1 and 1 N s/m, cell-cell friction 1.0e+8 N s/m^3, adhesion density 1.0e+5 m^-2; equation of motion mu_cell-ECM v_i + sum_j mu_cell-cell (v_i - v_j) = sum_j F_ij + F_i (Jieling Zhao)"
+    verify: "TiSim halves the overlap about 3.1 times more slowly than the reference at every friction coefficient, question 8.2"

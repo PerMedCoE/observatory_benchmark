@@ -12,7 +12,7 @@ This example simulates a growing cell whose volume follows a prescribed cell-cyc
 ## Build and run
 
 ```
-docker run -it -v "$(pwd):/fixed_cell_cycle" registry.gitlab.inria.fr/computix/computix/release:r26.03
+docker run -it -v "$(pwd):/fixed_cell_cycle" registry.gitlab.inria.fr/computix/computix/release:latest
 ```
 
 Inside the container, from /fixed_cell_cycle:

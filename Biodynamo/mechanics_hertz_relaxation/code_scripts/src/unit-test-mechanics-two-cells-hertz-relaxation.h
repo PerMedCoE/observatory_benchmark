@@ -290,7 +290,7 @@ inline int Simulate(int argc, const char **argv) {
   track_pos_op->GetImplementation<TrackPosition>()->positions_ =
       &cell_positions;
   track_pos_op->frequency_ = tracking_frequency;
-  scheduler->ScheduleOp(track_pos_op);
+  scheduler->ScheduleOp(track_pos_op, OpType::kPreSchedule);  // Run before each simulation step so that the positions are recorded at the beginning of each step
 
   std::vector<Double4> forces;
   auto *track_force_op = NewOperation("track_force");
@@ -302,7 +302,7 @@ inline int Simulate(int argc, const char **argv) {
   track_force_op->GetImplementation<TrackForce>()->interaction_force_ =
       custom_force;
   track_force_op->frequency_ = tracking_frequency;
-  scheduler->ScheduleOp(track_force_op);
+  scheduler->ScheduleOp(track_force_op, OpType::kPreSchedule);  // Run before each simulation step so that the forces are recorded at the beginning of each step
 
   // Run simulation
   simulation.GetScheduler()->Simulate(time_steps);
@@ -313,12 +313,9 @@ inline int Simulate(int argc, const char **argv) {
     position_file.open("positions.csv");
   }
 
-  // Add initial positions
-  position_file << 0 << "\t " << sparam->cell1_position << "\t "
-                << sparam->cell2_position << std::endl;
 
   for (size_t j = 0; j < cell_positions[0].size(); j++) {   // time points
-    position_file << (j + 1) * param->simulation_time_step; // time point
+    position_file << j * param->simulation_time_step; // time point
     for (size_t i = 0; i < cell_positions.size(); i++) {
       position_file << "\t " << cell_positions[i][j];
     }
@@ -333,7 +330,7 @@ inline int Simulate(int argc, const char **argv) {
   }
 
   for (size_t j = 0; j < forces.size(); j++) { // time points
-    force_file << (j + 1) * param->simulation_time_step << "\t " << forces[j];
+    force_file << j * param->simulation_time_step << "\t " << forces[j];
     force_file << std::endl;
   }
 

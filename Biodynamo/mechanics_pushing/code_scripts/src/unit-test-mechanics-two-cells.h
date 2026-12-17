@@ -78,6 +78,11 @@ inline int Simulate(int argc, const char** argv) {
   const size_t ops_frequency = 0.1/simulation.GetParam()->simulation_time_step;   // 1 (every timestep) for 0.1 min, 10 (every 10 timesteps) for 0.01 min, 100 (every 100 timesteps) for 0.001 min
 
   std::vector<std::vector<Double3>> cell_positions(number_of_cells);
+
+  // Track initial positions
+  cell_positions[cell1->GetId()].push_back(cell1->GetPosition());
+  cell_positions[cell2->GetId()].push_back(cell2->GetPosition());
+
   auto* track_pos_op = NewOperation("track_position");
   track_pos_op->GetImplementation<TrackPosition>()->positions_ =
       &cell_positions;
