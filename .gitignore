@@ -28,3 +28,4 @@ PhysiCell/results/*/*.txt
 # add __pycache__ folders to gitignore
 __pycache__/
 *.py[cod]
+/portal/
