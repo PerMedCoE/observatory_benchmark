@@ -316,8 +316,8 @@ def analyse_impulse(repo: str, out: str) -> tuple[pd.DataFrame, dict]:
     p = os.path.join(repo, "CompuTiX/external_impulse/results/external_impulse.yaml")
     c = yaml.safe_load(open(p))
     tt = np.array(c["t"]["values"], float)
-    vi = np.array(c["v_implicit"]["values"], float)
-    xi = np.array(c["x_implicit"]["values"], float)
+    vi = np.array((c.get("v_implicit") or c["v"])["values"], float)
+    xi = np.array((c.get("x_implicit") or c["x"])["values"], float)
     nz = np.abs(vi) > 1e-15
     rows.append(dict(tool="CompuTiX", file=rel(p, repo), unit_note="SI (m, m/s); implicit overdamped series",
                      plateau_um_per_s=float(vi[nz].mean() * 1e6), active_from_s=float(tt[nz].min()),
