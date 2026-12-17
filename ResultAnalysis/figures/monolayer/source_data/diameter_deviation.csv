@@ -1,37 +1,37 @@
 panel,x_label,y_label,series,x,y
 1,Time (d),Colony diameter (µm),BioDynaMo,0.0,20.0
-1,Time (d),Colony diameter (µm),BioDynaMo,0.833333333333334,43.6076304035121
-1,Time (d),Colony diameter (µm),BioDynaMo,1.66666666666668,63.0772718764065
-1,Time (d),Colony diameter (µm),BioDynaMo,2.50000000000002,79.5707687616107
-1,Time (d),Colony diameter (µm),BioDynaMo,3.33333333333332,122.200513885308
-1,Time (d),Colony diameter (µm),BioDynaMo,4.16666666666661,164.009380594532
-1,Time (d),Colony diameter (µm),BioDynaMo,4.99999999999989,234.072335066224
-1,Time (d),Colony diameter (µm),BioDynaMo,5.83333333333318,306.43368421966
-1,Time (d),Colony diameter (µm),BioDynaMo,6.66666666666647,395.830870785222
-1,Time (d),Colony diameter (µm),BioDynaMo,7.49999999999975,491.034956208432
-1,Time (d),Colony diameter (µm),BioDynaMo,8.33333333333304,590.51276247919
-1,Time (d),Colony diameter (µm),BioDynaMo,9.16666666666633,702.703679558938
-1,Time (d),Colony diameter (µm),BioDynaMo,9.99999999999961,797.518687741044
-1,Time (d),Colony diameter (µm),BioDynaMo,10.8333333333329,890.671760207397
-1,Time (d),Colony diameter (µm),BioDynaMo,11.6666666666665,998.878112129458
-1,Time (d),Colony diameter (µm),BioDynaMo,12.5,1101.75001014961
-1,Time (d),Colony diameter (µm),BioDynaMo,13.3333333333335,1208.377100462
-1,Time (d),Colony diameter (µm),BioDynaMo,14.166666666667,1309.20249468457
-1,Time (d),Colony diameter (µm),BioDynaMo,15.0000000000006,1408.63857449933
-1,Time (d),Colony diameter (µm),BioDynaMo,15.8333333333341,1511.19907188651
-1,Time (d),Colony diameter (µm),BioDynaMo,16.6666666666676,1633.30260140914
-1,Time (d),Colony diameter (µm),BioDynaMo,17.5000000000011,1734.3317257719
-1,Time (d),Colony diameter (µm),BioDynaMo,18.3333333333346,1832.62229895623
-1,Time (d),Colony diameter (µm),BioDynaMo,19.1666666666682,1938.49271378265
-1,Time (d),Colony diameter (µm),BioDynaMo,20.0000000000017,2044.4152114374
-1,Time (d),Colony diameter (µm),BioDynaMo,20.8333333333352,2151.43412707927
-1,Time (d),Colony diameter (µm),BioDynaMo,21.6666666666687,2255.63141506384
-1,Time (d),Colony diameter (µm),BioDynaMo,22.5000000000023,2360.89163909517
-1,Time (d),Colony diameter (µm),BioDynaMo,23.3333333333358,2468.75464836156
-1,Time (d),Colony diameter (µm),BioDynaMo,24.1666666666693,2583.50857851375
-1,Time (d),Colony diameter (µm),BioDynaMo,25.0000000000028,2683.43153748993
-1,Time (d),Colony diameter (µm),BioDynaMo,25.8333333333364,2789.1713252908
-1,Time (d),Colony diameter (µm),BioDynaMo,26.6666666666699,2892.5012266819
+1,Time (d),Colony diameter (µm),BioDynaMo,0.833333333333334,41.3334113552058
+1,Time (d),Colony diameter (µm),BioDynaMo,1.66666666666668,63.2166750622464
+1,Time (d),Colony diameter (µm),BioDynaMo,2.50000000000002,84.977513695623
+1,Time (d),Colony diameter (µm),BioDynaMo,3.33333333333332,119.005800090479
+1,Time (d),Colony diameter (µm),BioDynaMo,4.16666666666661,166.49414203685
+1,Time (d),Colony diameter (µm),BioDynaMo,4.99999999999989,232.70750133647
+1,Time (d),Colony diameter (µm),BioDynaMo,5.83333333333318,312.178474254684
+1,Time (d),Colony diameter (µm),BioDynaMo,6.66666666666647,390.551336173191
+1,Time (d),Colony diameter (µm),BioDynaMo,7.49999999999975,484.848386476686
+1,Time (d),Colony diameter (µm),BioDynaMo,8.33333333333304,589.13485317501
+1,Time (d),Colony diameter (µm),BioDynaMo,9.16666666666633,699.209208845961
+1,Time (d),Colony diameter (µm),BioDynaMo,9.99999999999961,799.555121537042
+1,Time (d),Colony diameter (µm),BioDynaMo,10.8333333333329,903.416763019976
+1,Time (d),Colony diameter (µm),BioDynaMo,11.6666666666665,1005.53913239173
+1,Time (d),Colony diameter (µm),BioDynaMo,12.5,1110.18896247705
+1,Time (d),Colony diameter (µm),BioDynaMo,13.3333333333335,1218.522904791
+1,Time (d),Colony diameter (µm),BioDynaMo,14.166666666667,1331.98468089482
+1,Time (d),Colony diameter (µm),BioDynaMo,15.0000000000006,1427.27528391395
+1,Time (d),Colony diameter (µm),BioDynaMo,15.8333333333341,1532.4349438662
+1,Time (d),Colony diameter (µm),BioDynaMo,16.6666666666676,1645.34763204847
+1,Time (d),Colony diameter (µm),BioDynaMo,17.5000000000011,1759.83072704279
+1,Time (d),Colony diameter (µm),BioDynaMo,18.3333333333346,1867.90088643305
+1,Time (d),Colony diameter (µm),BioDynaMo,19.1666666666682,1971.52142698281
+1,Time (d),Colony diameter (µm),BioDynaMo,20.0000000000017,2079.078558749
+1,Time (d),Colony diameter (µm),BioDynaMo,20.8333333333352,2180.45177049452
+1,Time (d),Colony diameter (µm),BioDynaMo,21.6666666666687,2293.55535850782
+1,Time (d),Colony diameter (µm),BioDynaMo,22.5000000000023,2391.27895221595
+1,Time (d),Colony diameter (µm),BioDynaMo,23.3333333333358,2494.22896192606
+1,Time (d),Colony diameter (µm),BioDynaMo,24.1666666666693,2616.89670571591
+1,Time (d),Colony diameter (µm),BioDynaMo,25.0000000000028,2716.8711713923
+1,Time (d),Colony diameter (µm),BioDynaMo,25.8333333333364,2822.45318581904
+1,Time (d),Colony diameter (µm),BioDynaMo,26.6666666666699,2930.57135901443
 1,Time (d),Colony diameter (µm),Chaste,14.0,1115.4
 1,Time (d),Colony diameter (µm),Chaste,14.166666666666666,1132.8
 1,Time (d),Colony diameter (µm),Chaste,14.333333333333334,1159.11
@@ -863,38 +863,38 @@ panel,x_label,y_label,series,x,y
 1,Time (d),Colony diameter (µm),Experimental,21.083333333333332,2250.0
 1,Time (d),Colony diameter (µm),Experimental,26.916666666666668,3040.0
 2,Time (d),Deviation from experiment (µm),BioDynaMo,0.0,-1120.0
-2,Time (d),Deviation from experiment (µm),BioDynaMo,0.833333333333334,-1096.392369596488
-2,Time (d),Deviation from experiment (µm),BioDynaMo,1.66666666666668,-1076.9227281235935
-2,Time (d),Deviation from experiment (µm),BioDynaMo,2.50000000000002,-1060.4292312383893
-2,Time (d),Deviation from experiment (µm),BioDynaMo,3.33333333333332,-1017.799486114692
-2,Time (d),Deviation from experiment (µm),BioDynaMo,4.16666666666661,-975.990619405468
-2,Time (d),Deviation from experiment (µm),BioDynaMo,4.99999999999989,-905.927664933776
-2,Time (d),Deviation from experiment (µm),BioDynaMo,5.83333333333318,-833.56631578034
-2,Time (d),Deviation from experiment (µm),BioDynaMo,6.66666666666647,-744.169129214778
-2,Time (d),Deviation from experiment (µm),BioDynaMo,7.49999999999975,-648.965043791568
-2,Time (d),Deviation from experiment (µm),BioDynaMo,8.33333333333304,-549.48723752081
-2,Time (d),Deviation from experiment (µm),BioDynaMo,9.16666666666633,-437.296320441062
-2,Time (d),Deviation from experiment (µm),BioDynaMo,9.99999999999961,-342.481312258956
-2,Time (d),Deviation from experiment (µm),BioDynaMo,10.8333333333329,-249.32823979260297
-2,Time (d),Deviation from experiment (µm),BioDynaMo,11.6666666666665,-141.12188787054197
-2,Time (d),Deviation from experiment (µm),BioDynaMo,12.5,-38.249989850389966
-2,Time (d),Deviation from experiment (µm),BioDynaMo,13.3333333333335,68.37710046200004
-2,Time (d),Deviation from experiment (µm),BioDynaMo,14.166666666667,148.4024946845284
-2,Time (d),Deviation from experiment (µm),BioDynaMo,15.0000000000006,143.83857449925495
-2,Time (d),Deviation from experiment (µm),BioDynaMo,15.8333333333341,142.39907188641428
-2,Time (d),Deviation from experiment (µm),BioDynaMo,16.6666666666676,112.39351049985567
-2,Time (d),Deviation from experiment (µm),BioDynaMo,17.5000000000011,70.35912303201098
-2,Time (d),Deviation from experiment (µm),BioDynaMo,18.3333333333346,45.362024983439824
-2,Time (d),Deviation from experiment (µm),BioDynaMo,19.1666666666682,27.944768576943943
-2,Time (d),Deviation from experiment (µm),BioDynaMo,20.0000000000017,10.579594998792345
-2,Time (d),Deviation from experiment (µm),BioDynaMo,20.8333333333352,-48.165872921106256
-2,Time (d),Deviation from experiment (µm),BioDynaMo,21.6666666666687,-73.36858493643558
-2,Time (d),Deviation from experiment (µm),BioDynaMo,22.5000000000023,-80.96550376228424
-2,Time (d),Deviation from experiment (µm),BioDynaMo,23.3333333333358,-85.95963735305986
-2,Time (d),Deviation from experiment (µm),BioDynaMo,24.1666666666693,-84.06285005803511
-2,Time (d),Deviation from experiment (µm),BioDynaMo,25.0000000000028,-96.99703393902018
-2,Time (d),Deviation from experiment (µm),BioDynaMo,25.8333333333364,-104.11438899532959
-2,Time (d),Deviation from experiment (µm),BioDynaMo,26.6666666666699,-113.64163046139493
+2,Time (d),Deviation from experiment (µm),BioDynaMo,0.833333333333334,-1098.6665886447943
+2,Time (d),Deviation from experiment (µm),BioDynaMo,1.66666666666668,-1076.7833249377536
+2,Time (d),Deviation from experiment (µm),BioDynaMo,2.50000000000002,-1055.022486304377
+2,Time (d),Deviation from experiment (µm),BioDynaMo,3.33333333333332,-1020.9941999095211
+2,Time (d),Deviation from experiment (µm),BioDynaMo,4.16666666666661,-973.50585796315
+2,Time (d),Deviation from experiment (µm),BioDynaMo,4.99999999999989,-907.2924986635301
+2,Time (d),Deviation from experiment (µm),BioDynaMo,5.83333333333318,-827.821525745316
+2,Time (d),Deviation from experiment (µm),BioDynaMo,6.66666666666647,-749.448663826809
+2,Time (d),Deviation from experiment (µm),BioDynaMo,7.49999999999975,-655.1516135233139
+2,Time (d),Deviation from experiment (µm),BioDynaMo,8.33333333333304,-550.86514682499
+2,Time (d),Deviation from experiment (µm),BioDynaMo,9.16666666666633,-440.79079115403897
+2,Time (d),Deviation from experiment (µm),BioDynaMo,9.99999999999961,-340.44487846295794
+2,Time (d),Deviation from experiment (µm),BioDynaMo,10.8333333333329,-236.58323698002403
+2,Time (d),Deviation from experiment (µm),BioDynaMo,11.6666666666665,-134.46086760826995
+2,Time (d),Deviation from experiment (µm),BioDynaMo,12.5,-29.811037522950073
+2,Time (d),Deviation from experiment (µm),BioDynaMo,13.3333333333335,78.52290479099997
+2,Time (d),Deviation from experiment (µm),BioDynaMo,14.166666666667,171.18468089477847
+2,Time (d),Deviation from experiment (µm),BioDynaMo,15.0000000000006,162.47528391387505
+2,Time (d),Deviation from experiment (µm),BioDynaMo,15.8333333333341,163.63494386610432
+2,Time (d),Deviation from experiment (µm),BioDynaMo,16.6666666666676,124.43854113918565
+2,Time (d),Deviation from experiment (µm),BioDynaMo,17.5000000000011,95.85812430290093
+2,Time (d),Deviation from experiment (µm),BioDynaMo,18.3333333333346,80.64061246025972
+2,Time (d),Deviation from experiment (µm),BioDynaMo,19.1666666666682,60.97348177710387
+2,Time (d),Deviation from experiment (µm),BioDynaMo,20.0000000000017,45.24294231039221
+2,Time (d),Deviation from experiment (µm),BioDynaMo,20.8333333333352,-19.148229505856307
+2,Time (d),Deviation from experiment (µm),BioDynaMo,21.6666666666687,-35.4446414924555
+2,Time (d),Deviation from experiment (µm),BioDynaMo,22.5000000000023,-50.57819064150408
+2,Time (d),Deviation from experiment (µm),BioDynaMo,23.3333333333358,-60.48532378855998
+2,Time (d),Deviation from experiment (µm),BioDynaMo,24.1666666666693,-50.67472285587519
+2,Time (d),Deviation from experiment (µm),BioDynaMo,25.0000000000028,-63.557400036650506
+2,Time (d),Deviation from experiment (µm),BioDynaMo,25.8333333333364,-70.83252846708956
+2,Time (d),Deviation from experiment (µm),BioDynaMo,26.6666666666699,-75.57149812886473
 2,Time (d),Deviation from experiment (µm),Chaste,14.0,-24.59999999999991
 2,Time (d),Deviation from experiment (µm),Chaste,14.166666666666666,-28.0
 2,Time (d),Deviation from experiment (µm),Chaste,14.333333333333334,-22.490000000000236
