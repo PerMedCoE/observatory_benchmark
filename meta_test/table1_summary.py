@@ -612,7 +612,7 @@ def analyse_monolayer(repo: str, out: str) -> tuple[pd.DataFrame, dict]:
     series = {d["first"]: d["second"] for d in bj["data_"]}
     rows.append(dev("BioDynaMo", series["tumor_diameter"]["x_values"],
                     series["tumor_diameter"]["y_values"], p, series["total_cells"]["y_values"][0],
-                    series["total_cells"]["y_values"][-1], "max of x and y extent of cell centres"))
+                    series["total_cells"]["y_values"][-1], "largest distance between cell centres plus radii"))
 
     p = pick(repo, "Chaste/MonolayerUseCase/results/monolayer.dat", "Chaste/monolayer/results/monolayer.dat")
     ch = np.loadtxt(p, delimiter=",")

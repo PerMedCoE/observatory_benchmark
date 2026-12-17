@@ -1,0 +1,37 @@
+name: results-portal
+# Rebuilds the results portal from the repository and checks it. The site is kept as a
+# workflow artifact only; GitHub Pages is not enabled or deployed by this workflow.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  portal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        # plotly is installed only to copy plotly.min.js into the site (no network use at view time)
+        run: pip install -r meta_test/requirements.txt plotly==6.5.0
+      - name: Collect the tidy table and plot series from the result files
+        run: python portal/build/collect.py
+      - name: Check the collected data against an independent run of the summary script
+        run: python portal/build/check.py --report portal/reports/01-check.md
+      - name: Build the static site
+        run: python portal/build/build_site.py
+      - name: Check links, values, order and wording of the site
+        run: python portal/build/check_site.py --report portal/reports/02-site-check.md
+      - name: Keep the site and the check reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: results-portal
+          path: |
+            portal/site/
+            portal/reports/01-check.md
+            portal/reports/02-site-check.md

@@ -76,6 +76,10 @@ Each tool's directory contains specific instructions for running the benchmarks.
 
 This is a community-driven initiative, and contributions are welcome. Please contact the repository maintainers or create an issue to discuss potential contributions.
 
+## Licence and governance
+
+See [LICENSE](LICENSE), [DATA_LICENSE.md](DATA_LICENSE.md), and [GOVERNANCE.md](GOVERNANCE.md).
+
 ## Publications
 
 This work is associated with the following publication:

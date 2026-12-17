@@ -4,6 +4,9 @@
 # (30 November 2026). See README.md in this folder for conventions and open items.
 #
 # Changes since 30 September 2026:
+#   - 17 December 2026: BioDynaMo entry updated to the final run (single cell
+#     at day 0, crowding threshold 4, calibrated coefficients, native diameter
+#     includes radii).
 #   - The diameter is now defined for all tools as the largest extent of the cell boundaries
 #     (cell centres plus each cell's radius), adopted on 2 December 2026. It was
 #     "tool-specific". present_tools records each tool's native series and the correction
@@ -76,10 +79,12 @@ metrics:
 # (to be applied in ResultAnalysis/monolayer_comparison.ipynb and meta_test/table1_summary.py).
 present_tools:
   BioDynaMo:
-    native: "larger of the x and y extents of the cell centres (tumor_diameter, evaluate.h)"
-    start: "57 x 57 square lattice of 20 um cells, 1,140 um across at the outer edge, at day 14"
+    native: "largest distance between two cell centres plus their two radii (GetTumorDiameter, evaluate.h)"
+    start: "single cell at day 0"
     cell_diameter_um: 20
-    correction_um: 20
+    correction_um: 0
+    crowding_threshold: 4
+    calibration: "crowding threshold, cell diameter and interaction coefficient calibrated to the Bru et al. (1998) diameters, days 14 to 27, with Biodynamo/monolayer/sensitivity_analysis/calibrate.py"
   Chaste:
     native: "extent of the cell centres along x, converted to um, plus 5 um (TissueWidthWriter.cpp)"
     start: "single cell at day 4"
