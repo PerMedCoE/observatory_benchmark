@@ -23,10 +23,10 @@ namespace bdm {
 Real4 CellCellForce::Calculate(const Agent* lhs, const Agent* rhs) const {
   const Real3& ref_mass_location = lhs->GetPosition();
   real_t ref_diameter = lhs->GetDiameter();
-  real_t ref_iof_coefficient = 0.165;
+  real_t ref_iof_coefficient = 0.14;
   const Real3& nb_mass_location = rhs->GetPosition();
   real_t nb_diameter = rhs->GetDiameter();
-  real_t nb_iof_coefficient = 0.165;
+  real_t nb_iof_coefficient = 0.14;
 
   auto c1 = ref_mass_location;
   real_t r1 = 0.5 * ref_diameter;
@@ -34,10 +34,8 @@ Real4 CellCellForce::Calculate(const Agent* lhs, const Agent* rhs) const {
   real_t r2 = 0.5 * nb_diameter;
   // We take virtual bigger radii to have a distant interaction, to get a
   // desired density.
-  real_t additional_radius =
-      10.0 * std::min(ref_iof_coefficient, nb_iof_coefficient);
-  r1 += additional_radius;
-  r2 += additional_radius;
+  r1 += r1 * ref_iof_coefficient;
+  r2 += r2 * nb_iof_coefficient;
   // The x and y components of the vector c2 -> c1.
   real_t comp1 = c1[0] - c2[0];
   real_t comp2 = c1[1] - c2[1];
