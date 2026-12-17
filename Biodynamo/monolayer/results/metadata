@@ -7,10 +7,10 @@
 [1mGeneral[0m
 Command				: ./build/sphere  
 Simulation name			: sphere
-Total simulation runtime	: 53719 ms
-Peak memory usage (MB)		: 315.016
+Total simulation runtime	: 59192 ms
+Peak memory usage (MB)		: 315.156
 Number of iterations executed	: 6480
-Number of agents		: 16029
+Number of agents		: 17067
 Output directory		: output/sphere
   size				: 68K
 BioDynaMo version:		: v1.05.158-c4704305
@@ -19,20 +19,20 @@ BioDynaMo real type:		: double
 ***********************************************
 
 [1mTotal execution time per operation[0m
-agent ops: 15779
-behavior: 0
-bound space: 3
-continuum: 3
+agent ops: 16862
+behavior: 2
+bound space: 6
+continuum: 27
 discretization: 1
 load balancing: 0
 mechanical forces: 2
-move_cells_plane: 667
-set up iteration: 483
-tear down iteration: 732
-update environment: 1327
-update staticness: 5
-update time series: 29313
-visualize: 5
+move_cells_plane: 711
+set up iteration: 495
+tear down iteration: 587
+update environment: 1656
+update staticness: 2
+update time series: 32810
+visualize: 11
 
 ***********************************************
 
@@ -46,7 +46,7 @@ num threads per numa	: 20
 ***********************************************
 
 [1mAgents per numa node[0m
-numa node 0 -> size: 16029
+numa node 0 -> size: 17067
 
 ***********************************************
 
