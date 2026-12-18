@@ -61,7 +61,7 @@ reference:
   file: ResultAnalysis/analytical_solutions/diffusion/Cellsatcenter/analytical_values.csv
   columns: [time_min, center_concentration_uM, average_concentration_uM]
   sampling: {value: 0.0001, unit: min}
-  truncation: "30 symmetric modes per dimension (odd sine modes up to 59); truncation error below 0.01 % at 10 min"
+  truncation: "common law, rerun with the prefactor 4.0/3.0 into results_drag_{0.01,0.1,1}; adhesion at 310 K; overdamped update x(n+1) = x(n) + F dt / m, with the agent mass m used as the friction coefficient"
   values_at_t_end:
     domain_average: {value: 9.784, unit: uM}
     centre: {value: 7.128, unit: uM}

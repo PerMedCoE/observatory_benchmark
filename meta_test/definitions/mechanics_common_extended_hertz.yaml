@@ -44,7 +44,7 @@ parameters:
     value: 8.56e-15
     unit: J/m^2
     derivation: "adhesion molecule density 1.0e+5 m^-2 times a single-bond work of 20 k_B T at 310 K"
-    value_by_tool: {BioDynaMo: 8.28e-15, Chaste: 8.56e-15, CompuTiX: 8.56e-15, PhysiCell: 8.56e-15, TiSim: 8.56e-15}
+    value_by_tool: {BioDynaMo: 8.56e-15, Chaste: 8.56e-15, CompuTiX: 8.56e-15, PhysiCell: 8.56e-15, TiSim: 8.56e-15}
     note: "the adhesion term is negligible here: the equilibrium overlap is 2.4e-7 um for 8.56e-15 J/m^2, and it stays below 0.01 um (1 % of the initial overlap) for any adhesion energy density below 7.2e-8 J/m^2"
   friction_coefficients: {values: [0.01, 0.1, 1], unit: N s/m}
 external_force: none
@@ -80,7 +80,7 @@ metrics:
 
 # Documentation of the five present runs; not part of the definition.
 present_tools:
-  BioDynaMo: "common law, rerun with the prefactor 4.0/3.0 into results_drag_{0.01,0.1,1}; default velocity update v(n+1) = v(n) - f_c dt in the two-cell tests (Nicolò Cogno)"
+  BioDynaMo: "common law, rerun with the prefactor 4.0/3.0 into results_drag_{0.01,0.1,1}; adhesion at 310 K; overdamped update x(n+1) = x(n) + F dt / m, with the agent mass m used as the friction coefficient"
   Chaste: {note: "committed result at 1 N s/m only, output every 300 s", verify: "test settings against the committed result, question 8.12 (a)"}
   CompuTiX: "Hertz repulsion with constant adhesion; 8.56e-15 J/m^2 (4.28e-15 J/m^2 per cell)"
   PhysiCell: "replacement of the core force routine; adhesion density 1.0e+5 m^-2 since the rerun of 25 November 2026"
