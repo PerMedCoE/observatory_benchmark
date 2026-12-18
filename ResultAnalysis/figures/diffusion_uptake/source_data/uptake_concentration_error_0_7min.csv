@@ -7074,62 +7074,62 @@ panel,x_label,y_label,series,x,y
 1,,Average concentration (µM),CompuTiX,0.0,9.999999999999996
 1,,Average concentration (µM),CompuTiX,0.1,9.986111855910096
 1,,Average concentration (µM),CompuTiX,0.2,9.972227478820047
-1,,Average concentration (µM),CompuTiX,0.3,9.958395276142774
+1,,Average concentration (µM),CompuTiX,0.3,9.95839527730018
 1,,Average concentration (µM),CompuTiX,0.4,9.94474998183462
-1,,Average concentration (µM),CompuTiX,0.5,9.931473288841662
-1,,Average concentration (µM),CompuTiX,0.6,9.91873647358678
-1,,Average concentration (µM),CompuTiX,0.7,9.906669040208026
-1,,Average concentration (µM),CompuTiX,0.8,9.895352412398124
-1,,Average concentration (µM),CompuTiX,0.9,9.884825790682386
+1,,Average concentration (µM),CompuTiX,0.5,9.93147329173518
+1,,Average concentration (µM),CompuTiX,0.6,9.918736477637708
+1,,Average concentration (µM),CompuTiX,0.7,9.906669042522843
+1,,Average concentration (µM),CompuTiX,0.8,9.89535241644905
+1,,Average concentration (µM),CompuTiX,0.9,9.8848257929972
 1,,Average concentration (µM),CompuTiX,1.0,9.875095740816764
-1,,Average concentration (µM),CompuTiX,1.1,9.866145634399482
-1,,Average concentration (µM),CompuTiX,1.2,9.857943676939064
-1,,Average concentration (µM),CompuTiX,1.3,9.850448862137423
-1,,Average concentration (µM),CompuTiX,1.4,9.843615218418147
+1,,Average concentration (µM),CompuTiX,1.1,9.866145636714297
+1,,Average concentration (µM),CompuTiX,1.2,9.85794367925388
+1,,Average concentration (µM),CompuTiX,1.3,9.850448863294831
+1,,Average concentration (µM),CompuTiX,1.4,9.843615222469074
 1,,Average concentration (µM),CompuTiX,1.5,9.837394750911752
-1,,Average concentration (µM),CompuTiX,1.6,9.831739716918923
-1,,Average concentration (µM),CompuTiX,1.7,9.826603835112046
-1,,Average concentration (µM),CompuTiX,1.8,9.821942780399262
-1,,Average concentration (µM),CompuTiX,1.9,9.817715346033966
-1,,Average concentration (µM),CompuTiX,2.0,9.813882736945187
-1,,Average concentration (µM),CompuTiX,2.1,9.810409304112659
-1,,Average concentration (µM),CompuTiX,2.2,9.807262145333548
-1,,Average concentration (µM),CompuTiX,2.3,9.804411191811024
-1,,Average concentration (µM),CompuTiX,2.4,9.801829055448792
-1,,Average concentration (µM),CompuTiX,2.5,9.799490547658905
-1,,Average concentration (µM),CompuTiX,2.6,9.797373025137285
-1,,Average concentration (µM),CompuTiX,2.7,9.795455449036037
-1,,Average concentration (µM),CompuTiX,2.8,9.793719269729207
-1,,Average concentration (µM),CompuTiX,2.9,9.792147355704422
-1,,Average concentration (µM),CompuTiX,3.0,9.790724155527624
-1,,Average concentration (µM),CompuTiX,3.1,9.789435677805423
-1,,Average concentration (µM),CompuTiX,3.2,9.78826913528232
-1,,Average concentration (µM),CompuTiX,3.3,9.787213085827373
-1,,Average concentration (µM),CompuTiX,3.4,9.786256989653504
-1,,Average concentration (µM),CompuTiX,3.5,9.785391516175157
-1,,Average concentration (µM),CompuTiX,3.6,9.78460796653428
-1,,Average concentration (µM),CompuTiX,3.7,9.783898582338782
-1,,Average concentration (µM),CompuTiX,3.8,9.78325636944724
-1,,Average concentration (µM),CompuTiX,3.9,9.78267507670154
-1,,Average concentration (µM),CompuTiX,4.0,9.78214870265423
-1,,Average concentration (µM),CompuTiX,4.1,9.78167220151481
-1,,Average concentration (µM),CompuTiX,4.2,9.781240912258442
-1,,Average concentration (µM),CompuTiX,4.3,9.780850441149088
-1,,Average concentration (µM),CompuTiX,4.5001,9.780176748942615
+1,,Average concentration (µM),CompuTiX,1.6,9.831739719233736
+1,,Average concentration (µM),CompuTiX,1.7,9.826603836848156
+1,,Average concentration (µM),CompuTiX,1.8,9.821942780977965
+1,,Average concentration (µM),CompuTiX,1.9,9.817715350663597
+1,,Average concentration (µM),CompuTiX,2.0,9.813882743889636
+1,,Average concentration (µM),CompuTiX,2.1,9.810409305270063
+1,,Average concentration (µM),CompuTiX,2.2,9.807262149384472
+1,,Average concentration (µM),CompuTiX,2.3,9.804411199334172
+1,,Average concentration (µM),CompuTiX,2.4,9.80182905863166
+1,,Average concentration (µM),CompuTiX,2.5,9.79949054997372
+1,,Average concentration (µM),CompuTiX,2.6,9.79737302860951
+1,,Average concentration (µM),CompuTiX,2.7,9.795455453665666
+1,,Average concentration (µM),CompuTiX,2.8,9.79371927609495
+1,,Average concentration (µM),CompuTiX,2.9,9.792147360334054
+1,,Average concentration (µM),CompuTiX,3.0,9.790724164786882
+1,,Average concentration (µM),CompuTiX,3.1,9.789435681277647
+1,,Average concentration (µM),CompuTiX,3.2,9.788269143384172
+1,,Average concentration (µM),CompuTiX,3.3,9.787213088720891
+1,,Average concentration (µM),CompuTiX,3.4,9.786256991389612
+1,,Average concentration (µM),CompuTiX,3.5,9.785391525434417
+1,,Average concentration (µM),CompuTiX,3.6,9.784607972321313
+1,,Average concentration (µM),CompuTiX,3.7,9.783898585811006
+1,,Average concentration (µM),CompuTiX,3.8,9.783256376391684
+1,,Average concentration (µM),CompuTiX,3.9,9.782675080173762
+1,,Average concentration (µM),CompuTiX,4.0,9.782148704390341
+1,,Average concentration (µM),CompuTiX,4.1,9.781672207301845
+1,,Average concentration (µM),CompuTiX,4.2,9.781240913415852
+1,,Average concentration (µM),CompuTiX,4.3,9.78085044462131
+1,,Average concentration (µM),CompuTiX,4.5001,9.780176753572242
 1,,Average concentration (µM),CompuTiX,4.7001,9.77962486302897
-1,,Average concentration (µM),CompuTiX,4.8001,9.779387343976992
-1,,Average concentration (µM),CompuTiX,5.0001,9.778977935220807
-1,,Average concentration (µM),CompuTiX,5.2001,9.778642409140868
-1,,Average concentration (µM),CompuTiX,5.3001,9.778498119483206
-1,,Average concentration (µM),CompuTiX,5.5001,9.77824911395712
-1,,Average concentration (µM),CompuTiX,5.7001,9.778045082394492
-1,,Average concentration (µM),CompuTiX,5.8001,9.777957277262951
-1,,Average concentration (µM),CompuTiX,6.0001,9.777805932844648
-1,,Average concentration (µM),CompuTiX,6.2001,9.777681973846134
-1,,Average concentration (µM),CompuTiX,6.3001,9.777628531204043
-1,,Average concentration (µM),CompuTiX,6.5001,9.777536471514724
-1,,Average concentration (µM),CompuTiX,6.7001,9.777461097591196
-1,,Average concentration (µM),CompuTiX,6.8001,9.777428608944547
+1,,Average concentration (µM),CompuTiX,4.8001,9.779387346870514
+1,,Average concentration (µM),CompuTiX,5.0001,9.778977939850437
+1,,Average concentration (µM),CompuTiX,5.2001,9.778642411455683
+1,,Average concentration (µM),CompuTiX,5.3001,9.778498125270247
+1,,Average concentration (µM),CompuTiX,5.5001,9.778249118586748
+1,,Average concentration (µM),CompuTiX,5.7001,9.778045087024125
+1,,Average concentration (µM),CompuTiX,5.8001,9.777957279577766
+1,,Average concentration (µM),CompuTiX,6.0001,9.777805935159464
+1,,Average concentration (µM),CompuTiX,6.2001,9.777681976160949
+1,,Average concentration (µM),CompuTiX,6.3001,9.777628531782746
+1,,Average concentration (µM),CompuTiX,6.5001,9.777536473829539
+1,,Average concentration (µM),CompuTiX,6.7001,9.777461098748603
+1,,Average concentration (µM),CompuTiX,6.8001,9.777428610101957
 1,,Average concentration (µM),PhysiCell,0.0,10.0
 1,,Average concentration (µM),PhysiCell,0.01,9.99861041920366
 1,,Average concentration (µM),PhysiCell,0.02,9.997220838412938
@@ -84977,62 +84977,62 @@ panel,x_label,y_label,series,x,y
 2,,Absolute error (µM),CompuTiX,0.0,3.552713678800501e-15
 2,,Absolute error (µM),CompuTiX,0.1,4.6003284559503754e-07
 2,,Absolute error (µM),CompuTiX,0.2,1.9458301636632314e-07
-2,,Absolute error (µM),CompuTiX,0.3,5.040167721404032e-06
+2,,Absolute error (µM),CompuTiX,0.3,5.039010314789039e-06
 2,,Absolute error (µM),CompuTiX,0.4,2.6337419750888102e-05
-2,,Absolute error (µM),CompuTiX,0.5,7.673697893295639e-05
-2,,Absolute error (µM),CompuTiX,0.6,0.00016397221362396408
-2,,Absolute error (µM),CompuTiX,0.7,0.0002898821062018442
-2,,Absolute error (µM),CompuTiX,0.8,0.00045171468737770226
-2,,Absolute error (µM),CompuTiX,0.9,0.0006440841279182763
+2,,Absolute error (µM),CompuTiX,0.5,7.673408541464255e-05
+2,,Absolute error (µM),CompuTiX,0.6,0.00016396816269548253
+2,,Absolute error (µM),CompuTiX,0.7,0.0002898797913850615
+2,,Absolute error (µM),CompuTiX,0.8,0.00045171063645099707
+2,,Absolute error (µM),CompuTiX,0.9,0.0006440818131050463
 2,,Absolute error (µM),CompuTiX,1.0,0.0008606287123260614
-2,,Absolute error (µM),CompuTiX,1.1,0.001095064132179857
-2,,Absolute error (µM),CompuTiX,1.2,0.0013415632827360469
-2,,Absolute error (µM),CompuTiX,1.3,0.0015950305293586098
-2,,Absolute error (µM),CompuTiX,1.4,0.0018512439140732084
+2,,Absolute error (µM),CompuTiX,1.1,0.0010950618173648508
+2,,Absolute error (µM),CompuTiX,1.2,0.0013415609679192642
+2,,Absolute error (µM),CompuTiX,1.3,0.0015950293719502184
+2,,Absolute error (µM),CompuTiX,1.4,0.0018512398631465032
 2,,Absolute error (µM),CompuTiX,1.5,0.0021068864037232515
-2,,Absolute error (µM),CompuTiX,1.6,0.002359208672753965
-2,,Absolute error (µM),CompuTiX,1.7,0.0026060256040860708
-2,,Absolute error (µM),CompuTiX,1.8,0.0028459209743409986
-2,,Absolute error (µM),CompuTiX,1.9,0.00307744242471486
-2,,Absolute error (µM),CompuTiX,2.0,0.0032999384571610335
-2,,Absolute error (µM),CompuTiX,2.1,0.003512808126245659
-2,,Absolute error (µM),CompuTiX,2.2,0.0037157933359761586
-2,,Absolute error (µM),CompuTiX,2.3,0.003908731781031349
-2,,Absolute error (µM),CompuTiX,2.4,0.004091520721175357
-2,,Absolute error (µM),CompuTiX,2.5,0.004264397295353106
-2,,Absolute error (µM),CompuTiX,2.6,0.004427390571715151
-2,,Absolute error (µM),CompuTiX,2.7,0.004581065567185405
-2,,Absolute error (µM),CompuTiX,2.8,0.004725451015735516
-2,,Absolute error (µM),CompuTiX,2.9,0.004860934536738526
-2,,Absolute error (µM),CompuTiX,3.0,0.004987937256908381
-2,,Absolute error (µM),CompuTiX,3.1,0.005106783199268605
-2,,Absolute error (µM),CompuTiX,3.2,0.005217917059379573
-2,,Absolute error (µM),CompuTiX,3.3,0.00532163707910982
-2,,Absolute error (µM),CompuTiX,3.4,0.00541842297776185
-2,,Absolute error (µM),CompuTiX,3.5,0.005508524755294175
-2,,Absolute error (µM),CompuTiX,3.6,0.005592445535052448
-2,,Absolute error (µM),CompuTiX,3.7,0.005670547104612567
-2,,Absolute error (µM),CompuTiX,3.8,0.00574314855686886
-2,,Absolute error (µM),CompuTiX,3.9,0.0058104774043474805
-2,,Absolute error (µM),CompuTiX,4.0,0.005873099445626195
-2,,Absolute error (µM),CompuTiX,4.1,0.005931155532962862
-2,,Absolute error (µM),CompuTiX,4.2,0.005984880724039243
-2,,Absolute error (µM),CompuTiX,4.3,0.006034675039362725
-2,,Absolute error (µM),CompuTiX,4.5001,0.0061233495634649415
+2,,Absolute error (µM),CompuTiX,1.6,0.002359206357940735
+2,,Absolute error (µM),CompuTiX,1.7,0.0026060238679761483
+2,,Absolute error (µM),CompuTiX,1.8,0.002845920395637691
+2,,Absolute error (µM),CompuTiX,1.9,0.003077437795083071
+2,,Absolute error (µM),CompuTiX,2.0,0.0032999315127124618
+2,,Absolute error (µM),CompuTiX,2.1,0.0035128069688408203
+2,,Absolute error (µM),CompuTiX,2.2,0.0037157892850512297
+2,,Absolute error (µM),CompuTiX,2.3,0.003908724257883023
+2,,Absolute error (µM),CompuTiX,2.4,0.004091517538308054
+2,,Absolute error (µM),CompuTiX,2.5,0.0042643949805381
+2,,Absolute error (µM),CompuTiX,2.6,0.004427387099489977
+2,,Absolute error (µM),CompuTiX,2.7,0.004581060937557169
+2,,Absolute error (µM),CompuTiX,2.8,0.004725444649992028
+2,,Absolute error (µM),CompuTiX,2.9,0.004860929907106737
+2,,Absolute error (µM),CompuTiX,3.0,0.004987927997650132
+2,,Absolute error (µM),CompuTiX,3.1,0.0051067797270452076
+2,,Absolute error (µM),CompuTiX,3.2,0.005217908957527939
+2,,Absolute error (µM),CompuTiX,3.3,0.005321634185591506
+2,,Absolute error (µM),CompuTiX,3.4,0.005418421241653704
+2,,Absolute error (µM),CompuTiX,3.5,0.00550851549603415
+2,,Absolute error (µM),CompuTiX,3.6,0.005592439748019373
+2,,Absolute error (µM),CompuTiX,3.7,0.005670543632389169
+2,,Absolute error (µM),CompuTiX,3.8,0.005743141612425617
+2,,Absolute error (µM),CompuTiX,3.9,0.005810473932125859
+2,,Absolute error (µM),CompuTiX,4.0,0.0058730977095144965
+2,,Absolute error (µM),CompuTiX,4.1,0.0059311497459280105
+2,,Absolute error (µM),CompuTiX,4.2,0.0059848795666290755
+2,,Absolute error (µM),CompuTiX,4.3,0.006034671567141103
+2,,Absolute error (µM),CompuTiX,4.5001,0.0061233449338384816
 2,,Absolute error (µM),CompuTiX,4.7001,0.006199208574241055
-2,,Absolute error (µM),CompuTiX,4.8001,0.006232997744662683
-2,,Absolute error (µM),CompuTiX,5.0001,0.0062927151737763865
-2,,Absolute error (µM),CompuTiX,5.2001,0.006343541646009143
-2,,Absolute error (µM),CompuTiX,5.3001,0.006365985723489231
-2,,Absolute error (µM),CompuTiX,5.5001,0.006405849994026269
-2,,Absolute error (µM),CompuTiX,5.7001,0.006439610219700853
-2,,Absolute error (µM),CompuTiX,5.8001,0.0064545427327136196
-2,,Absolute error (µM),CompuTiX,6.0001,0.0064808053126181875
-2,,Absolute error (µM),CompuTiX,6.2001,0.006502929550427083
-2,,Absolute error (µM),CompuTiX,6.3001,0.0065127890184975
-2,,Absolute error (µM),CompuTiX,6.5001,0.006530040590810415
-2,,Absolute error (µM),CompuTiX,6.7001,0.0065445098570915405
-2,,Absolute error (µM),CompuTiX,6.8001,0.006550932568783807
+2,,Absolute error (µM),CompuTiX,4.8001,0.006232994851140816
+2,,Absolute error (µM),CompuTiX,5.0001,0.006292710544146374
+2,,Absolute error (µM),CompuTiX,5.2001,0.006343539331194137
+2,,Absolute error (µM),CompuTiX,5.3001,0.006365979936449051
+2,,Absolute error (µM),CompuTiX,5.5001,0.006405845364398033
+2,,Absolute error (µM),CompuTiX,5.7001,0.006439605590067288
+2,,Absolute error (µM),CompuTiX,5.8001,0.006454540417898613
+2,,Absolute error (µM),CompuTiX,6.0001,0.006480802997803181
+2,,Absolute error (µM),CompuTiX,6.2001,0.006502927235612077
+2,,Absolute error (µM),CompuTiX,6.3001,0.006512788439794193
+2,,Absolute error (µM),CompuTiX,6.5001,0.006530038275995409
+2,,Absolute error (µM),CompuTiX,6.7001,0.0065445086996849255
+2,,Absolute error (µM),CompuTiX,6.8001,0.0065509314113736394
 2,,Absolute error (µM),PhysiCell,0.0,0.0
 2,,Absolute error (µM),PhysiCell,0.01,1.8916216522057994e-06
 2,,Absolute error (µM),PhysiCell,0.02,2.58352953963481e-06
@@ -92879,62 +92879,62 @@ panel,x_label,y_label,series,x,y
 3,Time (min),Relative error (%),CompuTiX,0.0,3.552713678800501e-14
 3,Time (min),Relative error (%),CompuTiX,0.1,4.606726131655759e-06
 3,Time (min),Relative error (%),CompuTiX,0.2,1.9512492367707936e-06
-3,Time (min),Relative error (%),CompuTiX,0.3,5.061222245855017e-05
+3,Time (min),Relative error (%),CompuTiX,0.3,5.060060004352135e-05
 3,Time (min),Relative error (%),CompuTiX,0.4,0.0002648367233750191
-3,Time (min),Relative error (%),CompuTiX,0.5,0.0007726586356958514
-3,Time (min),Relative error (%),CompuTiX,0.6,0.0016531289382321487
-3,Time (min),Relative error (%),CompuTiX,0.7,0.002926045302851915
-3,Time (min),Relative error (%),CompuTiX,0.8,0.004564709260375595
-3,Time (min),Relative error (%),CompuTiX,0.9,0.0065154629580077075
+3,Time (min),Relative error (%),CompuTiX,0.5,0.0007726295010863865
+3,Time (min),Relative error (%),CompuTiX,0.6,0.0016530880977327035
+3,Time (min),Relative error (%),CompuTiX,0.7,0.0029260219372883667
+3,Time (min),Relative error (%),CompuTiX,0.8,0.00456466832457439
+3,Time (min),Relative error (%),CompuTiX,0.9,0.006515439541688005
 3,Time (min),Relative error (%),CompuTiX,1.0,0.008714383499925267
-3,Time (min),Relative error (%),CompuTiX,1.1,0.011097977293113088
-3,Time (min),Relative error (%),CompuTiX,1.2,0.013607104876761495
-3,Time (min),Relative error (%),CompuTiX,1.3,0.016189843922090587
-3,Time (min),Relative error (%),CompuTiX,1.4,0.018803008685834077
+3,Time (min),Relative error (%),CompuTiX,1.1,0.01109795383351504
+3,Time (min),Relative error (%),CompuTiX,1.2,0.013607081398215879
+3,Time (min),Relative error (%),CompuTiX,1.3,0.0161898321741893
+3,Time (min),Relative error (%),CompuTiX,1.4,0.01880296754073729
 3,Time (min),Relative error (%),CompuTiX,1.5,0.02141253166454146
-3,Time (min),Relative error (%),CompuTiX,1.6,0.02399008481208685
-3,Time (min),Relative error (%),CompuTiX,1.7,0.026513073187107657
-3,Time (min),Relative error (%),CompuTiX,1.8,0.028966739752307454
-3,Time (min),Relative error (%),CompuTiX,1.9,0.031335987745627285
-3,Time (min),Relative error (%),CompuTiX,2.0,0.03361390498955739
-3,Time (min),Relative error (%),CompuTiX,2.1,0.03579413088947231
-3,Time (min),Relative error (%),CompuTiX,2.2,0.037873832345810585
-3,Time (min),Relative error (%),CompuTiX,2.3,0.039851185641178316
-3,Time (min),Relative error (%),CompuTiX,2.4,0.04172500367908791
-3,Time (min),Relative error (%),CompuTiX,2.5,0.043497591680908776
-3,Time (min),Relative error (%),CompuTiX,2.6,0.045169156521688895
-3,Time (min),Relative error (%),CompuTiX,2.7,0.04674539283970087
-3,Time (min),Relative error (%),CompuTiX,2.8,0.0482265415625701
-3,Time (min),Relative error (%),CompuTiX,2.9,0.04961651958160046
-3,Time (min),Relative error (%),CompuTiX,3.0,0.05091959838818118
-3,Time (min),Relative error (%),CompuTiX,3.1,0.05213906846185409
-3,Time (min),Relative error (%),CompuTiX,3.2,0.05327946043622867
-3,Time (min),Relative error (%),CompuTiX,3.3,0.05434381628141244
-3,Time (min),Relative error (%),CompuTiX,3.4,0.05533703630302207
-3,Time (min),Relative error (%),CompuTiX,3.5,0.05626167903120261
-3,Time (min),Relative error (%),CompuTiX,3.6,0.0571228912551994
-3,Time (min),Relative error (%),CompuTiX,3.7,0.057924378791684134
-3,Time (min),Relative error (%),CompuTiX,3.8,0.05866941301106364
-3,Time (min),Relative error (%),CompuTiX,3.9,0.059360330791009976
-3,Time (min),Relative error (%),CompuTiX,4.0,0.060002925661303906
-3,Time (min),Relative error (%),CompuTiX,4.1,0.06059865031915097
-3,Time (min),Relative error (%),CompuTiX,4.2,0.061149919810069675
-3,Time (min),Relative error (%),CompuTiX,4.3,0.06166083455277094
-3,Time (min),Relative error (%),CompuTiX,4.5001,0.06257062936788231
+3,Time (min),Relative error (%),CompuTiX,1.6,0.02399006127344597
+3,Time (min),Relative error (%),CompuTiX,1.7,0.02651305552434588
+3,Time (min),Relative error (%),CompuTiX,1.8,0.028966733862070777
+3,Time (min),Relative error (%),CompuTiX,1.9,0.031335940604506514
+3,Time (min),Relative error (%),CompuTiX,2.0,0.03361383425186409
+3,Time (min),Relative error (%),CompuTiX,2.1,0.03579411909597298
+3,Time (min),Relative error (%),CompuTiX,2.2,0.03787379105609457
+3,Time (min),Relative error (%),CompuTiX,2.3,0.03985110893947624
+3,Time (min),Relative error (%),CompuTiX,2.4,0.04172497122045969
+3,Time (min),Relative error (%),CompuTiX,2.5,0.04349756806939442
+3,Time (min),Relative error (%),CompuTiX,2.6,0.04516912109732779
+3,Time (min),Relative error (%),CompuTiX,2.7,0.04674534559877243
+3,Time (min),Relative error (%),CompuTiX,2.8,0.048226476595693527
+3,Time (min),Relative error (%),CompuTiX,2.9,0.04961647232603374
+3,Time (min),Relative error (%),CompuTiX,3.0,0.05091950386459615
+3,Time (min),Relative error (%),CompuTiX,3.1,0.05213903301126095
+3,Time (min),Relative error (%),CompuTiX,3.2,0.053279377709294015
+3,Time (min),Relative error (%),CompuTiX,3.3,0.05434378673320663
+3,Time (min),Relative error (%),CompuTiX,3.4,0.055337018572571735
+3,Time (min),Relative error (%),CompuTiX,3.5,0.056261584461142794
+3,Time (min),Relative error (%),CompuTiX,3.6,0.057122832144733515
+3,Time (min),Relative error (%),CompuTiX,3.7,0.05792434332308126
+3,Time (min),Relative error (%),CompuTiX,3.8,0.05866934206976642
+3,Time (min),Relative error (%),CompuTiX,3.9,0.05936029531849891
+3,Time (min),Relative error (%),CompuTiX,4.0,0.06000290792419896
+3,Time (min),Relative error (%),CompuTiX,4.1,0.06059859119298249
+3,Time (min),Relative error (%),CompuTiX,4.2,0.06114990798434713
+3,Time (min),Relative error (%),CompuTiX,4.3,0.061660799074459094
+3,Time (min),Relative error (%),CompuTiX,4.5001,0.0625705820606629
 3,Time (min),Relative error (%),CompuTiX,4.7001,0.06334886596040593
-3,Time (min),Relative error (%),CompuTiX,4.8001,0.06369547894769506
-3,Time (min),Relative error (%),CompuTiX,5.0001,0.06430803396861218
-3,Time (min),Relative error (%),CompuTiX,5.2001,0.06482933831396064
-3,Time (min),Relative error (%),CompuTiX,5.3001,0.06505952106275835
-3,Time (min),Relative error (%),CompuTiX,5.5001,0.0654683278830664
-3,Time (min),Relative error (%),CompuTiX,5.7001,0.06581450553611459
-3,Time (min),Relative error (%),CompuTiX,5.8001,0.06596761104763556
-3,Time (min),Relative error (%),CompuTiX,6.0001,0.06623687025998541
-3,Time (min),Relative error (%),CompuTiX,6.2001,0.06646368210160873
-3,Time (min),Relative error (%),CompuTiX,6.3001,0.06656474804831791
-3,Time (min),Relative error (%),CompuTiX,6.5001,0.06674158012653522
-3,Time (min),Relative error (%),CompuTiX,6.7001,0.0668898825253063
-3,Time (min),Relative error (%),CompuTiX,6.8001,0.06695570591688448
+3,Time (min),Relative error (%),CompuTiX,4.8001,0.0636954493785746
+3,Time (min),Relative error (%),CompuTiX,5.0001,0.06430798665637956
+3,Time (min),Relative error (%),CompuTiX,5.2001,0.06482931465715604
+3,Time (min),Relative error (%),CompuTiX,5.3001,0.06505946191998316
+3,Time (min),Relative error (%),CompuTiX,5.5001,0.06546828056787488
+3,Time (min),Relative error (%),CompuTiX,5.7001,0.06581445822004522
+3,Time (min),Relative error (%),CompuTiX,5.8001,0.06596758738944282
+3,Time (min),Relative error (%),CompuTiX,6.0001,0.06623684660149023
+3,Time (min),Relative error (%),CompuTiX,6.2001,0.06646365844286731
+3,Time (min),Relative error (%),CompuTiX,6.3001,0.06656474213361076
+3,Time (min),Relative error (%),CompuTiX,6.5001,0.06674155646750753
+3,Time (min),Relative error (%),CompuTiX,6.7001,0.06688987069572788
+3,Time (min),Relative error (%),CompuTiX,6.8001,0.06695569408723823
 3,Time (min),Relative error (%),PhysiCell,0.0,0.0
 3,Time (min),Relative error (%),PhysiCell,0.01,1.8918841869263955e-05
 3,Time (min),Relative error (%),PhysiCell,0.02,2.584247076007456e-05
