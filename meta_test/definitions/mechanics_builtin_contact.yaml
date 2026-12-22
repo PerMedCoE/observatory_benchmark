@@ -64,13 +64,13 @@ metrics:
 present_tools:
   BioDynaMo:
     contact_law: "phenomenological repulsion-adhesion force f = k delta - gamma sqrt(r delta) (Zubler & Douglas, 2009); analytical equilibrium overlap 0.625 um"
-    release: "imposed displacements of 1 um per cell per step until an overlap of 2 um"
-    verify: "the archived run (results_timestep0.1/positions.csv) starts 28 um apart, not 30 um, question 8.6 (a)"
+    release: "imposed displacements of 1 um per cell per step, from centres at -15 and +15 um, until an overlap of 2 um"
   Chaste:
-    contact_law: "logarithmic repulsion and exponential attraction (Osborne et al., 2017)"
-    release: "at a centre distance of one diameter"
-    duration: {value: 5, unit: min}
-    verify: "parameters, length and time units of the run, question 8.12"
+    contact_law: "linear spring, repulsion only (Chaste RepulsionForce), stiffness 30 and interaction radius 1.5 in Chaste length units; no adhesion; equilibrium at the natural separation (10 um)"
+    release: "imposed velocity of 10 um/min per cell removed at a centre separation of 0.9 units, i.e. 9 um (StoppingVelocityModifier)"
+    time_step: {value: 0.01, unit: min}
+    duration: {value: 10, unit: min}
+    verify: "length unit of 10 um per Chaste unit (James Osborne)"
   CompuTiX:
     contact_law: "damped Johnson-Kendall-Roberts (JKR) law, adhesion energy 1.0e-4 J/m^2 per cell, interfacial tension 1.0e-4 N/m; equilibrium overlap 0.905 um (centre distance 9.095 um)"
     release: "driving force removed once the overlap exceeds 1 um"

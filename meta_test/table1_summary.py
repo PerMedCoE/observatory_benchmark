@@ -316,10 +316,10 @@ def analyse_impulse(repo: str, out: str) -> tuple[pd.DataFrame, dict]:
     p = os.path.join(repo, "CompuTiX/external_impulse/results/external_impulse.yaml")
     c = yaml.safe_load(open(p))
     tt = np.array(c["t"]["values"], float)
-    vi = np.array((c.get("v_implicit") or c["v"])["values"], float)
-    xi = np.array((c.get("x_implicit") or c["x"])["values"], float)
+    vi = np.array(c["v"]["values"], float)
+    xi = np.array(c["x"]["values"], float)
     nz = np.abs(vi) > 1e-15
-    rows.append(dict(tool="CompuTiX", file=rel(p, repo), unit_note="SI (m, m/s); implicit overdamped series",
+    rows.append(dict(tool="CompuTiX", file=rel(p, repo), unit_note="SI (m, m/s); explicit overdamped series",
                      plateau_um_per_s=float(vi[nz].mean() * 1e6), active_from_s=float(tt[nz].min()),
                      active_to_s=float(tt[nz].max()), displacement_um=float(xi[-1] * 1e6), sampling_s=0.1))
 
@@ -409,10 +409,10 @@ def load_hertz(repo: str, drag: float) -> dict:
     ts = pd.read_csv(p)
     out["TiSim"] = (ts.time_s.values.astype(float), np.maximum(0.0, 10.0 - ts.distance_10um.values * 10.0), p)
 
-    if drag == 1:  # Chaste ran the largest friction coefficient only (as read by the notebook)
-        p = pick(repo, "Chaste/HertzCellRelaxation/results/node_locations.dat", "Chaste/HertzCellRelaxation/node_locations.dat")
-        ch = pd.read_csv(p, sep=r"\s+", header=None)
-        out["Chaste"] = (ch[0].values.astype(float), np.maximum(0.0, 10.0 - (ch[4] - ch[1]).abs().values * 1e6), p)
+    p = pick(repo, f"Chaste/HertzCellRelaxation/results/node_locations_drag_{ds}.dat")
+    ch = pd.read_csv(p, sep=r"\s+", header=None)
+    out["Chaste"] = (ch[0].values.astype(float), np.maximum(0.0, 10.0 - (ch[4] - ch[1]).abs().values * 1e6), p)
+
     return out
 
 
@@ -452,19 +452,20 @@ def analyse_builtin(repo: str, out: str) -> pd.DataFrame:
     p = os.path.join(repo, "Biodynamo/mechanics_pushing/results_timestep0.1/positions.csv")
     df = pd.read_csv(p, sep=r"\t|,", header=None, engine="python")
     d = (df[4] - df[1]).values
-    rows.append(dict(tool="BioDynaMo", file=rel(p, repo), length_unit_note="um; archived run starts at 28 um (question 8.6)", start_distance_um=float(d[0]),
+    rows.append(dict(tool="BioDynaMo", file=rel(p, repo), length_unit_note="um; starts at 30 um (first position recorded since the rerun)", start_distance_um=float(d[0]),
                      min_distance_um=float(d.min()), t_min="step %d" % int(np.argmin(d)),
                      final_distance_um=float(d[-1]), t_final="step %d (10 min at dt = 0.1 min)" % (len(d) - 1)))
 
-    p = pick(repo, "Chaste/mechanics_pushing/results/results.viznodelocations")
+    p = pick(repo, "Chaste/MechanicsPushing/results/node_locations.dat")
     if os.path.exists(p):
-        ch = pd.read_csv(p, sep=r"\t| ", header=None, engine="python")
+        ch = pd.read_csv(p, sep=r"\s+", header=None, engine="python")
         dch = (ch[4] - ch[1]).abs().values
         rows.append(dict(tool="Chaste", file=rel(p, repo),
                          length_unit_note="10 um per length unit, time in h (assumed; question 8.12)",
                          start_distance_um=float(dch[0] * 10), min_distance_um=float(dch.min() * 10),
                          t_min="%g min" % (ch[0][np.argmin(dch)] * 60.0), final_distance_um=float(dch[-1] * 10),
                          t_final="%g min" % (ch[0].iloc[-1] * 60.0)))
+
     else:
         rows.append(dict(tool="Chaste", file=rel(p, repo) + " (absent)",
                          length_unit_note="not computable: results file absent at this commit (deleted on 24 October 2026)",
