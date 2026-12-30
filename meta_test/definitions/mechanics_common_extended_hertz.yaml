@@ -1,7 +1,7 @@
 # Supplementary File 1: machine-readable definition of one benchmark test.
-# Version 2, 2 December 2026. Draft for review by the co-authors (question 8.19).
+# Version 2, 2 December 2026; notes updated on 30 December 2026.
 # Replaces the draft of 30 September 2026. Checked against repository commit c7e3535
-# (30 November 2026). See README.md in this folder for conventions and open items.
+# (30 November 2026). Points that the developers have not confirmed are under keys named "known_difference".
 #
 # Changes since 30 September 2026:
 #   - Adhesion energy density is now fixed at 8.56e-15 J/m^2 (adhesion molecule density
@@ -17,7 +17,7 @@
 #   - Added team_choices, minimum_runs and present_tools (TiSim parameters from Jieling Zhao;
 #     BioDynaMo rerun with the prefactor 4.0/3.0; Chaste result at 1 N s/m only).
 #   - Note on the standalone notebook ResultAnalysis/analytical_solutions/ExtendedHertz/,
-#     which uses a different adhesion value (see reference.verify).
+#     which uses a different adhesion value (see reference.note).
 
 id: mechanics_common_extended_hertz
 title: Relaxation of two overlapping cells under a common extended Hertz law
@@ -67,7 +67,7 @@ reference:
   computed_by: [meta_test/table1_summary.py, ResultAnalysis/mechanics_pushing_extended_hertz.ipynb]
   time_to_halve_overlap_s: {"0.01": 7.335, "0.1": 73.35, "1": 733.5}
   time_to_overlap_below_0.1_um_s: {"0.01": 38.29, "0.1": 382.9, "1": 3829.1}
-  verify: "the standalone notebook ResultAnalysis/analytical_solutions/ExtendedHertz/two_cell_relaxation_extended_hertz_reference.ipynb uses 8.56e-5 J/m^2 (adhesion density 1e15 m^-2), which makes adhesion dominant (equilibrium overlap 1.12 um, attractive force at the start); correct it to 8.56e-15 J/m^2 or remove it (Thaleia Ntiniakou)"
+  note: "an earlier standalone notebook, which used 8.56e-5 J/m^2 (adhesion density 1e15 m^-2) and therefore a different problem, is kept in LegacyFiles/olderTests/ and is not part of the benchmark"
 
 outputs:
   - {name: time, unit: s}
@@ -81,9 +81,9 @@ metrics:
 # Documentation of the five present runs; not part of the definition.
 present_tools:
   BioDynaMo: "common law, rerun with the prefactor 4.0/3.0 into results_drag_{0.01,0.1,1}; adhesion at 310 K; overdamped update x(n+1) = x(n) + F dt / m, with the agent mass m used as the friction coefficient"
-  Chaste: {note: "committed result at 1 N s/m only, output every 300 s", verify: "test settings against the committed result, question 8.12 (a)"}
+  Chaste: "common law as a custom force (HertzForce); runs at 0.01, 0.1 and 1 N s/m in Chaste/HertzCellRelaxation/results/node_locations_drag_{0.01,0.1,1}.dat, each 5 h with output every 1 s"
   CompuTiX: "Hertz repulsion with constant adhesion; 8.56e-15 J/m^2 (4.28e-15 J/m^2 per cell)"
   PhysiCell: "replacement of the core force routine; adhesion density 1.0e+5 m^-2 since the rerun of 25 November 2026"
   TiSim:
     note: "E = 450 Pa, nu = 0.4, cell-medium friction 0.01, 0.1 and 1 N s/m, cell-cell friction 1.0e+8 N s/m^3, adhesion density 1.0e+5 m^-2; equation of motion mu_cell-ECM v_i + sum_j mu_cell-cell (v_i - v_j) = sum_j F_ij + F_i (Jieling Zhao)"
-    verify: "TiSim halves the overlap about 3.1 times more slowly than the reference at every friction coefficient, question 8.2"
+    known_difference: "TiSim halves the overlap about 3.1 times more slowly than the reference at every friction coefficient. Its stored force equals the common law within 0.2 %, and force divided by cell speed gives a friction coefficient 3.0 to 3.1 times the nominal value. The origin of this factor has not been confirmed by the TiSim developers"

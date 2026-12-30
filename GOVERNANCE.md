@@ -2,7 +2,15 @@
 
 ## Maintainers
 
-- [names to be confirmed by Arnau Montagud]
+The maintainers are the two corresponding authors of the benchmark paper and
+one principal investigator for each participating tool:
+
+- Alfonso Valencia (corresponding author)
+- Arnau Montagud (corresponding author)
+- Roman Bauer (BioDynaMo)
+- James M. Osborne (Chaste)
+- Dirk Drasdo (CompuTiX and TiSim)
+- Paul Macklin (PhysiCell)
 
 ## Adding or updating a tool's results
 
@@ -16,8 +24,10 @@
 ## Adding a new test
 
 A new test is proposed as an issue with a definition file in
-`meta_test/definitions/`. It is accepted by lazy consensus of the maintainers
-if no objection is raised within [14] days (placeholder, to confirm).
+`meta_test/definitions/`, a reference, and implementations in at least two
+tools. It is accepted when the participating teams agree on its definition
+and reference. A proposal that receives no objection within 14 days counts
+as agreed.
 
 ## Licences
 

@@ -388,11 +388,8 @@ def load_hertz(repo: str, drag: float) -> dict:
     out = {}
     p = os.path.join(repo, f"Biodynamo/mechanics_hertz_relaxation/results_drag_{ds}/positions.csv")
     df = pd.read_csv(p, sep=r"\t|,", header=None, engine="python")
-    # column 0 is a row index; rows are 60 s apart (dt = 1 s, positions tracked every 60 steps),
-    # except row 1, which is written after the first step (1 s); see the cross-check, section 3.2
+    # column 0 is a row index; rows are 60 s apart (dt = 1 s, positions tracked every 60 steps)
     tb = df[0].values.astype(float) * 60.0
-    if len(tb) > 1:
-        tb[1] = 1.0
     out["BioDynaMo"] = (tb, np.maximum(0.0, 10.0 - (df[4] - df[1]).abs().values), p)
 
     p = os.path.join(repo, f"CompuTiX/overlap_relaxation/results/overlap_relaxation_mu_{ds}.yaml")

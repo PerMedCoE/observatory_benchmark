@@ -1,7 +1,7 @@
 # Supplementary File 1: machine-readable definition of one benchmark test.
-# Version 2, 2 December 2026. Draft for review by the co-authors (question 8.19).
+# Version 2, 2 December 2026; notes updated on 30 December 2026.
 # Replaces the draft of 30 September 2026. Checked against repository commit c7e3535
-# (30 November 2026). See README.md in this folder for conventions and open items.
+# (30 November 2026). Points that the developers have not confirmed are under keys named "known_difference".
 #
 # Changes since 30 September 2026:
 #   - 17 December 2026: BioDynaMo entry updated to the final run (single cell
@@ -90,7 +90,9 @@ present_tools:
     start: "single cell at day 4"
     cell_diameter_um: 10
     correction_um: 5
-    verify: "confirm that monolayer.dat was produced by the TissueWidthWriter in the repository, which adds 5 um and not the 10 um stated in v8 (James Osborne)"
+    cell_cycle: "fixed phases of 6, 1.5, 1 and 1 h (9.5 h in total), a deviation from the 18 h of the definition (Chaste/MonolayerUseCase/code_scripts/src/FixedDurationCellCycleModelWithGrowthInhibition.cpp)"
+    calibration: "parameters and start day chosen to match the Bru et al. (1998) diameters, days 14 to 27 (Chaste/MonolayerUseCase/results/monolayer_readme.txt)"
+    note: "TissueWidthWriter (Chaste/MonolayerUseCase/code_scripts/src/TissueWidthWriter.cpp) writes (max x - min x) * 10 + 5, that is 10 um per length unit plus 5 um. James Osborne confirmed on 17 December 2026 that monolayer.dat comes from the single-cell run of Test2DMonolayerWithoutDiffusion with time zero taken as day 4"
   CompuTiX:
     native: "largest distance between cell centres (extract_monolayer.py)"
     start: "single cell at day 0"
@@ -106,4 +108,4 @@ present_tools:
     start: "single cell at day 0"
     cell_diameter_um: 20
     correction_um: 20
-    verify: "the correction is approximate for a moment-based measure; ask Jieling Zhao for the extent of the cell boundaries computed from the positions and radii of the run, and what the number column of 2D disk.csv counts (it is not the cell count of the source run: 11,873 against 19,514 at day 14)"
+    known_difference: "the correction is approximate for a moment-based measure. The number column of 2D disk.csv is not used as a cell count, because it differs from the cell count of the source run (11,873 against 19,514 at day 14); what it counts has not been confirmed by the TiSim developers"

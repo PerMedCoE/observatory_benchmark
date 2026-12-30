@@ -1,6 +1,6 @@
 # TiSim Benchmark Outputs
 
-This folder contains TiSim output files for the seven benchmark cases. TiSim input files are not included. The TiSim version and case parameter tables are documented in the manuscript (page 22).
+This folder contains TiSim output files for the seven benchmark cases. TiSim input files are not included. The runs used a development version of TiSim; the parameters of each case are in Supplementary Table S2 of the manuscript.
 
 ## Folder contents
 
@@ -23,4 +23,4 @@ xlsx_to_csv.py              Spreadsheet-to-CSV conversion helper
 - Cell-radius growth was calibrated to the volume curve shown in the manuscript. Monolayer proliferation stops above a pressure of 50 Pa; the reported cycle-time range of 34,451 to 90,943 s is intended.
 - The cell-cycle output used for Figure 4B is phase-resolved. The corrected pushing run applies force through 9 µm.
 
-For the full TiSim version and parameter tables, see the manuscript. A contact address for requesting the closed-source software is not listed in this repository.
+TiSim is licensed under AGPLv3 and its source code is available from its developers on request (dirk.drasdo@inria.fr), as stated in the Code availability section of the manuscript.

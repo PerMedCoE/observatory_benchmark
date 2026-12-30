@@ -1,7 +1,7 @@
 # Supplementary File 1: machine-readable definition of one benchmark test.
-# Version 2, 2 December 2026. Draft for review by the co-authors (question 8.19).
+# Version 2, 2 December 2026; notes updated on 30 December 2026.
 # Replaces the draft of 30 September 2026. Checked against repository commit c7e3535
-# (30 November 2026). See README.md in this folder for conventions and open items.
+# (30 November 2026). Points that the developers have not confirmed are under keys named "known_difference".
 #
 # Changes since 30 September 2026:
 #   - reference.file: path updated to ResultAnalysis/analytical_solutions/experimental_data/;
@@ -55,7 +55,7 @@ reference:
   sampling: {value: 30, unit: min}
   span: {value: 24, unit: h}
   features: "49 samples; 2,494 um^3 at t = 0; maximum 4,996 um^3 (200.3 %) at 17.5 h; division between 17.5 and 18.0 h"
-  verify: "source of the trajectory, question 8.10; lead: the volume curve on page 21 of the shared 'Use cases for the benchmarks' document, which TiSim follows. Label it 'Reference', not 'Experimental', unless the source is an experiment"
+  note: "model trajectory, not a measurement: it starts at the default cell volume of PhysiCell (2,494 um^3), and the PhysiCell volume model reproduces it within 1 % with rates 1.5 times the default ones (Supplementary Note 5). The author of the file is not recorded. It is labelled 'Reference' in Figure 4B"
 
 outputs:
   - {name: time, unit: h}
