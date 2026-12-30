@@ -42,7 +42,6 @@ PhysiCell/        PhysiCell implementations (code/), outputs (results/) and expo
 Tisim/            TiSim outputs
 ResultAnalysis/   Shared analysis notebooks, figures (figures/) and references (analytical_solutions/)
 meta_test/        Test definitions (definitions/) and the self-test of the benchmark
-portal/           Static results site and the mapping of the results to OpenEBench
 SuppMat/          Plots used in the Supplementary Information of the manuscript
 LegacyFiles/      Superseded tests, scripts and plots; not part of the benchmark
 ```
